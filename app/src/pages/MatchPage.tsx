@@ -8,7 +8,7 @@ import { FavoriteButton } from '../components/FavoriteButton';
 import { ShareButton } from '../components/ShareButton';
 import { NotFoundPage } from './NotFoundPage';
 import type { Change } from '../domain/types';
-import { matchDateText } from '../domain/dataStatus';
+import { matchDateText, matchLeagueLabel } from '../domain/dataStatus';
 
 export function MatchPage({ id }: { id: string }) {
   const { data, route } = useApp();
@@ -20,7 +20,7 @@ export function MatchPage({ id }: { id: string }) {
   const source = data.sources.find(s => s.id === match.sourceId);
   return <>
     <a className="back-link" href={routeUrl('/search', route)}>← 検索結果に戻る</a>
-    <div className="detail-heading"><div><p className="eyebrow">{match.competitionName}</p><h1 tabIndex={-1}>{match.isDemo ? 'サンプル試合の詳細' : 'J1の試合詳細'}</h1></div></div>
+    <div className="detail-heading"><div><p className="eyebrow">{match.competitionName}</p><h1 tabIndex={-1}>{match.isDemo ? 'サンプル試合の詳細' : `${matchLeagueLabel(match)}の試合詳細`}</h1></div></div>
     <div className="detail-grid"><section><section className="panel match-overview"><MatchCard match={match} link={false} /><dl><div><dt>開始日時</dt><dd>{match.status === 'date_tbd' ? matchDateText(match) : dateLabel(match.matchDate)}<br />{match.kickoffLocalTime ?? '開始時刻未定'}（日本時間）</dd></div><div><dt>現在の会場</dt><dd>{stadium?.name ?? '会場未定'}</dd></div><div><dt>状態</dt><dd>{statusText[match.status]}</dd></div></dl>{match.isDemo ? <p className="info-note">この試合は架空のサンプルです。公式の試合日程ではありません。</p> : <div className="info-note"><p>公式日程の確認日時：{toJst(Date.parse(match.checkedAt!)).slice(0, 16).replace('T', ' ')} JST</p><a href={source?.url} target="_blank" rel="noopener noreferrer">この試合の公式日程・最新情報 ↗</a><p className="small">日程・会場が変更される場合があります。出発前に公式情報を確認してください。</p></div>}</section>
       <section className="spaced"><h2>対象駅と注意時間帯</h2><p className="muted small">{match.isDemo ? '目安・デモ計算。' : '参考計算・未検証。'}駅の混雑量や改札待ち時間を表すものではありません。</p>{!links.length && <p className="info-note">会場未定・対象駅をまだ表示できません。</p>}<div className="station-list spaced">{links.map(link => {
         const station = data.stations.find(s => s.id === link.stationId)!;

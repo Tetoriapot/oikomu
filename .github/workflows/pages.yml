@@ -1,4 +1,4 @@
-name: Update J1 data and publish Pages
+name: Update J1 and J2 data and publish Pages
 
 on:
   push:
@@ -9,9 +9,13 @@ on:
   workflow_dispatch:
     inputs:
       refresh_data:
-        description: Fetch current J1 schedules before publishing
+        description: Fetch current J1 and J2 schedules before publishing
         type: boolean
         default: true
+      only_if_due:
+        description: Skip leagues already collected successfully today (requires refresh_data)
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -23,7 +27,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 40
     permissions:
       contents: write
     outputs:
@@ -42,13 +46,15 @@ jobs:
       - name: Install locked dependencies
         working-directory: app
         run: npm ci
-      - name: Collect and archive official J1 data
+      - name: Collect and archive official J1 and J2 data
         id: collect
         if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.refresh_data)
         continue-on-error: true
         working-directory: app
+        env:
+          ONLY_IF_DUE: ${{ inputs.only_if_due || false }}
         run: |
-          if [ "$GITHUB_EVENT_NAME" = 'schedule' ]; then
+          if [ "$GITHUB_EVENT_NAME" = 'schedule' ] || [ "$ONLY_IF_DUE" = 'true' ]; then
             npm run data:collect -- --if-due
           else
             npm run data:collect
@@ -70,11 +76,11 @@ jobs:
       - name: Save checked data and collection history
         if: github.event_name != 'push'
         run: |
-          git add data/j1.json data/sources/j1-2026-27.json data/collection.json data/history/
+          git add data/j1.json data/j2.json data/sources/j1-2026-27.json data/sources/j2-2026-27.json data/collection.json data/collection-j2.json data/history/
           if ! git diff --cached --quiet; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-            git commit -m 'Record J1 schedule collection'
+            git commit -m 'Record J1 and J2 schedule collection'
             git push origin HEAD:main
           fi
       - name: Fingerprint the validated build

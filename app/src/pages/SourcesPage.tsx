@@ -5,6 +5,8 @@ import { validateTimeEvidence } from '../data/validateTimeEvidence';
 import { buildTimeValidation, clockMinutes, minuteClock, minuteSeconds } from '../domain/timeValidation';
 import type { TimeEvidence } from '../../../contracts/time-evidence';
 import type { DemoDataset } from '../domain/types';
+import { useEffect, useState } from 'react';
+import { leagueLabel } from '../domain/dataStatus';
 
 function ReferenceLink({ evidence, id }: { evidence: TimeEvidence; id: string }) {
   const source = evidence.sources.find(item => item.id === id)!;
@@ -61,26 +63,40 @@ function TimeComparison({ data, evidence }: { data: DemoDataset; evidence: TimeE
 
 export function SourcesPage() {
   const { data, route } = useApp();
+  const [j1Reference, setJ1Reference] = useState<{ data?: DemoDataset; error?: boolean }>({});
+  useEffect(() => {
+    if (data.meta.mode !== 'j2') return;
+    let active = true;
+    import('../data/repository').then(({ getDataset }) => {
+      const reference = { ...getDataset('j1'), rules: data.rules };
+      if (active) setJ1Reference({ data: reference });
+    }).catch(() => { if (active) setJ1Reference({ error: true }); });
+    return () => { active = false; };
+  }, [data]);
   let evidence: TimeEvidence;
+  const comparisonData = data.meta.mode === 'j2' ? j1Reference.data : data;
   try {
     evidence = validateTimeEvidence(rawEvidence);
-    if (data.meta.mode === 'j1') buildTimeValidation(data.rules, data.accessLinks, evidence);
+    if (j1Reference.error) throw new Error('J1 reference data is unavailable');
+    if (comparisonData && data.meta.mode !== 'demo') buildTimeValidation(comparisonData.rules, comparisonData.accessLinks, evidence);
   } catch {
     return <><h1 tabIndex={-1}>検証・参照リンク</h1><p className="info-note" role="alert">検証資料を読み込めませんでした。資料ファイルと比較に必要な徒歩時間を確認し、再読み込みしてください。</p><a className="back-link" href={routeUrl('/search', route)}>検索に戻る</a><button onClick={() => location.reload()}>再読み込み</button></>;
   }
   const scheduleSources = data.sources.filter(source => source.purpose === 'match_schedule');
+  const stationSources = data.sources.filter(source => source.purpose === 'venue_station_reference' && !data.stadiums.some(stadium => stadium.accessSourceId === source.id));
   return <div className="sources-page">
     <a className="back-link" href={routeUrl('/search', route)}>← 検索結果に戻る</a>
     <p className="eyebrow">時間帯の根拠と参照URL</p><h1 tabIndex={-1}>検証・参照リンク</h1>
     <p className="muted spaced">資料確認日：{evidence.reviewedOn} · 照合時の計算ルール：{evidence.reviewedRuleVersion}</p>
     <button className="spaced" onClick={() => { const heading = document.getElementById('references-title'); heading?.focus({ preventScroll: true }); heading?.scrollIntoView({ block: 'start' }); }}>参照URL一覧へ</button>
-    {data.meta.mode === 'demo' ? <section className="panel spaced"><h2>この検証はJ1実データの参考計算が対象です</h2><p>現在は架空のデモを表示しています。デモの日程・移動分数を実測資料で検証したものではありません。</p><a className="back-link" href={`?data=j1${routeUrl('/sources', route)}`}>J1の検証結果を開く</a></section> : <TimeComparison data={data} evidence={evidence} />}
+    {data.meta.mode === 'demo' ? <section className="panel spaced"><h2>この検証はJ1実データの参考計算が対象です</h2><p>現在は架空のデモを表示しています。デモの日程・移動分数を実測資料で検証したものではありません。</p><a className="back-link" href={`?data=j1${routeUrl('/sources', route)}`}>J1の検証結果を開く</a></section> : <>{data.meta.mode !== 'j1' && <p className="info-note spaced">J2にもJ1と同じ参考計算の係数を適用しています。以下の比較はJ1などの既存資料と、資料に対応するJ1会場の徒歩時間を使用しています。J2の混雑予測精度を検証した結果ではありません。</p>}{comparisonData ? <TimeComparison data={comparisonData} evidence={evidence} /> : <p role="status">比較用の資料を読み込んでいます…</p>}</>}
     <section className="spaced" aria-labelledby="references-title"><h2 id="references-title" tabIndex={-1}>時間の検証に使用した参照URL（{evidence.sources.length}件）</h2><p className="muted small">各リンクは新しいタブで開きます。資料の対象期間と、判断に使える範囲を併記しています。</p>
       <ol className="reference-list">{evidence.sources.map(source => <li className="panel reference-card" key={source.id}><p className="eyebrow">{source.kind} · {source.publisher}</p><h3>{source.title}</h3><p className="small muted">対象：{source.period}<br />掲載箇所：{source.location}</p><p>{source.finding}</p><p><strong>今回の使い方：</strong>{source.use}</p><p><strong>限界：</strong>{source.limitation}</p><a className="source-url" href={source.url} target="_blank" rel="noopener noreferrer">{source.url}</a>{source.relatedUrl && <a className="source-url" href={source.relatedUrl} target="_blank" rel="noopener noreferrer">調査の紹介ページ：{source.relatedUrl}</a>}</li>)}</ol>
     </section>
     <section className="spaced" aria-labelledby="schedule-sources-title"><h2 id="schedule-sources-title">日程・会場・駅の参照URL</h2><p className="muted small">以下は日程とアクセスの出典です。来場・帰宅の共通係数を裏付ける資料とは区別しています。</p>
       <details className="panel spaced evidence-detail"><summary>会場の公式アクセス（{data.stadiums.length}件）</summary><ul className="venue-list">{data.stadiums.map(stadium => <li key={stadium.id}><strong>{stadium.name}</strong><span>{data.accessLinks.filter(link => link.stadiumId === stadium.id).map(link => data.stations.find(station => station.id === link.stationId)?.name + '駅').join('・')}</span><span className="small muted">確認日：{data.sources.find(source => source.id === stadium.accessSourceId)?.checkedOn}</span><a className="source-url" href={stadium.accessUrl} target="_blank" rel="noopener noreferrer">{stadium.accessUrl}</a></li>)}</ul></details>
-      {!!scheduleSources.length && <details className="panel spaced evidence-detail"><summary>J1各試合の公式日程（{scheduleSources.length}件）</summary><ul className="venue-list">{scheduleSources.map(source => <li key={source.id}><strong>{source.title}</strong><span className="small muted">確認日：{source.checkedOn}</span><a className="source-url" href={source.url} target="_blank" rel="noopener noreferrer">{source.url}</a></li>)}</ul></details>}
+      {!!stationSources.length && <details className="panel spaced evidence-detail"><summary>駅別アクセスの補足出典（{stationSources.length}件）</summary><ul className="venue-list">{stationSources.map(source => <li key={source.id}><strong>{source.title}</strong><span className="small muted">確認日：{source.checkedOn}</span><a className="source-url" href={source.url} target="_blank" rel="noopener noreferrer">{source.url}</a></li>)}</ul></details>}
+      {!!scheduleSources.length && <details className="panel spaced evidence-detail"><summary>{leagueLabel(data)}各試合の公式日程（{scheduleSources.length}件）</summary><ul className="venue-list">{scheduleSources.map(source => <li key={source.id}><strong>{source.title}</strong><span className="small muted">確認日：{source.checkedOn}</span><a className="source-url" href={source.url} target="_blank" rel="noopener noreferrer">{source.url}</a></li>)}</ul></details>}
     </section>
   </div>;
 }

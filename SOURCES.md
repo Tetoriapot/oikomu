@@ -78,3 +78,40 @@
 2026-10-29にGitHub公式の[Pagesのカスタムワークフロー](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)と[定期実行の仕様](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule)を確認しました。UTCの15:00を日本時間の0:00として設定し、実行待ちによる遅延を画面に明記しています。
 
 Jリーグ公式サイトの[robots.txt](https://www.jleague.jp/robots.txt)、[著作権の案内](https://www.jleague.jp/sp/general/copyright.html?mode=pc)、[利用規約](https://www.jleague.jp/sp/general/kiyaku.html?mode=pc)を確認しています。取り込む内容は日程や状態の事実と出典情報です。記事本文・画像・ロゴは配信しません。robots.txtは転載許可を示すものではありません。
+
+
+## J2の公式日程と会場アクセス（2026-11-22確認）
+
+J2の試合は[Jリーグ公式日程](https://www.jleague.jp/j2/match/)から取得します。全380試合の出典・確認時刻と取得元ページのハッシュは`data/sources/j2-2026-27.json`、会場・駅・徒歩分数は`data/j2-access.json`に保存します。国立競技場の共通データはJ1と同じID・出典を維持します。
+
+|資料|出典|確認日|
+|---|---|---|
+|エコパ よくある質問・アクセス|[公式案内](https://www.ecopa.jp/question/)|2026-11-22|
+|大和ハウス プレミストドーム 地下鉄でお越しの方|[公式案内](https://www.sapporo-dome.co.jp/access/subway/)|2026-11-22|
+|北海道コンサドーレ札幌 スタジアムアクセス|[公式案内](https://www.consadole-sapporo.jp/guide/stadium-access/)|2026-11-22|
+|函館市 函館どつくスポーツガーデン施設案内|[公式案内](https://www.city.hakodate.hokkaido.jp/docs/2014012100465/)|2026-11-22|
+|ヴァンラーレ八戸 スタジアム・アクセス|[公式案内](https://vanraure.net/stadium)|2026-11-22|
+|ヴァンラーレ八戸 2026年11月25日試合情報・アクセス|[公式案内](https://vanraure.net/archives/726820)|2026-11-22|
+|モンテディオ山形 スタジアムアクセス|[公式案内](https://www.montedioyamagata.jp/match/access/)|2026-11-22|
+|モンテディオ山形 天童南駅からのモンテロード案内|[公式案内](https://www.montedioyamagata.jp/news/p/10456/)|2026-11-22|
+|ブラウブリッツ秋田 ソユースタジアム案内|[公式案内](https://blaublitz.jp/guide/yabase)|2026-11-22|
+|ベガルタ仙台 スタジアム案内|[公式案内](https://www.vegalta.co.jp/game/stadium.html)|2026-11-22|
+|いわきFC ハワイアンズスタジアムいわき案内|[公式案内](https://iwakifc.com/hawaiians-stadium/)|2026-11-22|
+|栃木シティ スタジアム情報|[公式案内](https://tochigi-city.com/watching/stadium/)|2026-11-22|
+|NACK5スタジアム大宮 アクセス|[公式案内](https://www.omiyaparksoccerstadium.com/access)|2026-11-22|
+|アルビレックス新潟 スタジアムアクセス|[公式案内](https://www.albirex.co.jp/guide/access/)|2026-11-22|
+|ヤマハ発動機 ヤマハスタジアム所在地・アクセス|[公式案内](https://global.yamaha-motor.com/jp/profile/map/019/)|2026-11-22|
+|藤枝MYFC スタジアムアクセス|[公式案内](https://myfc.co.jp/stadium/)|2026-11-22|
+|大分トリニータ スタジアムアクセス|[公式案内](https://www.oita-trinita.co.jp/access/)|2026-11-22|
+|テゲバジャーロ宮崎 アクセスについて|[公式案内](https://tegevajaro.com/club/stadium/access)|2026-11-22|
+|鳥栖観光コンベンション協会 駅前不動産スタジアム|[公式案内](https://tosu-kanko.jp/stadium.html)|2026-11-22|
+|アシックス里山スタジアム 交通アクセス|[公式案内](https://satoyamastadium.com/access/)|2026-11-22|
+|徳島ヴォルティス スタジアムアクセス|[公式案内](https://vortis.jp/stadium/access/)|2026-11-22|
+|カターレ富山 スタジアムアクセス|[公式案内](https://www.kataller.co.jp/game/stadium/)|2026-11-22|
+|横浜FC 試合会場アクセス|[公式案内](https://yokohamafc.com/guide/access-map/)|2026-11-22|
+|湘南ベルマーレ スタジアムアクセス|[公式案内](https://www.bellmare.co.jp/stadium/access)|2026-11-22|
+|ヴァンフォーレ甲府 スタジアムアクセス|[公式案内](https://www.ventforet.jp/guide/stadium_access.html)|2026-11-22|
+|日本フットボールリーグ KUROKIRI STADIUMアクセス|[公式案内](https://www.jfl.or.jp/jfl-pc/view/s.php?a=2614)|2026-11-22|
+|MUFGスタジアム 公式アクセス|[公式案内](https://jns-e.com/access/)|2026-10-29|
+
+徒歩分数は各資料の案内値です。ヤマハスタジアムは所有者の施設案内の15分、KUROKIRI STADIUMはJFL会場案内の13分を採用します。経路や入場口によって他の公式案内と値が異なる場合があります。バス区間や幅のある徒歩時間を単一の徒歩分数に換算しません。

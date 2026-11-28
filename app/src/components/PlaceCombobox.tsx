@@ -1,3 +1,4 @@
+import { leagueLabel } from '../domain/dataStatus';
 import { useId, useState } from 'react';
 import { useApp } from '../app/context';
 import type { Place } from '../domain/types';
@@ -26,6 +27,6 @@ export function PlaceCombobox({ value, onInput, onSelect }: { value: string; onI
         }
         if (e.key === 'Enter' && open && active >= 0) { e.preventDefault(); select(active); }
       }} />{value && <button type="button" className="clear-input" aria-label="場所の入力を消す" onClick={() => { onInput(''); setOpen(false); }}>×</button>}</div>
-    {open && <div className="suggestion-panel"><ul id={`${id}-list`} role="listbox" aria-label="場所の候補">{candidates.map((candidate, i) => <li id={`${id}-${i}`} role="option" aria-selected={active === i} className={active === i ? 'active' : ''} key={candidate.name} onPointerDown={e => e.preventDefault()} onClick={() => select(i)}><span className="tag">{candidate.kind}</span>{candidate.name}</li>)}</ul>{!candidates.length && <p role="status">対象の駅・地域が見つかりません。{data.meta.mode === 'demo' ? '東京都・神奈川県・埼玉県・千葉県の5会場・7駅を収録しています。' : `J1の${data.stadiums.length}会場・${data.stations.length}駅を収録しています。`}</p>}</div>}
+    {open && <div className="suggestion-panel"><ul id={`${id}-list`} role="listbox" aria-label="場所の候補">{candidates.map((candidate, i) => <li id={`${id}-${i}`} role="option" aria-selected={active === i} className={active === i ? 'active' : ''} key={candidate.name} onPointerDown={e => e.preventDefault()} onClick={() => select(i)}><span className="tag">{candidate.kind}</span>{candidate.name}</li>)}</ul>{!candidates.length && <p role="status">対象の駅・地域が見つかりません。{data.meta.mode === 'demo' ? '東京都・神奈川県・埼玉県・千葉県の5会場・7駅を収録しています。' : `${leagueLabel(data)}の${data.stadiums.length}会場・${data.stations.length}駅を収録しています。`}</p>}</div>}
   </div>;
 }

@@ -11,7 +11,7 @@ const data = referenceData;
 const all = { type: 'all' as const };
 describe('J1 official snapshot', () => {
   it('validates the latest live dataset independently of historical behavior fixtures', () => {
-    const live = getDataset();
+    const live = getDataset('j1');
     expect(live.matches).toHaveLength(380);
     expect(live.teams).toHaveLength(20);
     expect(new Set(live.matches.map(match => `${match.homeTeamId}:${match.awayTeamId}`)).size).toBe(380);

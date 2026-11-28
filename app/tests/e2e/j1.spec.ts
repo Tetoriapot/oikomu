@@ -1,9 +1,9 @@
 import { chromium, expect, test, useReferenceData } from './fixtures';
 import { mkdir, writeFile } from 'node:fs/promises';
 
-test('real data is default, today uses JST and a next match can be opened', async ({ page }) => {
+test('explicit J1 data uses today in JST and a next match can be opened', async ({ page }) => {
   await page.clock.install({ time: new Date('2026-10-29T04:00:00Z') });
-  await page.goto('/');
+  await page.goto('/?data=j1');
   await expect(page.locator('#search-date')).toHaveValue('2026-10-29');
   await expect(page.locator('.real-banner')).toContainText('J1公式日程');
   await expect(page.locator('.coverage-label')).toContainText('20クラブ・22会場・39駅');
@@ -13,7 +13,7 @@ test('real data is default, today uses JST and a next match can be opened', asyn
 });
 
 test('national search, station detail, match source and query sharing stay consistent', async ({ page, context }) => {
-  await page.goto('/#/search?date=2026-11-07&place=all&view=list');
+  await page.goto('/?data=j1#/search?date=2026-11-07&place=all&view=list');
   await expect(page.locator('.result-count')).toContainText('6試合');
   await expect(page.locator('.result-count')).toContainText('9駅');
   const box = page.getByRole('combobox');
@@ -37,7 +37,7 @@ test('national search, station detail, match source and query sharing stay consi
 });
 
 test('real alternate venue uses national stadium stations, not the home club stadium', async ({ page }) => {
-  await page.goto('/#/matches/j1-2026-27-kashima-tokyov?date=2026-12-19');
+  await page.goto('/?data=j1#/matches/j1-2026-27-kashima-tokyov?date=2026-12-19');
   await expect(page.locator('main')).toContainText('MUFGスタジアム');
   await expect(page.locator('.station-card')).toHaveCount(4);
   await expect(page.locator('.station-list')).toContainText('国立競技場駅');
@@ -45,32 +45,32 @@ test('real alternate venue uses national stadium stations, not the home club sta
 });
 
 test('undecided dates, conditional alternatives and bus access are explained without false time bands', async ({ page }) => {
-  await page.goto('/#/search?date=2027-02-14&place=stadium:sd-nagai&view=calendar');
+  await page.goto('/?data=j1#/search?date=2027-02-14&place=stadium:sd-nagai&view=calendar');
   await expect(page.locator('.result-count')).toContainText('0試合');
   await expect(page.getByRole('heading', { name: 'この日が開催候補の試合' })).toBeVisible();
   await expect(page.locator('main')).toContainText('2027-02-13・2027-02-14');
   await expect(page.locator('.time-windows')).toHaveCount(0);
-  await page.goto('/#/search?date=2027-02-24&place=station:st-kashiwa');
+  await page.goto('/?data=j1#/search?date=2027-02-24&place=station:st-kashiwa');
   await expect(page.getByRole('heading', { name: '条件によりこの日に変更される可能性がある試合' })).toBeVisible();
   await expect(page.locator('.result-count')).toContainText('0試合');
-  await page.goto('/#/search?date=2026-11-01&place=station:st-tsurukawa');
+  await page.goto('/?data=j1#/search?date=2026-11-01&place=station:st-tsurukawa');
   await expect(page.locator('.result-count')).toContainText('1試合');
   await expect(page.locator('main')).toContainText('バス利用');
   await expect(page.locator('.time-windows')).toHaveCount(0);
 });
 
 test('J1 favorites inherit demo, survive edits and reset without modifying demo', async ({ page }) => {
-  await page.goto('/');
+  await page.goto('/?data=j1');
   const saved = JSON.stringify({ schemaVersion: 1, stationIds: ['st-tobitakyu', 'st-kashiwa'] });
   await page.evaluate(value => localStorage.setItem('oikomu:demo:v1:favorites', value), saved);
-  await page.goto('/#/favorites?date=2026-11-07'); await page.reload();
+  await page.goto('/?data=j1#/favorites?date=2026-11-07'); await page.reload();
   await expect(page.locator('.favorites-grid .station-card')).toHaveCount(2);
   await page.getByRole('button', { name: '柏駅をお気に入りから解除' }).click(); await page.reload();
   await expect(page.locator('.favorites-grid .station-card')).toHaveCount(1);
-  await page.goto('/#/about');
+  await page.goto('/?data=j1#/about');
   await page.getByRole('button', { name: 'お気に入りをすべて解除', exact: true }).click();
   await page.getByRole('button', { name: 'すべて解除する', exact: true }).click();
-  await page.goto('/#/favorites'); await page.reload();
+  await page.goto('/?data=j1#/favorites'); await page.reload();
   await expect(page.getByRole('heading', { name: 'お気に入りの駅はありません' })).toBeVisible();
   expect(await page.evaluate(() => localStorage.getItem('oikomu:demo:v1:favorites'))).toBe(saved);
   await page.goto('/?data=demo#/favorites?date=2026-11-07');
@@ -79,22 +79,22 @@ test('J1 favorites inherit demo, survive edits and reset without modifying demo'
 
 test('stale, historical and outside-period states are distinct', async ({ page }) => {
   await page.clock.install({ time: new Date('2026-11-09T04:00:00Z') });
-  await page.goto('/#/search?date=2026-11-09&place=all');
+  await page.goto('/?data=j1#/search?date=2026-11-09&place=all');
   await expect(page.locator('.stale-banner')).toContainText('7日以上');
   await expect(page.locator('.empty-state')).toContainText('更新確認が必要');
-  await page.goto('/#/search?date=2026-08-07&place=all');
+  await page.goto('/?data=j1#/search?date=2026-08-07&place=all');
   await expect(page.locator('.result-count')).toContainText('開催試合 2試合');
   await expect(page.locator('.match-card').first()).toContainText('試合終了');
-  await page.goto('/#/search?date=2027-07-01&place=all');
+  await page.goto('/?data=j1#/search?date=2027-07-01&place=all');
   await expect(page.getByRole('heading', { name: '収録範囲外のため確認できません' })).toBeVisible();
 });
 
 test('favorites explain pending dates and conditional alternatives', async ({ page }) => {
   await page.addInitScript(() => localStorage.setItem('oikomu:j1:v1:favorites', JSON.stringify({ schemaVersion: 1, stationIds: ['st-nagai', 'st-kashiwa'] })));
-  await page.goto('/#/favorites?date=2027-02-14');
+  await page.goto('/?data=j1#/favorites?date=2027-02-14');
   await expect(page.locator('[data-station="st-nagai"]')).toContainText('この日が開催候補の試合があります');
   await expect(page.getByRole('heading', { name: 'この日が開催候補の試合' }).first()).toBeVisible();
-  await page.goto('/#/favorites?date=2027-02-24');
+  await page.goto('/?data=j1#/favorites?date=2027-02-24');
   await expect(page.locator('[data-station="st-kashiwa"]')).toContainText('この日が開催候補の試合があります');
   await expect(page.getByRole('heading', { name: '条件によりこの日に変更される可能性がある試合' }).first()).toBeVisible();
 });
@@ -108,7 +108,7 @@ test('real pages and candidate labels remain readable at 200% browser zoom', asy
   try {
     const page = context.pages()[0];
     for (const path of ['/search?date=2026-11-07', '/search?date=2027-02-13&view=calendar', '/stations/st-tsurukawa?date=2026-11-01', '/matches/j1-2026-27-cosaka-gosaka', '/favorites', '/about']) {
-      await page.goto('http://127.0.0.1:5187/#' + path);
+      await page.goto('http://127.0.0.1:5187/?data=j1#' + path);
       await expect(page.locator('main h1')).toBeVisible();
       expect(await page.evaluate(() => devicePixelRatio)).toBe(2);
       expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
@@ -134,7 +134,7 @@ for (const width of [360, 390, 768, 1440]) test(`real pages at ${width}px have n
     ['favorites', '/favorites'], ['about', '/about'], ['missing', '/matches/unknown'],
   ];
   for (const [name, path] of paths) {
-    await page.goto('/#' + path);
+    await page.goto('/?data=j1#' + path);
     await expect(page.locator('.real-banner')).toBeVisible();
     await expect(page.locator('main h1')).toBeVisible();
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), name).toBe(true);

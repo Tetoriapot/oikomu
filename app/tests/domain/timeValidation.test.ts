@@ -7,7 +7,7 @@ import { calculateWindows } from '../../src/domain/windows';
 import type { Match } from '../../src/domain/types';
 
 const evidence = validateTimeEvidence(rawEvidence);
-const data = getDataset();
+const data = getDataset('j1');
 const report = buildTimeValidation(data.rules, data.accessLinks, evidence);
 
 describe('historical time evidence', () => {

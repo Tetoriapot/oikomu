@@ -8,6 +8,10 @@ import { validateCollection } from '../src/data/validateCollection.ts';
 
 export const digest = bytes => createHash('sha256').update(bytes).digest('hex');
 const json = value => JSON.stringify(value, null, 2) + '\n';
+export function collectionFiles(league = 'j1') {
+  if (!['j1', 'j2'].includes(league)) throw new Error('取得対象のリーグが正しくありません。j1またはj2を指定してください。');
+  return { manifest: league === 'j1' ? 'collection.json' : 'collection-j2.json', dataset: `${league}.json`, source: `sources/${league}-2026-27.json` };
+}
 export function isDailyCollectionDue(collection, now = Date.now()) {
   validateCollection(collection);
   if (!Number.isFinite(now)) throw new Error('更新判定の現在時刻が正しくありません。');
@@ -17,8 +21,13 @@ export function isDailyCollectionDue(collection, now = Date.now()) {
   const jstDay = time => new Date(time + 9 * 3_600_000).toISOString().slice(0, 10);
   return jstDay(last) !== jstDay(now) || collection.latestAttempt?.status === 'failed';
 }
-export async function readCollection(root) {
-  try { return validateCollection(JSON.parse(await fs.readFile(path.join(root, 'collection.json'), 'utf8'))); }
+export async function readCollection(root, league = 'j1') {
+  const files = collectionFiles(league);
+  try {
+    const collection = validateCollection(JSON.parse(await fs.readFile(path.join(root, files.manifest), 'utf8')));
+    if (collection.snapshots.some(row => !row.path.startsWith(`data/history/${league}-`))) throw new Error('取得履歴に別のリーグの記録が含まれています。履歴ファイルを確認してください。');
+    return collection;
+  }
   catch (error) { if (error.code === 'ENOENT') return { schemaVersion: 1, lastSuccessAt: null, latestAttempt: null, snapshots: [] }; throw error; }
 }
 export async function writeAtomic(file, bytes) {
@@ -33,17 +42,20 @@ export async function writeAtomic(file, bytes) {
     }
   }
 }
-export async function recordFailure(root, startedAt) {
-  const old = await readCollection(root);
+export async function recordFailure(root, startedAt, league = 'j1') {
+  const files = collectionFiles(league);
+  const old = await readCollection(root, league);
   const next = validateCollection({ ...old, latestAttempt: { startedAt, finishedAt: new Date().toISOString(), status: 'failed' } });
-  await writeAtomic(path.join(root, 'collection.json'), json(next));
+  await writeAtomic(path.join(root, files.manifest), json(next));
 }
-export async function saveSnapshot(root, raw, dataset, { startedAt = null, write = writeAtomic } = {}) {
+export async function saveSnapshot(root, raw, dataset, { startedAt = null, write = writeAtomic, league = 'j1' } = {}) {
+  const targets = collectionFiles(league);
   validateDataset(dataset);
+  if (dataset.meta.mode !== league) throw new Error('保存先とデータのリーグが一致しません。対象ファイルを確認してください。');
   if (raw.updatedAt !== dataset.meta.updatedAt || raw.season !== dataset.meta.season || raw.matches.length !== dataset.matches.length) throw new Error('取得原本と公開候補が一致しません。');
-  const old = await readCollection(root);
+  const old = await readCollection(root, league);
   if (old.lastSuccessAt && Date.parse(raw.updatedAt) < Date.parse(old.lastSuccessAt)) throw new Error('古い取得データで最新情報を上書きできません。');
-  const basename = `j1-${raw.updatedAt.replace(/[-:.]/g, '')}.json.gz`;
+  const basename = `${league}-${raw.updatedAt.replace(/[-:.]/g, '')}.json.gz`;
   const relativePath = `data/history/${basename}`;
   const compressed = gzipSync(json({ schemaVersion: 1, raw, dataset }), { level: 9 });
   const snapshot = { id: raw.updatedAt, checkedAt: raw.updatedAt, dateJst: new Date(Date.parse(raw.updatedAt) + 9 * 3_600_000).toISOString().slice(0, 10), path: relativePath, matchCount: dataset.matches.length, sha256: digest(compressed) };
@@ -57,7 +69,7 @@ export async function saveSnapshot(root, raw, dataset, { startedAt = null, write
   // Read back before promotion. The manifest is written last, after both data files.
   const saved = JSON.parse(gunzipSync(await fs.readFile(archive)).toString('utf8'));
   validateDataset(saved.dataset);
-  const files = [['j1.json', json(dataset)], ['sources/j1-2026-27.json', json(raw)], ['collection.json', json(next)]];
+  const files = [[targets.dataset, json(dataset)], [targets.source, json(raw)], [targets.manifest, json(next)]];
   const prior = await Promise.all(files.map(async ([name]) => {
     try { return await fs.readFile(path.join(root, name)); } catch (error) { if (error.code === 'ENOENT') return null; throw error; }
   }));

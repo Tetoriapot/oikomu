@@ -56,7 +56,7 @@ describe('daily collection and immutable history', () => {
     const names = ['j1.json', 'sources/j1-2026-27.json', 'collection.json'];
     const before = await Promise.all(names.map(name => fs.readFile(path.join(root, name), 'utf8')));
     const stdout = execFileSync(process.execPath, [fileURLToPath(new URL('../../scripts/collect-j1.mjs', import.meta.url)), '--if-due'], { env: { ...process.env, OIKOMU_DATA_DIR: root }, encoding: 'utf8' });
-    expect(stdout).toContain('本日分の取得は成功済み');
+    expect(stdout).toContain('本日分の取得が成功済み');
     expect(await Promise.all(names.map(name => fs.readFile(path.join(root, name), 'utf8')))).toEqual(before);
     await expect(fs.access(path.join(root, '.collection.lock'))).rejects.toThrow();
     await expect(fs.access(path.join(root, 'history'))).rejects.toThrow();

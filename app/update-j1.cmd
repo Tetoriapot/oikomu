@@ -12,8 +12,8 @@ if errorlevel 1 (
     exit /b 1
   )
 )
-echo Updating J1 matches. This can take a few minutes.
-"%OIKOMU_NODE%" "scripts\collect-j1.mjs" %*
+echo Updating J1 and J2 matches. This can take a few minutes.
+"%OIKOMU_NODE%" "scripts\collect-leagues.mjs" %*
 set "OIKOMU_UPDATE_EXIT=%ERRORLEVEL%"
 if "%OIKOMU_UPDATE_EXIT%"=="0" echo Update complete. Reload the app. Rebuild if using production preview.
 if /I not "%~2"=="--no-pause" pause

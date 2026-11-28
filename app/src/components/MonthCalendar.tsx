@@ -1,3 +1,4 @@
+import { leagueLabel } from '../domain/dataStatus';
 import { useApp } from '../app/context';
 import { routeUrl } from '../app/router';
 import { calendarDays, dateLabel, moveMonth } from '../domain/dates';
@@ -14,6 +15,6 @@ export function MonthCalendar() {
       const labels = !day.covered ? ['範囲外'] : [...(day.count ? [`${day.count}試合`] : []), ...(day.timeTbd ? ['時刻未定'] : []), ...(day.pending.length ? ['日程未定'] : []), ...(day.conditional.length ? ['変更候補'] : []), ...(day.hasChanges ? ['変更'] : []), ...(day.venueTbd.length ? ['会場未定'] : []), ...(day.previousDayReturn ? ['前日帰宅'] : [])];
       return <td key={date}><button className={`${date.slice(0, 7) !== route.month ? 'other-month ' : ''}${!day.covered ? 'uncovered ' : ''}${date === route.date ? 'selected' : ''}`} aria-pressed={date === route.date} aria-label={`${dateLabel(date)} ${labels.join(' ') || '対象試合なし'}`} onClick={() => select(date)}><span className="day-number">{Number(date.slice(8))}</span>{labels.map(l => <span className={`day-label ${l === '変更' ? 'changed' : ''}`} key={l}>{l === '日程未定' ? '日程？' : l === '変更候補' ? '変更？' : l === '時刻未定' ? '未定' : l === '会場未定' ? '会場？' : l === '前日帰宅' ? '前日' : l}</span>)}</button></td>;
     })}</tr>)}</tbody></table>
-    <p className="calendar-legend">{data.meta.mode === 'demo' ? '件数は開催予定のサンプル試合です。' : '件数は開催日と会場が決まっているJ1の試合です（終了分を含みます）。日程？＝開催日未定、変更？＝条件付きの変更候補です。どちらも件数に含めません。'}延期・中止・旧会場の案内は含みません。未定＝開始時刻未定、会場？＝会場未定、前日＝前日試合の帰宅目安。</p>
+    <p className="calendar-legend">{data.meta.mode === 'demo' ? '件数は開催予定のサンプル試合です。' : `件数は開催日と会場が決まっている${leagueLabel(data)}の試合です（終了分を含みます）。日程？＝開催日未定、変更？＝条件付きの変更候補です。どちらも件数に含めません。`}延期・中止・旧会場の案内は含みません。未定＝開始時刻未定、会場？＝会場未定、前日＝前日試合の帰宅目安。</p>
   </section>;
 }

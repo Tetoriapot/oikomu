@@ -9,8 +9,8 @@ import { Icon } from '../components/Icon';
 
 export function FavoritesPage() {
   const { data, route } = useApp();
-  const { ids } = useFavorites();
-  return <><div className="page-intro"><div><p className="eyebrow">登録順に表示</p><h1 tabIndex={-1}>お気に入りの駅</h1><p className="muted">お気に入りは、この端末のブラウザーに保存されます。</p></div><span className="selection-chip">{ids.length} / {data.stations.length}駅</span></div><DateControl key={route.date} />{!ids.length ? <div className="empty-state"><Icon name="star" /><h2>お気に入りの駅はありません</h2><p>駅の星ボタンで登録すると、ここで予定を確認できます。</p><a className="button primary" href={routeUrl('/search', route)}>駅を探す</a></div> : <div className="favorites-grid">{ids.map(id => {
+  const { ids, totalCount } = useFavorites();
+  return <><div className="page-intro"><div><p className="eyebrow">登録順に表示</p><h1 tabIndex={-1}>お気に入りの駅</h1><p className="muted">お気に入りは、この端末のブラウザーに保存されます。</p></div><span className="selection-chip">{ids.length} / {data.stations.length}駅</span></div><DateControl key={route.date} />{totalCount > ids.length && <p className="info-note">別のリーグの対象駅を{totalCount - ids.length}駅保存しています。<a href={`?data=jleague${routeUrl('/favorites', route)}`}>J1・J2のお気に入りを表示</a></p>}{!ids.length ? <div className="empty-state"><Icon name="star" /><h2>お気に入りの駅はありません</h2><p>駅の星ボタンで登録すると、ここで予定を確認できます。</p><a className="button primary" href={routeUrl('/search', route)}>駅を探す</a></div> : <div className="favorites-grid">{ids.map(id => {
     const station = data.stations.find(s => s.id === id)!;
     const summary = summarizeDay(data, route.date, { type: 'station', id });
     const next = upcomingMatches(data, id, route.date, 1)[0];

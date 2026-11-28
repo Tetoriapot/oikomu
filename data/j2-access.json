@@ -1,0 +1,1617 @@
+{
+  "season": "2026-27",
+  "checkedOn": "2026-11-22",
+  "regions": [
+    {
+      "id": "shizuoka",
+      "name": "静岡県",
+      "aliases": [
+        "しずおか",
+        "静岡"
+      ]
+    },
+    {
+      "id": "hokkaido",
+      "name": "北海道",
+      "aliases": [
+        "ほっかいどう",
+        "北海道"
+      ]
+    },
+    {
+      "id": "aomori",
+      "name": "青森県",
+      "aliases": [
+        "あおもり",
+        "青森"
+      ]
+    },
+    {
+      "id": "yamagata",
+      "name": "山形県",
+      "aliases": [
+        "やまがた",
+        "山形"
+      ]
+    },
+    {
+      "id": "akita",
+      "name": "秋田県",
+      "aliases": [
+        "あきた",
+        "秋田"
+      ]
+    },
+    {
+      "id": "miyagi",
+      "name": "宮城県",
+      "aliases": [
+        "みやぎ",
+        "宮城"
+      ]
+    },
+    {
+      "id": "fukushima",
+      "name": "福島県",
+      "aliases": [
+        "ふくしま",
+        "福島"
+      ]
+    },
+    {
+      "id": "tochigi",
+      "name": "栃木県",
+      "aliases": [
+        "とちぎ",
+        "栃木"
+      ]
+    },
+    {
+      "id": "saitama",
+      "name": "埼玉県",
+      "aliases": [
+        "さいたま",
+        "埼玉"
+      ]
+    },
+    {
+      "id": "niigata",
+      "name": "新潟県",
+      "aliases": [
+        "にいがた",
+        "新潟"
+      ]
+    },
+    {
+      "id": "oita",
+      "name": "大分県",
+      "aliases": [
+        "おおいた",
+        "大分"
+      ]
+    },
+    {
+      "id": "miyazaki",
+      "name": "宮崎県",
+      "aliases": [
+        "みやざき",
+        "宮崎"
+      ]
+    },
+    {
+      "id": "saga",
+      "name": "佐賀県",
+      "aliases": [
+        "さが",
+        "佐賀"
+      ]
+    },
+    {
+      "id": "ehime",
+      "name": "愛媛県",
+      "aliases": [
+        "えひめ",
+        "愛媛"
+      ]
+    },
+    {
+      "id": "tokushima",
+      "name": "徳島県",
+      "aliases": [
+        "とくしま",
+        "徳島"
+      ]
+    },
+    {
+      "id": "toyama",
+      "name": "富山県",
+      "aliases": [
+        "とやま",
+        "富山"
+      ]
+    },
+    {
+      "id": "kanagawa",
+      "name": "神奈川県",
+      "aliases": [
+        "かながわ",
+        "神奈川"
+      ]
+    },
+    {
+      "id": "yamanashi",
+      "name": "山梨県",
+      "aliases": [
+        "やまなし",
+        "山梨"
+      ]
+    },
+    {
+      "id": "tokyo",
+      "name": "東京都",
+      "aliases": [
+        "とうきょう",
+        "東京"
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "st-aino",
+      "name": "愛野",
+      "kana": "あいの",
+      "regionId": "shizuoka",
+      "aliases": [
+        "あいの",
+        "aino"
+      ],
+      "sortOrder": 100
+    },
+    {
+      "id": "st-fukuzumi",
+      "name": "福住",
+      "kana": "ふくずみ",
+      "regionId": "hokkaido",
+      "aliases": [
+        "ふくずみ",
+        "fukuzumi"
+      ],
+      "sortOrder": 101
+    },
+    {
+      "id": "st-oyachi",
+      "name": "大谷地",
+      "kana": "おおやち",
+      "regionId": "hokkaido",
+      "aliases": [
+        "おおやち",
+        "oyachi"
+      ],
+      "sortOrder": 102
+    },
+    {
+      "id": "st-shinsapporo",
+      "name": "新札幌・新さっぽろ",
+      "kana": "しんさっぽろ",
+      "regionId": "hokkaido",
+      "aliases": [
+        "しんさっぽろ",
+        "shinsapporo"
+      ],
+      "sortOrder": 103
+    },
+    {
+      "id": "st-chiyogadai",
+      "name": "千代台",
+      "kana": "ちよがだい",
+      "regionId": "hokkaido",
+      "aliases": [
+        "ちよがだい",
+        "chiyogadai"
+      ],
+      "sortOrder": 104
+    },
+    {
+      "id": "st-honhachinohe",
+      "name": "本八戸",
+      "kana": "ほんはちのへ",
+      "regionId": "aomori",
+      "aliases": [
+        "ほんはちのへ",
+        "honhachinohe"
+      ],
+      "sortOrder": 105
+    },
+    {
+      "id": "st-mutsu-ichikawa",
+      "name": "陸奥市川",
+      "kana": "むついちかわ",
+      "regionId": "aomori",
+      "aliases": [
+        "むついちかわ",
+        "mutsu-ichikawa"
+      ],
+      "sortOrder": 106
+    },
+    {
+      "id": "st-hachinohe",
+      "name": "八戸",
+      "kana": "はちのへ",
+      "regionId": "aomori",
+      "aliases": [
+        "はちのへ",
+        "hachinohe"
+      ],
+      "sortOrder": 107
+    },
+    {
+      "id": "st-tendo-minami",
+      "name": "天童南",
+      "kana": "てんどうみなみ",
+      "regionId": "yamagata",
+      "aliases": [
+        "てんどうみなみ",
+        "tendo-minami"
+      ],
+      "sortOrder": 108
+    },
+    {
+      "id": "st-yamagata",
+      "name": "山形",
+      "kana": "やまがた",
+      "regionId": "yamagata",
+      "aliases": [
+        "やまがた",
+        "yamagata"
+      ],
+      "sortOrder": 109
+    },
+    {
+      "id": "st-akita",
+      "name": "秋田",
+      "kana": "あきた",
+      "regionId": "akita",
+      "aliases": [
+        "あきた",
+        "akita"
+      ],
+      "sortOrder": 110
+    },
+    {
+      "id": "st-izumi-chuo",
+      "name": "泉中央",
+      "kana": "いずみちゅうおう",
+      "regionId": "miyagi",
+      "aliases": [
+        "いずみちゅうおう",
+        "izumi-chuo"
+      ],
+      "sortOrder": 111
+    },
+    {
+      "id": "st-yaotome",
+      "name": "八乙女",
+      "kana": "やおとめ",
+      "regionId": "miyagi",
+      "aliases": [
+        "やおとめ",
+        "yaotome"
+      ],
+      "sortOrder": 112
+    },
+    {
+      "id": "st-yumoto",
+      "name": "湯本",
+      "kana": "ゆもと",
+      "regionId": "fukushima",
+      "aliases": [
+        "ゆもと",
+        "yumoto"
+      ],
+      "sortOrder": 113
+    },
+    {
+      "id": "st-iwaki",
+      "name": "いわき",
+      "kana": "いわき",
+      "regionId": "fukushima",
+      "aliases": [
+        "いわき",
+        "iwaki"
+      ],
+      "sortOrder": 114
+    },
+    {
+      "id": "st-iwafune",
+      "name": "岩舟",
+      "kana": "いわふね",
+      "regionId": "tochigi",
+      "aliases": [
+        "いわふね",
+        "iwafune"
+      ],
+      "sortOrder": 115
+    },
+    {
+      "id": "st-tochigi",
+      "name": "栃木",
+      "kana": "とちぎ",
+      "regionId": "tochigi",
+      "aliases": [
+        "とちぎ",
+        "tochigi"
+      ],
+      "sortOrder": 116
+    },
+    {
+      "id": "st-omiya",
+      "name": "大宮",
+      "kana": "おおみや",
+      "regionId": "saitama",
+      "aliases": [
+        "おおみや",
+        "omiya"
+      ],
+      "sortOrder": 117
+    },
+    {
+      "id": "st-omiya-koen",
+      "name": "大宮公園",
+      "kana": "おおみやこうえん",
+      "regionId": "saitama",
+      "aliases": [
+        "おおみやこうえん",
+        "omiya-koen"
+      ],
+      "sortOrder": 118
+    },
+    {
+      "id": "st-kita-omiya",
+      "name": "北大宮",
+      "kana": "きたおおみや",
+      "regionId": "saitama",
+      "aliases": [
+        "きたおおみや",
+        "kita-omiya"
+      ],
+      "sortOrder": 119
+    },
+    {
+      "id": "st-niigata",
+      "name": "新潟",
+      "kana": "にいがた",
+      "regionId": "niigata",
+      "aliases": [
+        "にいがた",
+        "niigata"
+      ],
+      "sortOrder": 120
+    },
+    {
+      "id": "st-mikuriya",
+      "name": "御厨",
+      "kana": "みくりや",
+      "regionId": "shizuoka",
+      "aliases": [
+        "みくりや",
+        "mikuriya"
+      ],
+      "sortOrder": 121
+    },
+    {
+      "id": "st-iwata",
+      "name": "磐田",
+      "kana": "いわた",
+      "regionId": "shizuoka",
+      "aliases": [
+        "いわた",
+        "iwata"
+      ],
+      "sortOrder": 122
+    },
+    {
+      "id": "st-fujieda",
+      "name": "藤枝",
+      "kana": "ふじえだ",
+      "regionId": "shizuoka",
+      "aliases": [
+        "ふじえだ",
+        "fujieda"
+      ],
+      "sortOrder": 123
+    },
+    {
+      "id": "st-oita",
+      "name": "大分",
+      "kana": "おおいた",
+      "regionId": "oita",
+      "aliases": [
+        "おおいた",
+        "oita"
+      ],
+      "sortOrder": 124
+    },
+    {
+      "id": "st-hyuga-shintomi",
+      "name": "日向新富",
+      "kana": "ひゅうがしんとみ",
+      "regionId": "miyazaki",
+      "aliases": [
+        "ひゅうがしんとみ",
+        "hyuga-shintomi"
+      ],
+      "sortOrder": 125
+    },
+    {
+      "id": "st-tosu",
+      "name": "鳥栖",
+      "kana": "とす",
+      "regionId": "saga",
+      "aliases": [
+        "とす",
+        "tosu"
+      ],
+      "sortOrder": 126
+    },
+    {
+      "id": "st-imabari",
+      "name": "今治",
+      "kana": "いまばり",
+      "regionId": "ehime",
+      "aliases": [
+        "いまばり",
+        "imabari"
+      ],
+      "sortOrder": 127
+    },
+    {
+      "id": "st-naruto",
+      "name": "鳴門",
+      "kana": "なると",
+      "regionId": "tokushima",
+      "aliases": [
+        "なると",
+        "naruto"
+      ],
+      "sortOrder": 128
+    },
+    {
+      "id": "st-toyama",
+      "name": "富山",
+      "kana": "とやま",
+      "regionId": "toyama",
+      "aliases": [
+        "とやま",
+        "toyama"
+      ],
+      "sortOrder": 129
+    },
+    {
+      "id": "st-mitsuzawa-kamicho",
+      "name": "三ツ沢上町",
+      "kana": "みつざわかみちょう",
+      "regionId": "kanagawa",
+      "aliases": [
+        "みつざわかみちょう",
+        "mitsuzawa-kamicho"
+      ],
+      "sortOrder": 130
+    },
+    {
+      "id": "st-yokohama",
+      "name": "横浜",
+      "kana": "よこはま",
+      "regionId": "kanagawa",
+      "aliases": [
+        "よこはま",
+        "yokohama"
+      ],
+      "sortOrder": 131
+    },
+    {
+      "id": "st-hiratsuka",
+      "name": "平塚",
+      "kana": "ひらつか",
+      "regionId": "kanagawa",
+      "aliases": [
+        "ひらつか",
+        "hiratsuka"
+      ],
+      "sortOrder": 132
+    },
+    {
+      "id": "st-isehara",
+      "name": "伊勢原",
+      "kana": "いせはら",
+      "regionId": "kanagawa",
+      "aliases": [
+        "いせはら",
+        "isehara"
+      ],
+      "sortOrder": 133
+    },
+    {
+      "id": "st-kofu",
+      "name": "甲府",
+      "kana": "こうふ",
+      "regionId": "yamanashi",
+      "aliases": [
+        "こうふ",
+        "kofu"
+      ],
+      "sortOrder": 134
+    },
+    {
+      "id": "st-yamanokuchi",
+      "name": "山之口",
+      "kana": "やまのくち",
+      "regionId": "miyazaki",
+      "aliases": [
+        "やまのくち",
+        "yamanokuchi"
+      ],
+      "sortOrder": 135
+    },
+    {
+      "id": "st-kokuritsu",
+      "name": "国立競技場",
+      "kana": "こくりつきょうぎじょう",
+      "regionId": "tokyo",
+      "aliases": [
+        "こくりつきょうぎじょう",
+        "kokuritsu"
+      ],
+      "sortOrder": 8
+    },
+    {
+      "id": "st-sendagaya",
+      "name": "千駄ケ谷",
+      "kana": "せんだがや",
+      "regionId": "tokyo",
+      "aliases": [
+        "せんだがや",
+        "sendagaya"
+      ],
+      "sortOrder": 9
+    },
+    {
+      "id": "st-shinanomachi",
+      "name": "信濃町",
+      "kana": "しなのまち",
+      "regionId": "tokyo",
+      "aliases": [
+        "しなのまち",
+        "shinanomachi"
+      ],
+      "sortOrder": 10
+    },
+    {
+      "id": "st-gaienmae",
+      "name": "外苑前",
+      "kana": "がいえんまえ",
+      "regionId": "tokyo",
+      "aliases": [
+        "がいえんまえ",
+        "gaienmae"
+      ],
+      "sortOrder": 11
+    }
+  ],
+  "stadiums": [
+    {
+      "id": "sd-ecopa",
+      "name": "エコパスタジアム",
+      "regionId": "shizuoka",
+      "aliases": [
+        "エコパ",
+        "静岡スタジアム"
+      ],
+      "accessSourceId": "src-access-ecopa",
+      "accessUrl": "https://www.ecopa.jp/question/"
+    },
+    {
+      "id": "sd-sapporo-dome",
+      "name": "大和ハウス プレミストドーム",
+      "regionId": "hokkaido",
+      "aliases": [
+        "札幌ドーム",
+        "プレド",
+        "北海道コンサドーレ札幌"
+      ],
+      "accessSourceId": "src-access-sapporo-dome",
+      "accessUrl": "https://www.sapporo-dome.co.jp/access/subway/"
+    },
+    {
+      "id": "sd-atsubetsu",
+      "name": "札幌厚別公園競技場",
+      "regionId": "hokkaido",
+      "aliases": [
+        "札幌厚別",
+        "厚別"
+      ],
+      "accessSourceId": "src-access-atsubetsu",
+      "accessUrl": "https://www.consadole-sapporo.jp/guide/stadium-access/"
+    },
+    {
+      "id": "sd-hakodate",
+      "name": "函館どつくスポーツガーデン",
+      "regionId": "hokkaido",
+      "aliases": [
+        "千代台公園陸上競技場",
+        "函館",
+        "Hakodate Dock Sports Garden"
+      ],
+      "accessSourceId": "src-access-hakodate",
+      "accessUrl": "https://www.city.hakodate.hokkaido.jp/docs/2014012100465/"
+    },
+    {
+      "id": "sd-prifoods",
+      "name": "プライフーズスタジアム",
+      "regionId": "aomori",
+      "aliases": [
+        "プラスタ",
+        "八戸市多賀多目的運動場",
+        "ヴァンラーレ八戸"
+      ],
+      "accessSourceId": "src-access-prifoods",
+      "accessUrl": "https://vanraure.net/stadium"
+    },
+    {
+      "id": "sd-ndsoft",
+      "name": "ＮＤソフトスタジアム山形",
+      "regionId": "yamagata",
+      "aliases": [
+        "NDソフトスタジアム山形",
+        "NDスタ",
+        "山形県総合運動公園陸上競技場",
+        "モンテディオ山形"
+      ],
+      "accessSourceId": "src-access-ndsoft",
+      "accessUrl": "https://www.montedioyamagata.jp/match/access/"
+    },
+    {
+      "id": "sd-soyu",
+      "name": "ソユースタジアム",
+      "regionId": "akita",
+      "aliases": [
+        "ソユスタ",
+        "八橋陸上競技場",
+        "ブラウブリッツ秋田"
+      ],
+      "accessSourceId": "src-access-soyu",
+      "accessUrl": "https://blaublitz.jp/guide/yabase"
+    },
+    {
+      "id": "sd-yurtec",
+      "name": "ユアテックスタジアム仙台",
+      "regionId": "miyagi",
+      "aliases": [
+        "ユアスタ",
+        "仙台スタジアム",
+        "ベガルタ仙台"
+      ],
+      "accessSourceId": "src-access-yurtec",
+      "accessUrl": "https://www.vegalta.co.jp/game/stadium.html"
+    },
+    {
+      "id": "sd-iwaki",
+      "name": "ハワイアンズスタジアムいわき",
+      "regionId": "fukushima",
+      "aliases": [
+        "ハワスタ",
+        "いわきグリーンフィールド",
+        "いわきＦＣ"
+      ],
+      "accessSourceId": "src-access-iwaki",
+      "accessUrl": "https://iwakifc.com/hawaiians-stadium/"
+    },
+    {
+      "id": "sd-city-football",
+      "name": "ＣＩＴＹ　ＦＯＯＴＢＡＬＬ　ＳＴＡＴＩＯＮ",
+      "regionId": "tochigi",
+      "aliases": [
+        "CITY FOOTBALL STATION",
+        "CFS",
+        "シティフットボールステーション",
+        "栃木シティ"
+      ],
+      "accessSourceId": "src-access-city-football",
+      "accessUrl": "https://tochigi-city.com/watching/stadium/"
+    },
+    {
+      "id": "sd-nack5",
+      "name": "ＮＡＣＫ５スタジアム大宮",
+      "regionId": "saitama",
+      "aliases": [
+        "NACK5スタジアム大宮",
+        "NACK",
+        "大宮公園サッカー場",
+        "ＲＢ大宮アルディージャ"
+      ],
+      "accessSourceId": "src-access-nack5",
+      "accessUrl": "https://www.omiyaparksoccerstadium.com/access"
+    },
+    {
+      "id": "sd-big-swan",
+      "name": "デンカビッグスワンスタジアム",
+      "regionId": "niigata",
+      "aliases": [
+        "デンカS",
+        "ビッグスワン",
+        "アルビレックス新潟"
+      ],
+      "accessSourceId": "src-access-big-swan",
+      "accessUrl": "https://www.albirex.co.jp/guide/access/"
+    },
+    {
+      "id": "sd-yamaha",
+      "name": "ヤマハスタジアム（磐田）",
+      "regionId": "shizuoka",
+      "aliases": [
+        "ヤマハ",
+        "ヤマハスタジアム",
+        "ジュビロ磐田"
+      ],
+      "accessSourceId": "src-access-yamaha",
+      "accessUrl": "https://global.yamaha-motor.com/jp/profile/map/019/"
+    },
+    {
+      "id": "sd-fujieda",
+      "name": "藤枝総合運動公園サッカー場",
+      "regionId": "shizuoka",
+      "aliases": [
+        "藤枝サ",
+        "藤枝ＭＹＦＣ"
+      ],
+      "accessSourceId": "src-access-fujieda",
+      "accessUrl": "https://myfc.co.jp/stadium/"
+    },
+    {
+      "id": "sd-oita-dome",
+      "name": "クラサスドーム大分",
+      "regionId": "oita",
+      "aliases": [
+        "クラド",
+        "大分スポーツ公園総合競技場",
+        "大分トリニータ"
+      ],
+      "accessSourceId": "src-access-oita-dome",
+      "accessUrl": "https://www.oita-trinita.co.jp/access/"
+    },
+    {
+      "id": "sd-shintomi",
+      "name": "いちご宮崎新富サッカー場",
+      "regionId": "miyazaki",
+      "aliases": [
+        "いちご",
+        "新富サッカースタジアム",
+        "テゲバジャーロ宮崎"
+      ],
+      "accessSourceId": "src-access-shintomi",
+      "accessUrl": "https://tegevajaro.com/club/stadium/access"
+    },
+    {
+      "id": "sd-tosu",
+      "name": "駅前不動産スタジアム",
+      "regionId": "saga",
+      "aliases": [
+        "駅スタ",
+        "鳥栖スタジアム",
+        "サガン鳥栖"
+      ],
+      "accessSourceId": "src-access-tosu",
+      "accessUrl": "https://tosu-kanko.jp/stadium.html"
+    },
+    {
+      "id": "sd-satoyama",
+      "name": "アシックス里山スタジアム",
+      "regionId": "ehime",
+      "aliases": [
+        "アシさと",
+        "今治里山スタジアム",
+        "ＦＣ今治"
+      ],
+      "accessSourceId": "src-access-satoyama",
+      "accessUrl": "https://satoyamastadium.com/access/"
+    },
+    {
+      "id": "sd-naruto",
+      "name": "鳴門・大塚スポーツパーク ポカリスエットスタジアム",
+      "regionId": "tokushima",
+      "aliases": [
+        "鳴門大塚",
+        "ポカリスエットスタジアム",
+        "徳島ヴォルティス"
+      ],
+      "accessSourceId": "src-access-naruto",
+      "accessUrl": "https://vortis.jp/stadium/access/"
+    },
+    {
+      "id": "sd-toyama",
+      "name": "富山県総合運動公園陸上競技場",
+      "regionId": "toyama",
+      "aliases": [
+        "富山",
+        "富山県総合運動公園",
+        "カターレ富山"
+      ],
+      "accessSourceId": "src-access-toyama",
+      "accessUrl": "https://www.kataller.co.jp/game/stadium/"
+    },
+    {
+      "id": "sd-mitsuzawa",
+      "name": "ニッパツ三ツ沢球技場",
+      "regionId": "kanagawa",
+      "aliases": [
+        "ニッパツ",
+        "三ツ沢球技場",
+        "横浜ＦＣ"
+      ],
+      "accessSourceId": "src-access-mitsuzawa",
+      "accessUrl": "https://yokohamafc.com/guide/access-map/"
+    },
+    {
+      "id": "sd-hiratsuka",
+      "name": "レモンガススタジアム平塚",
+      "regionId": "kanagawa",
+      "aliases": [
+        "レモンS",
+        "平塚競技場",
+        "湘南ベルマーレ"
+      ],
+      "accessSourceId": "src-access-hiratsuka",
+      "accessUrl": "https://www.bellmare.co.jp/stadium/access"
+    },
+    {
+      "id": "sd-kose",
+      "name": "ＪＩＴ リサイクルインク スタジアム",
+      "regionId": "yamanashi",
+      "aliases": [
+        "JIT リサイクルインク スタジアム",
+        "JITス",
+        "小瀬スポーツ公園陸上競技場",
+        "ヴァンフォーレ甲府"
+      ],
+      "accessSourceId": "src-access-kose",
+      "accessUrl": "https://www.ventforet.jp/guide/stadium_access.html"
+    },
+    {
+      "id": "sd-kurokiri",
+      "name": "KUROKIRI STADIUM",
+      "regionId": "miyazaki",
+      "aliases": [
+        "クロスタ",
+        "宮崎県山之口陸上競技場"
+      ],
+      "accessSourceId": "src-access-kurokiri",
+      "accessUrl": "https://www.jfl.or.jp/jfl-pc/view/s.php?a=2614"
+    },
+    {
+      "id": "sd-kokuritsu",
+      "name": "MUFGスタジアム",
+      "regionId": "tokyo",
+      "aliases": [
+        "ＭＵＦＧスタジアム",
+        "国立競技場",
+        "MUFG国立"
+      ],
+      "accessSourceId": "src-access-kokuritsu",
+      "accessUrl": "https://jns-e.com/access/"
+    }
+  ],
+  "accessLinks": [
+    {
+      "stadiumId": "sd-ecopa",
+      "stationId": "st-aino",
+      "basis": "official_access",
+      "walkMinutes": 15,
+      "accessMode": "walk",
+      "accessNote": "愛野駅南口からエコパスタジアムまで徒歩約15分。",
+      "sourceId": "src-access-ecopa",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "stadiumId": "sd-sapporo-dome",
+      "stationId": "st-fukuzumi",
+      "basis": "official_access",
+      "walkMinutes": 10,
+      "accessMode": "walk",
+      "accessNote": "地下鉄東豊線の福住駅3番出口から徒歩約10分。",
+      "sourceId": "src-access-sapporo-dome",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "stadiumId": "sd-atsubetsu",
+      "stationId": "st-oyachi",
+      "basis": "official_access",
+      "walkMinutes": 20,
+      "accessMode": "walk",
+      "accessNote": "地下鉄東西線の大谷地駅2番出口から徒歩約20分。",
+      "sourceId": "src-access-atsubetsu",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "stadiumId": "sd-atsubetsu",
+      "stationId": "st-shinsapporo",
+      "basis": "official_access",
+      "walkMinutes": null,
+      "accessMode": "bus",
+      "accessNote": "新札幌バスターミナルから路線バスで上野幌2条1丁目へ、下車後徒歩。クラブ案内では試合日のシャトルバスの運行予定はありません。",
+      "sourceId": "src-access-atsubetsu",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "stadiumId": "sd-hakodate",
+      "stationId": "st-chiyogadai",
+      "basis": "official_access",
+      "walkMinutes": 3,
+      "accessMode": "walk",
+      "accessNote": "函館市電の千代台停留場から徒歩3分。",
+      "sourceId": "src-access-hakodate",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "stadiumId": "sd-prifoods",
+      "stationId": "st-honhachinohe",
+      "basis": "official_access",
+      "walkMinutes": null,
+      "accessMode": "bus",
+      "accessNote": "本八戸駅から市営バスの多賀台団地行きで市川へ、下車後徒歩約5分。駅からの徒歩時間は収録していません。",
+      "sourceId": "src-access-prifoods",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "stadiumId": "sd-prifoods",
+      "stationId": "st-mutsu-ichikawa",
+      "basis": "official_access",
+      "walkMinutes": null,
+      "accessMode": "bus",
+      "accessNote": "陸奥市川駅前から市営バスの旭ヶ丘営業所行きまたは大杉平バスセンター行きで市川へ、下車後徒歩約5分。",
+      "sourceId": "src-access-prifoods",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "stadiumId": "sd-prifoods",
+      "stationId": "st-hachinohe",
+      "basis": "official_access",
+      "walkMinutes": null,
+      "accessMode": "bus",
+      "accessNote": "八戸駅西口から試合日のシャトルバスを利用。2026年11月25日の公式案内で確認した経路です。運行日と時刻は各試合の案内を確認してください。",
+      "sourceId": "src-access-prifoods-hachinohe",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "stadiumId": "sd-ndsoft",
+      "stationId": "st-tendo-minami",
+      "basis": "official_access",
+      "walkMinutes": 20,
+      "accessMode": "walk",
+      "accessNote": "天童南駅から徒歩約20分。クラブのモンテロード案内に記載された分数です。",
+      "sourceId": "src-access-ndsoft-tendo-minami",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "stadiumId": "sd-ndsoft",
+      "stationId": "st-yamagata",
+      "basis": "official_access",
+      "walkMinutes": null,
+      "accessMode": "bus",
+      "accessNote": "山形駅西口からスタジアム行きシャトルバスを利用。時刻や乗車券は各試合の案内を確認してください。",
+      "sourceId": "src-access-ndsoft",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "stadiumId": "sd-soyu",
+      "stationId": "st-akita",
+      "basis": "official_access",
+      "walkMinutes": null,
+      "accessMode": "bus",
+      "accessNote": "秋田駅西口から路線バスで八橋球場前へ、下車後徒歩5分。バス停からの徒歩時間を駅からの徒歩時間として使用しません。",
+      "sourceId": "src-access-soyu",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "stadiumId": "sd-yurtec",
+      "stationId": "st-izumi-chuo",
+      "basis": "official_access",
+      "walkMinutes": 4,
+      "accessMode": "walk",
+      "accessNote": "地下鉄南北線の泉中央駅から徒歩4分。入場口によって所要時間が異なり、南ゲートへの別経路は約10〜12分と案内されています。",
+      "sourceId": "src-access-yurtec",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "stadiumId": "sd-yurtec",
+      "stationId": "st-yaotome",
+      "basis": "official_access",
+      "walkMinutes": null,
+      "accessMode": "walk",
+      "accessNote": "公式案内に徒歩経路の記載がありますが、約10分の起点は駅周辺の駐車場です。駅から会場までの徒歩分数としては使用しません。",
+      "sourceId": "src-access-yurtec",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "stadiumId": "sd-iwaki",
+      "stationId": "st-yumoto",
+      "basis": "official_access",
+      "walkMinutes": 30,
+      "accessMode": "walk",
+      "accessNote": "JR常磐線の湯本駅から徒歩約30分。試合日のシャトルバスは別経路です。",
+      "sourceId": "src-access-iwaki",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "stadiumId": "sd-iwaki",
+      "stationId": "st-iwaki",
+      "basis": "official_access",
+      "walkMinutes": null,
+      "accessMode": "bus",
+      "accessNote": "いわき駅から試合日のシャトルバスを利用。運行状況と時刻は各試合の案内を確認してください。",
+      "sourceId": "src-access-iwaki",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "stadiumId": "sd-city-football",
+      "stationId": "st-iwafune",
+      "basis": "official_access",
+      "walkMinutes": null,
+      "accessMode": "walk",
+      "accessNote": "岩舟駅から徒歩約30〜40分と案内されています。単一の徒歩分数に置き換えず、時間帯の参考計算には使用しません。",
+      "sourceId": "src-access-city-football",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "stadiumId": "sd-city-football",
+      "stationId": "st-tochigi",
+      "basis": "official_access",
+      "walkMinutes": null,
+      "accessMode": "bus",
+      "accessNote": "栃木駅からふれあいバスで隣接する遊楽々館へ。ナイトゲーム終了後は運行がないため、公式時刻表を確認してください。",
+      "sourceId": "src-access-city-football",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "stadiumId": "sd-nack5",
+      "stationId": "st-omiya",
+      "basis": "official_access",
+      "walkMinutes": 20,
+      "accessMode": "walk",
+      "accessNote": "大宮駅東口から徒歩約20分。",
+      "sourceId": "src-access-nack5",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "stadiumId": "sd-nack5",
+      "stationId": "st-omiya-koen",
+      "basis": "official_access",
+      "walkMinutes": 10,
+      "accessMode": "walk",
+      "accessNote": "施設のアクセス案内では大宮公園駅から徒歩約10分。施設のFAQには約15分の案内もあり、経路や入場口で所要時間が異なります。",
+      "sourceId": "src-access-nack5",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "stadiumId": "sd-nack5",
+      "stationId": "st-kita-omiya",
+      "basis": "official_access",
+      "walkMinutes": 10,
+      "accessMode": "walk",
+      "accessNote": "東武アーバンパークラインの北大宮駅から徒歩約10分。",
+      "sourceId": "src-access-nack5",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "stadiumId": "sd-big-swan",
+      "stationId": "st-niigata",
+      "basis": "official_access",
+      "walkMinutes": null,
+      "accessMode": "bus",
+      "accessNote": "新潟駅南口からスタジアム直行バス、または駅前から路線バスを利用。試合日の運行案内を確認してください。",
+      "sourceId": "src-access-big-swan",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "stadiumId": "sd-yamaha",
+      "stationId": "st-mikuriya",
+      "basis": "official_access",
+      "walkMinutes": 15,
+      "accessMode": "walk",
+      "accessNote": "ヤマハ発動機の施設案内では御厨駅から徒歩約15分。入場口や経路で所要時間は異なります。",
+      "sourceId": "src-access-yamaha",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "stadiumId": "sd-yamaha",
+      "stationId": "st-iwata",
+      "basis": "official_access",
+      "walkMinutes": null,
+      "accessMode": "bus",
+      "accessNote": "磐田駅から路線バスでヤマハ発動機または西貝塚北へ。バス停からの徒歩時間を駅からの徒歩時間として使用しません。",
+      "sourceId": "src-access-yamaha",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "stadiumId": "sd-fujieda",
+      "stationId": "st-fujieda",
+      "basis": "official_access",
+      "walkMinutes": null,
+      "accessMode": "bus",
+      "accessNote": "藤枝駅から有料シャトルバスを利用。試合ごとの運行案内を確認してください。",
+      "sourceId": "src-access-fujieda",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "stadiumId": "sd-oita-dome",
+      "stationId": "st-oita",
+      "basis": "official_access",
+      "walkMinutes": null,
+      "accessMode": "bus",
+      "accessNote": "大分駅の要町バス乗り場からシャトルバスを利用。試合ごとに運行状況が異なります。",
+      "sourceId": "src-access-oita-dome",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "stadiumId": "sd-shintomi",
+      "stationId": "st-hyuga-shintomi",
+      "basis": "official_access",
+      "walkMinutes": 12,
+      "accessMode": "walk",
+      "accessNote": "クラブのアクセス案内では日向新富駅から徒歩12分。",
+      "sourceId": "src-access-shintomi",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "stadiumId": "sd-tosu",
+      "stationId": "st-tosu",
+      "basis": "official_access",
+      "walkMinutes": 3,
+      "accessMode": "walk",
+      "accessNote": "鳥栖観光コンベンション協会の案内では鳥栖駅から徒歩3分。",
+      "sourceId": "src-access-tosu",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "stadiumId": "sd-satoyama",
+      "stationId": "st-imabari",
+      "basis": "official_access",
+      "walkMinutes": null,
+      "accessMode": "bus",
+      "accessNote": "今治駅からバスでイオンモール今治新都市へ、下車後徒歩10分。駅から全区間を歩く所要時間ではありません。",
+      "sourceId": "src-access-satoyama",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "stadiumId": "sd-naruto",
+      "stationId": "st-naruto",
+      "basis": "official_access",
+      "walkMinutes": 25,
+      "accessMode": "walk",
+      "accessNote": "鳴門駅からヴォルティスロード経由で徒歩約25分。ホームゲーム時のシャトルバスは公式案内を確認してください。",
+      "sourceId": "src-access-naruto",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "stadiumId": "sd-toyama",
+      "stationId": "st-toyama",
+      "basis": "official_access",
+      "walkMinutes": null,
+      "accessMode": "bus",
+      "accessNote": "富山駅から臨時直行バスまたは路線バスを利用。臨時便の時刻は試合ごとの案内を確認してください。",
+      "sourceId": "src-access-toyama",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "stadiumId": "sd-mitsuzawa",
+      "stationId": "st-mitsuzawa-kamicho",
+      "basis": "official_access",
+      "walkMinutes": 15,
+      "accessMode": "walk",
+      "accessNote": "横浜市営地下鉄の三ツ沢上町駅から徒歩約15分。",
+      "sourceId": "src-access-mitsuzawa",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "stadiumId": "sd-mitsuzawa",
+      "stationId": "st-yokohama",
+      "basis": "official_access",
+      "walkMinutes": null,
+      "accessMode": "bus",
+      "accessNote": "横浜駅西口からバスで三ツ沢総合グランド入口または市民病院へ。下車後徒歩2分は駅からの徒歩時間ではありません。",
+      "sourceId": "src-access-mitsuzawa",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "stadiumId": "sd-hiratsuka",
+      "stationId": "st-hiratsuka",
+      "basis": "official_access",
+      "walkMinutes": 25,
+      "accessMode": "walk",
+      "accessNote": "平塚駅西口から徒歩約25分。北口からのシャトルバスは別経路です。",
+      "sourceId": "src-access-hiratsuka",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "stadiumId": "sd-hiratsuka",
+      "stationId": "st-isehara",
+      "basis": "official_access",
+      "walkMinutes": null,
+      "accessMode": "bus",
+      "accessNote": "伊勢原駅南口からホームゲーム時のシャトルバスを利用。試合ごとの運行案内を確認してください。",
+      "sourceId": "src-access-hiratsuka",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "stadiumId": "sd-kose",
+      "stationId": "st-kofu",
+      "basis": "official_access",
+      "walkMinutes": null,
+      "accessMode": "bus",
+      "accessNote": "甲府駅南口からスタジアム直行シャトルバスを利用。試合ごとの運行案内を確認してください。",
+      "sourceId": "src-access-kose",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "stadiumId": "sd-kurokiri",
+      "stationId": "st-yamanokuchi",
+      "basis": "official_access",
+      "walkMinutes": 13,
+      "accessMode": "walk",
+      "accessNote": "JFLの会場案内では山之口駅から徒歩13分。入場口や経路で所要時間は異なります。",
+      "sourceId": "src-access-kurokiri",
+      "checkedOn": "2026-11-22"
+    },
+    {
+      "stadiumId": "sd-kokuritsu",
+      "stationId": "st-kokuritsu",
+      "basis": "official_access",
+      "walkMinutes": 1,
+      "accessMode": "walk",
+      "accessNote": "都営大江戸線A2出口から徒歩約1分。",
+      "sourceId": "src-access-kokuritsu",
+      "checkedOn": "2026-10-29"
+    },
+    {
+      "stadiumId": "sd-kokuritsu",
+      "stationId": "st-sendagaya",
+      "basis": "official_access",
+      "walkMinutes": 5,
+      "accessMode": "walk",
+      "accessNote": "徒歩約5分。混雑時の待ち時間は含みません。",
+      "sourceId": "src-access-kokuritsu",
+      "checkedOn": "2026-10-29"
+    },
+    {
+      "stadiumId": "sd-kokuritsu",
+      "stationId": "st-shinanomachi",
+      "basis": "official_access",
+      "walkMinutes": 5,
+      "accessMode": "walk",
+      "accessNote": "徒歩約5分。混雑時の待ち時間は含みません。",
+      "sourceId": "src-access-kokuritsu",
+      "checkedOn": "2026-10-29"
+    },
+    {
+      "stadiumId": "sd-kokuritsu",
+      "stationId": "st-gaienmae",
+      "basis": "official_access",
+      "walkMinutes": 9,
+      "accessMode": "walk",
+      "accessNote": "東京メトロ銀座線3番出口から徒歩約9分。",
+      "sourceId": "src-access-kokuritsu",
+      "checkedOn": "2026-10-29"
+    }
+  ],
+  "teams": [
+    {
+      "id": "team-sapporo",
+      "name": "北海道コンサドーレ札幌",
+      "defaultStadiumId": "sd-sapporo-dome",
+      "isDemo": false
+    },
+    {
+      "id": "team-hachinohe",
+      "name": "ヴァンラーレ八戸",
+      "defaultStadiumId": "sd-prifoods",
+      "isDemo": false
+    },
+    {
+      "id": "team-sendai",
+      "name": "ベガルタ仙台",
+      "defaultStadiumId": "sd-yurtec",
+      "isDemo": false
+    },
+    {
+      "id": "team-akita",
+      "name": "ブラウブリッツ秋田",
+      "defaultStadiumId": "sd-soyu",
+      "isDemo": false
+    },
+    {
+      "id": "team-yamagata",
+      "name": "モンテディオ山形",
+      "defaultStadiumId": "sd-ndsoft",
+      "isDemo": false
+    },
+    {
+      "id": "team-iwaki",
+      "name": "いわきＦＣ",
+      "defaultStadiumId": "sd-iwaki",
+      "isDemo": false
+    },
+    {
+      "id": "team-tochigi-city",
+      "name": "栃木シティ",
+      "defaultStadiumId": "sd-city-football",
+      "isDemo": false
+    },
+    {
+      "id": "team-omiya",
+      "name": "ＲＢ大宮アルディージャ",
+      "defaultStadiumId": "sd-nack5",
+      "isDemo": false
+    },
+    {
+      "id": "team-yokohamafc",
+      "name": "横浜ＦＣ",
+      "defaultStadiumId": "sd-mitsuzawa",
+      "isDemo": false
+    },
+    {
+      "id": "team-shonan",
+      "name": "湘南ベルマーレ",
+      "defaultStadiumId": "sd-hiratsuka",
+      "isDemo": false
+    },
+    {
+      "id": "team-kofu",
+      "name": "ヴァンフォーレ甲府",
+      "defaultStadiumId": "sd-kose",
+      "isDemo": false
+    },
+    {
+      "id": "team-niigata",
+      "name": "アルビレックス新潟",
+      "defaultStadiumId": "sd-big-swan",
+      "isDemo": false
+    },
+    {
+      "id": "team-toyama",
+      "name": "カターレ富山",
+      "defaultStadiumId": "sd-toyama",
+      "isDemo": false
+    },
+    {
+      "id": "team-iwata",
+      "name": "ジュビロ磐田",
+      "defaultStadiumId": "sd-yamaha",
+      "isDemo": false
+    },
+    {
+      "id": "team-fujieda",
+      "name": "藤枝ＭＹＦＣ",
+      "defaultStadiumId": "sd-fujieda",
+      "isDemo": false
+    },
+    {
+      "id": "team-tokushima",
+      "name": "徳島ヴォルティス",
+      "defaultStadiumId": "sd-naruto",
+      "isDemo": false
+    },
+    {
+      "id": "team-imabari",
+      "name": "ＦＣ今治",
+      "defaultStadiumId": "sd-satoyama",
+      "isDemo": false
+    },
+    {
+      "id": "team-tosu",
+      "name": "サガン鳥栖",
+      "defaultStadiumId": "sd-tosu",
+      "isDemo": false
+    },
+    {
+      "id": "team-oita",
+      "name": "大分トリニータ",
+      "defaultStadiumId": "sd-oita-dome",
+      "isDemo": false
+    },
+    {
+      "id": "team-miyazaki",
+      "name": "テゲバジャーロ宮崎",
+      "defaultStadiumId": "sd-shintomi",
+      "isDemo": false
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-access-ecopa",
+      "title": "エコパ よくある質問・アクセス",
+      "url": "https://www.ecopa.jp/question/",
+      "checkedOn": "2026-11-22",
+      "purpose": "venue_station_reference"
+    },
+    {
+      "id": "src-access-sapporo-dome",
+      "title": "大和ハウス プレミストドーム 地下鉄でお越しの方",
+      "url": "https://www.sapporo-dome.co.jp/access/subway/",
+      "checkedOn": "2026-11-22",
+      "purpose": "venue_station_reference"
+    },
+    {
+      "id": "src-access-atsubetsu",
+      "title": "北海道コンサドーレ札幌 スタジアムアクセス",
+      "url": "https://www.consadole-sapporo.jp/guide/stadium-access/",
+      "checkedOn": "2026-11-22",
+      "purpose": "venue_station_reference"
+    },
+    {
+      "id": "src-access-hakodate",
+      "title": "函館市 函館どつくスポーツガーデン施設案内",
+      "url": "https://www.city.hakodate.hokkaido.jp/docs/2014012100465/",
+      "checkedOn": "2026-11-22",
+      "purpose": "venue_station_reference"
+    },
+    {
+      "id": "src-access-prifoods",
+      "title": "ヴァンラーレ八戸 スタジアム・アクセス",
+      "url": "https://vanraure.net/stadium",
+      "checkedOn": "2026-11-22",
+      "purpose": "venue_station_reference"
+    },
+    {
+      "id": "src-access-prifoods-hachinohe",
+      "title": "ヴァンラーレ八戸 2026年11月25日試合情報・アクセス",
+      "url": "https://vanraure.net/archives/726820",
+      "checkedOn": "2026-11-22",
+      "purpose": "venue_station_reference"
+    },
+    {
+      "id": "src-access-ndsoft",
+      "title": "モンテディオ山形 スタジアムアクセス",
+      "url": "https://www.montedioyamagata.jp/match/access/",
+      "checkedOn": "2026-11-22",
+      "purpose": "venue_station_reference"
+    },
+    {
+      "id": "src-access-ndsoft-tendo-minami",
+      "title": "モンテディオ山形 天童南駅からのモンテロード案内",
+      "url": "https://www.montedioyamagata.jp/news/p/10456/",
+      "checkedOn": "2026-11-22",
+      "purpose": "venue_station_reference"
+    },
+    {
+      "id": "src-access-soyu",
+      "title": "ブラウブリッツ秋田 ソユースタジアム案内",
+      "url": "https://blaublitz.jp/guide/yabase",
+      "checkedOn": "2026-11-22",
+      "purpose": "venue_station_reference"
+    },
+    {
+      "id": "src-access-yurtec",
+      "title": "ベガルタ仙台 スタジアム案内",
+      "url": "https://www.vegalta.co.jp/game/stadium.html",
+      "checkedOn": "2026-11-22",
+      "purpose": "venue_station_reference"
+    },
+    {
+      "id": "src-access-iwaki",
+      "title": "いわきFC ハワイアンズスタジアムいわき案内",
+      "url": "https://iwakifc.com/hawaiians-stadium/",
+      "checkedOn": "2026-11-22",
+      "purpose": "venue_station_reference"
+    },
+    {
+      "id": "src-access-city-football",
+      "title": "栃木シティ スタジアム情報",
+      "url": "https://tochigi-city.com/watching/stadium/",
+      "checkedOn": "2026-11-22",
+      "purpose": "venue_station_reference"
+    },
+    {
+      "id": "src-access-nack5",
+      "title": "NACK5スタジアム大宮 アクセス",
+      "url": "https://www.omiyaparksoccerstadium.com/access",
+      "checkedOn": "2026-11-22",
+      "purpose": "venue_station_reference"
+    },
+    {
+      "id": "src-access-big-swan",
+      "title": "アルビレックス新潟 スタジアムアクセス",
+      "url": "https://www.albirex.co.jp/guide/access/",
+      "checkedOn": "2026-11-22",
+      "purpose": "venue_station_reference"
+    },
+    {
+      "id": "src-access-yamaha",
+      "title": "ヤマハ発動機 ヤマハスタジアム所在地・アクセス",
+      "url": "https://global.yamaha-motor.com/jp/profile/map/019/",
+      "checkedOn": "2026-11-22",
+      "purpose": "venue_station_reference"
+    },
+    {
+      "id": "src-access-fujieda",
+      "title": "藤枝MYFC スタジアムアクセス",
+      "url": "https://myfc.co.jp/stadium/",
+      "checkedOn": "2026-11-22",
+      "purpose": "venue_station_reference"
+    },
+    {
+      "id": "src-access-oita-dome",
+      "title": "大分トリニータ スタジアムアクセス",
+      "url": "https://www.oita-trinita.co.jp/access/",
+      "checkedOn": "2026-11-22",
+      "purpose": "venue_station_reference"
+    },
+    {
+      "id": "src-access-shintomi",
+      "title": "テゲバジャーロ宮崎 アクセスについて",
+      "url": "https://tegevajaro.com/club/stadium/access",
+      "checkedOn": "2026-11-22",
+      "purpose": "venue_station_reference"
+    },
+    {
+      "id": "src-access-tosu",
+      "title": "鳥栖観光コンベンション協会 駅前不動産スタジアム",
+      "url": "https://tosu-kanko.jp/stadium.html",
+      "checkedOn": "2026-11-22",
+      "purpose": "venue_station_reference"
+    },
+    {
+      "id": "src-access-satoyama",
+      "title": "アシックス里山スタジアム 交通アクセス",
+      "url": "https://satoyamastadium.com/access/",
+      "checkedOn": "2026-11-22",
+      "purpose": "venue_station_reference"
+    },
+    {
+      "id": "src-access-naruto",
+      "title": "徳島ヴォルティス スタジアムアクセス",
+      "url": "https://vortis.jp/stadium/access/",
+      "checkedOn": "2026-11-22",
+      "purpose": "venue_station_reference"
+    },
+    {
+      "id": "src-access-toyama",
+      "title": "カターレ富山 スタジアムアクセス",
+      "url": "https://www.kataller.co.jp/game/stadium/",
+      "checkedOn": "2026-11-22",
+      "purpose": "venue_station_reference"
+    },
+    {
+      "id": "src-access-mitsuzawa",
+      "title": "横浜FC 試合会場アクセス",
+      "url": "https://yokohamafc.com/guide/access-map/",
+      "checkedOn": "2026-11-22",
+      "purpose": "venue_station_reference"
+    },
+    {
+      "id": "src-access-hiratsuka",
+      "title": "湘南ベルマーレ スタジアムアクセス",
+      "url": "https://www.bellmare.co.jp/stadium/access",
+      "checkedOn": "2026-11-22",
+      "purpose": "venue_station_reference"
+    },
+    {
+      "id": "src-access-kose",
+      "title": "ヴァンフォーレ甲府 スタジアムアクセス",
+      "url": "https://www.ventforet.jp/guide/stadium_access.html",
+      "checkedOn": "2026-11-22",
+      "purpose": "venue_station_reference"
+    },
+    {
+      "id": "src-access-kurokiri",
+      "title": "日本フットボールリーグ KUROKIRI STADIUMアクセス",
+      "url": "https://www.jfl.or.jp/jfl-pc/view/s.php?a=2614",
+      "checkedOn": "2026-11-22",
+      "purpose": "venue_station_reference"
+    },
+    {
+      "id": "src-access-kokuritsu",
+      "title": "MUFGスタジアム 公式アクセス",
+      "url": "https://jns-e.com/access/",
+      "checkedOn": "2026-10-29",
+      "purpose": "venue_station_reference"
+    }
+  ]
+}

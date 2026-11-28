@@ -6,7 +6,10 @@ app/playwright-report/
 .qa/
 data/j1.previous.json
 data/j1.pending.json
+data/j2.previous.json
+data/j2.pending.json
 data/*.pending
 data/sources/*.pending
+data/sources/*.pending.json
 data/.collection.lock
 data/.update-stage-*/

@@ -20,7 +20,7 @@ export function validateCollection(value: unknown): CollectionInfo {
   }
   const ids = new Set<string>(), paths = new Set<string>();
   for (const row of value.snapshots) {
-    if (!object(row) || typeof row.id !== 'string' || !validTime(row.checkedAt) || typeof row.dateJst !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(row.dateJst) || typeof row.path !== 'string' || !/^data\/history\/j1-\d{8}T\d{9}Z\.json\.gz$/.test(row.path) || typeof row.sha256 !== 'string' || !/^[a-f0-9]{64}$/.test(row.sha256) || !Number.isSafeInteger(row.matchCount) || Number(row.matchCount) <= 0 || ids.has(row.id) || paths.has(row.path)) return fail();
+    if (!object(row) || typeof row.id !== 'string' || !validTime(row.checkedAt) || typeof row.dateJst !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(row.dateJst) || typeof row.path !== 'string' || !/^data\/history\/j[12]-\d{8}T\d{9}Z\.json\.gz$/.test(row.path) || typeof row.sha256 !== 'string' || !/^[a-f0-9]{64}$/.test(row.sha256) || !Number.isSafeInteger(row.matchCount) || Number(row.matchCount) <= 0 || ids.has(row.id) || paths.has(row.path)) return fail();
     const jst = new Date(Date.parse(row.checkedAt) + 9 * 3_600_000).toISOString().slice(0, 10);
     if (row.dateJst !== jst || row.id !== row.checkedAt || (value.lastSuccessAt && Date.parse(row.checkedAt) > Date.parse(value.lastSuccessAt))) return fail();
     ids.add(row.id); paths.add(row.path);

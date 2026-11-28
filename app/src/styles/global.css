@@ -302,6 +302,8 @@ dialog textarea { width: 100%; min-height: 120px; border: 1px solid var(--inputB
 .real-banner .demo-label { background: var(--realText); color: var(--surface); }
 .stale-banner { background: var(--arrivalSoft); color: var(--arrival); }
 .real-banner a { white-space: nowrap; font-weight: 700; }
+.league-switch { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+.league-switch a[aria-current="page"] { background: var(--primary); color: var(--onPrimary); border-color: var(--primary); }
 .match-overview > div.info-note { display: block; }
 .match-overview > div.info-note > * + * { margin-top: 8px; }
 .match-overview > div.info-note > a { display: inline-block; }

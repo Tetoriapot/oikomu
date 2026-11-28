@@ -16,16 +16,17 @@ function visit(value, fn) {
   fn(value);
   for (const item of Object.values(value)) visit(item, fn);
 }
-export function parseSchedule(html) {
+export function parseSchedule(html, league = 'j1') {
+  if (!['j1', 'j2'].includes(league)) throw new Error('対象リーグが不正です。');
   const rows = new Map();
   for (const record of flightRecords(html)) visit(record, group => {
-    if (group.gameKindId !== 2 || group.leagueName !== 'j1' || !Array.isArray(group.matches)) return;
+    if (group.gameKindId !== (league === 'j1' ? 2 : 6) || group.leagueName !== league || !Array.isArray(group.matches)) return;
     if (!/^\$D\d{4}-\d{2}-\d{2}T/.test(group.matchDate)) throw new Error('公式日程の日付を読み取れません。');
     const round = Number(/^第(\d+)節$/.exec(group.seasonText)?.[1]);
     if (!round) throw new Error('節を読み取れません。');
     for (const m of group.matches) {
       if (!m.homeTeam?.fullName || !m.awayTeam?.fullName || !m.stadiumFullName || !m.time || !['game-over', 'ticket', 'cancelled', 'postponed'].includes(m.state)) throw new Error('未対応の試合情報が含まれています。');
-      if (!/^\/match\/j1\/\d{4}\/\d{6}$/.test(m.detailHref)) throw new Error('公式試合URLが不正です。');
+      if (!new RegExp(`^/match/${league}/\\d{4}/\\d{6}$`).test(m.detailHref)) throw new Error('公式試合URLが不正です。');
       const row = { officialId: m.id, date: group.matchDate.slice(2, 12), round, state: m.state, time: m.time,
         home: m.homeTeam.fullName, away: m.awayTeam.fullName, stadium: m.stadiumFullName,
         url: `https://www.jleague.jp${m.detailHref}/` };
@@ -61,16 +62,18 @@ export function noteDates(note, season) {
 }
 const normalize = value => value.normalize('NFKC').toLowerCase().replace(/\s+/g, '');
 const jstDate = value => new Date(Date.parse(value) + 9 * 3_600_000).toISOString().slice(0, 10);
-export function buildDataset(raw, access, previous, validate) {
+export function buildDataset(raw, access, previous, validate, league = 'j1') {
+  if (!['j1', 'j2'].includes(league)) throw new Error('対象リーグが不正です。');
   if (raw.season !== access.season || raw.matches.length !== 380) throw new Error('対象シーズンの全380試合が揃っていません。');
   const matches = [], sources = [...access.sources], pairs = new Set(), perTeam = new Map(), perRound = new Map();
   for (const row of raw.matches) {
+    if (!new RegExp(`^https://www\\.jleague\\.jp/match/${league}/\\d{4}/\\d{6}/$`).test(row.url)) throw new Error('公式試合URLのリーグが一致しません。');
     const home = access.teams.find(t => normalize(t.name) === normalize(row.home));
     const away = access.teams.find(t => normalize(t.name) === normalize(row.away));
     if (!home || !away || home.id === away.id) throw new Error(`クラブの対応を確認してください: ${row.home} / ${row.away}`);
     const stadium = row.stadium === '未定' ? null : access.stadiums.find(s => [s.name, ...s.aliases].some(n => normalize(n) === normalize(row.stadium)));
     if (stadium === undefined) throw new Error(`会場のアクセスを登録してください: ${row.stadium}`);
-    const id = `j1-${raw.season}-${home.id.slice(5)}-${away.id.slice(5)}`;
+    const id = `${league}-${raw.season}-${home.id.slice(5)}-${away.id.slice(5)}`;
     if (pairs.has(id)) throw new Error('同じホーム・アウェイの試合が重複しています。');
     pairs.add(id);
     perTeam.set(home.id, (perTeam.get(home.id) ?? 0) + 1);
@@ -79,7 +82,7 @@ export function buildDataset(raw, access, previous, validate) {
     const sourceId = `src-${id}`;
     sources.push({ id: sourceId, title: `Jリーグ公式 第${row.round}節 ${row.home} vs ${row.away}`, url: row.url, checkedOn: jstDate(row.checkedAt), purpose: 'match_schedule' });
     const status = row.state === 'game-over' ? 'completed' : row.state === 'cancelled' ? 'cancelled' : row.state === 'postponed' ? 'postponed' : dates.candidateDates.length ? 'date_tbd' : !stadium ? 'venue_tbd' : row.time === '未定' ? 'time_tbd' : 'scheduled';
-    const match = { id, competitionName: '2026/27 明治安田J1リーグ', homeTeamId: home.id, awayTeamId: away.id,
+    const match = { id, competitionName: `${raw.season.replace('-', '/')} 明治安田${league.toUpperCase()}リーグ`, homeTeamId: home.id, awayTeamId: away.id,
       matchDate: row.date, kickoffLocalTime: ['scheduled', 'completed'].includes(status) ? row.time : null,
       stadiumId: stadium?.id ?? null, status, history: [], isDemo: false, sourceId, note: row.note,
       round: row.round, checkedAt: row.checkedAt, ...dates };
@@ -95,10 +98,10 @@ export function buildDataset(raw, access, previous, validate) {
   if (perTeam.size !== 20 || [...perTeam.values()].some(n => n !== 19) || perRound.size !== 38 || [...perRound.values()].some(n => n !== 10)) throw new Error('クラブ別・節別の試合数が一致しません。');
   const rangeStart = `${raw.season.slice(0, 4)}-08-01`, rangeEnd = `${Number(raw.season.slice(0, 4)) + 1}-06-30`;
   const dataset = {
-    meta: { schemaVersion: 2, mode: 'j1', createdOn: previous?.meta.createdOn ?? jstDate(raw.updatedAt), timeZone: 'Asia/Tokyo',
+    meta: { schemaVersion: 2, mode: league, createdOn: previous?.meta.createdOn ?? jstDate(raw.updatedAt), timeZone: 'Asia/Tokyo',
       referenceDate: [rangeStart, jstDate(raw.updatedAt), rangeEnd].sort()[1], rangeStart, rangeEnd, season: raw.season, updatedAt: raw.updatedAt,
-      scheduleUrl: `https://www.jleague.jp/j1/match/search-list/?category=j1&period=custom&startdate=${rangeStart}&enddate=${rangeEnd}`, freshnessDays: 7,
-      notice: 'デモ版・実験公開中。J1公式日程の確認時点の情報です。公開版は毎日0:00（日本時間）に取得を開始します。反映の遅れや失敗があるため、最新の公式案内も確認してください。' },
+      scheduleUrl: `https://www.jleague.jp/${league}/match/search-list/?category=${league}&period=custom&startdate=${rangeStart}&enddate=${rangeEnd}`, freshnessDays: 7,
+      notice: `デモ版・実験公開中。${league.toUpperCase()}公式日程の確認時点の情報です。公開版は毎日0:00（日本時間）に取得を開始します。反映の遅れや失敗があるため、最新の公式案内も確認してください。` },
     regions: access.regions, stations: access.stations, stadiums: access.stadiums, accessLinks: access.accessLinks,
     teams: access.teams, matches: matches.sort((a,b) => a.matchDate.localeCompare(b.matchDate) || a.id.localeCompare(b.id)),
     coverage: access.stadiums.map(s => ({ stadiumId: s.id, startDate: rangeStart, endDate: rangeEnd, state: 'official_snapshot' })), sources,

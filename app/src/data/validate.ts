@@ -8,6 +8,12 @@ const officialHosts = new Set([
   'sangastadium-by-kyocera.jp', 'www.gamba-osaka.net', 'www.cerezo.jp', 'nagaipark.com',
   'www.noevir-stadium.jp', 'www.fagiano-okayama.com', 'www.sanfrecce.co.jp', 'www.avispa.co.jp',
   'www.nagasakistadiumcity.com',
+  'www.sapporo-dome.co.jp', 'www.consadole-sapporo.jp', 'www.city.hakodate.hokkaido.jp',
+  'vanraure.net', 'www.montedioyamagata.jp', 'blaublitz.jp', 'www.vegalta.co.jp', 'iwakifc.com',
+  'tochigi-city.com', 'www.omiyaparksoccerstadium.com', 'www.albirex.co.jp', 'global.yamaha-motor.com',
+  'myfc.co.jp', 'www.oita-trinita.co.jp', 'tegevajaro.com', 'tosu-kanko.jp', 'satoyamastadium.com',
+  'vortis.jp', 'www.kataller.co.jp', 'yokohamafc.com', 'www.bellmare.co.jp', 'www.ventforet.jp',
+  'www.jfl.or.jp', 'www.ecopa.jp',
 ]);
 export function safeAccessUrl(value: string): boolean {
   try {
@@ -49,11 +55,15 @@ export function validateDataset(input: unknown): DemoDataset {
   for (const key of ['createdOn', 'referenceDate', 'rangeStart', 'rangeEnd', 'notice']) string(input.meta[key]);
   const data = input as unknown as DemoDataset;
   const demo = data.meta.mode === 'demo';
-  assert(((demo && data.meta.schemaVersion === 1) || (data.meta.mode === 'j1' && data.meta.schemaVersion === 2)) && data.meta.timeZone === 'Asia/Tokyo', 'データ設定を確認してください。');
+  assert(((demo && data.meta.schemaVersion === 1) || (['j1', 'j2', 'jleague'].includes(data.meta.mode) && data.meta.schemaVersion === 2)) && data.meta.timeZone === 'Asia/Tokyo', 'データ設定を確認してください。');
   const timestamp = (value: unknown) => typeof value === 'string' && /(Z|[+-]\d{2}:\d{2})$/.test(value) && Number.isFinite(Date.parse(value));
   if (!demo) {
     assert(typeof data.meta.season === 'string' && /^\d{4}-\d{2}$/.test(data.meta.season), 'シーズンが不正です。');
     assert(timestamp(data.meta.updatedAt) && data.meta.scheduleUrl && safeAccessUrl(data.meta.scheduleUrl) && Number.isInteger(data.meta.freshnessDays) && data.meta.freshnessDays! > 0, '更新情報が不正です。');
+    if (data.meta.leagueUpdates !== undefined) {
+      object(data.meta.leagueUpdates);
+      for (const league of ['j1', 'j2'] as const) assert(timestamp(data.meta.leagueUpdates[league]) && Date.parse(data.meta.leagueUpdates[league]) <= Date.parse(data.meta.updatedAt!), 'リーグ別の更新情報が不正です。');
+    }
   }
   for (const value of [data.meta.createdOn, data.meta.referenceDate, data.meta.rangeStart, data.meta.rangeEnd]) assert(validDate(value), '日付が不正です。');
   assert(data.meta.rangeStart <= data.meta.referenceDate && data.meta.referenceDate <= data.meta.rangeEnd, '収録期間が不正です。');

@@ -2,7 +2,7 @@ import { test, expect, chromium, useReferenceData } from './fixtures';
 import { mkdir, writeFile } from 'node:fs/promises';
 
 test('time explanation opens evidence, preserves search context and favorites', async ({ page }) => {
-  await page.goto('/#/search?date=2026-11-07&place=station:st-tobitakyu&view=list');
+  await page.goto('/?data=j1#/search?date=2026-11-07&place=station:st-tobitakyu&view=list');
   await page.getByRole('button', { name: '飛田給駅をお気に入りに登録' }).click();
   await page.locator('.time-windows').getByRole('link', { name: '時間帯の検証結果・参照リンク' }).click();
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('検証・参照リンク');
@@ -18,7 +18,7 @@ test('time explanation opens evidence, preserves search context and favorites', 
 });
 
 test('reference list has safe URLs, limitations, all input times and existing official sources', async ({ page }) => {
-  await page.goto('/#/sources');
+  await page.goto('/?data=j1#/sources');
   await page.getByRole('button', { name: '参照URL一覧へ' }).click();
   await expect(page.locator('#references-title')).toBeFocused();
   await expect(page.locator('.reference-card')).toHaveCount(8);
@@ -50,7 +50,7 @@ test('demo is retained and links to the real-data assessment explicitly', async 
 
 test('invalid evidence shows a recoverable error without blocking existing search', async ({ page }) => {
   await page.route('**/data/time-evidence.json*', route => route.fulfill({ contentType: 'text/javascript', body: 'export default {schemaVersion:0};' }));
-  await page.goto('/#/sources');
+  await page.goto('/?data=j1#/sources');
   await expect(page.getByRole('alert')).toContainText('検証資料を読み込めませんでした');
   await page.getByRole('link', { name: '検索に戻る', exact: true }).click();
   await expect(page.getByRole('heading', { name: '日付と駅から試合を探す' })).toBeVisible();
@@ -62,7 +62,7 @@ for (const width of [360, 390, 768, 1440]) test(`evidence page at ${width}px sup
   page.on('pageerror', error => errors.push(error.message));
   page.on('console', message => { if (message.type() === 'error') errors.push(message.text()); });
   page.on('request', request => { if (!request.url().startsWith('http://127.0.0.1:5187')) external.push(request.url()); });
-  await page.goto('/#/sources?date=2026-11-07');
+  await page.goto('/?data=j1#/sources?date=2026-11-07');
   await expect(page.getByRole('heading', { level: 1, name: '検証・参照リンク' })).toBeVisible();
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   await page.screenshot({ path: `../.qa/time-evidence/sources-${width}.png` });
@@ -90,7 +90,7 @@ test('evidence and source URLs remain readable at 200% zoom', async ({}, testInf
   await useReferenceData(context);
   try {
     const page = context.pages()[0];
-    await page.goto('http://127.0.0.1:5187/#/sources');
+    await page.goto('http://127.0.0.1:5187/?data=j1#/sources');
     await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
     expect(await page.evaluate(() => devicePixelRatio)).toBe(2);
     await page.getByRole('button', { name: '参照URL一覧へ' }).click();

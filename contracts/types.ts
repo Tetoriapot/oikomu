@@ -1,6 +1,7 @@
 // オイコム デモの入力契約。型だけではJSONの実行時検証にならない。
 export type DateKey = string; // 実在する YYYY-MM-DD を実行時に検証
 export type LocalTime = string; // HH:mm、00:00〜23:59
+export type DatasetMode = 'demo' | 'j1' | 'j2' | 'jleague';
 export type MatchStatus = 'scheduled' | 'time_tbd' | 'venue_tbd' | 'postponed' | 'cancelled' | 'date_tbd' | 'completed';
 export interface Region { id: string; name: string; aliases: string[]; }
 export interface Station { id: string; name: string; kana: string; regionId: string; aliases: string[]; sortOrder: number; }
@@ -32,15 +33,16 @@ export interface Source { id: string; title: string; url: string; checkedOn: Dat
 export interface DemoRules {
   version: string; arrivalStartBeforeMinutes: number; arrivalEndBeforeMinutes: number;
   matchEndEarliestAfterMinutes: number; matchEndLatestAfterMinutes: number;
-  // J1 only. Omission preserves the previous departure start for older datasets.
+  // Official datasets. Omission preserves the previous departure start for older datasets.
   earlyDepartureAfterMinutes?: number;
   departureTailMinutes: number; validatedForRealUse: false;
 }
 export interface DemoDataset {
   meta: {
-    schemaVersion: 1 | 2; mode: 'demo' | 'j1'; createdOn: DateKey; timeZone: 'Asia/Tokyo';
+    schemaVersion: 1 | 2; mode: DatasetMode; createdOn: DateKey; timeZone: 'Asia/Tokyo';
     referenceDate: DateKey; rangeStart: DateKey; rangeEnd: DateKey; notice: string;
     season?: string; updatedAt?: string; scheduleUrl?: string; freshnessDays?: number;
+    leagueUpdates?: { j1: string; j2: string };
   };
   regions: Region[]; stations: Station[]; stadiums: Stadium[]; accessLinks: AccessLink[];
   teams: Team[]; matches: Match[]; coverage: Coverage[]; sources: Source[]; rules: DemoRules;

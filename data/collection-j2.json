@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "lastSuccessAt": "2026-11-21T15:07:55.229Z",
+  "latestAttempt": null,
+  "snapshots": [
+    {
+      "id": "2026-11-21T15:07:55.229Z",
+      "checkedAt": "2026-11-21T15:07:55.229Z",
+      "dateJst": "2026-11-22",
+      "path": "data/history/j2-20261121T150755229Z.json.gz",
+      "matchCount": 380,
+      "sha256": "af2c78dd9ea09ac44422e28e2400c654ca712169b471e2d756ff956c9ac924d3"
+    }
+  ]
+}

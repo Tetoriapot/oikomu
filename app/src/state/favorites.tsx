@@ -26,9 +26,9 @@ export function saveFavorites(storage: Pick<Storage, 'setItem' | 'removeItem'>, 
     return true;
   } catch { return false; }
 }
-interface FavoritesState { ids: string[]; message: string; toggle: (id: string) => void; clear: () => void }
+interface FavoritesState { ids: string[]; totalCount: number; message: string; toggle: (id: string) => void; clear: () => void }
 const FavoritesContext = createContext<FavoritesState | null>(null);
-export function FavoritesProvider({ knownIds, children, storageKey = FAVORITES_KEY }: { knownIds: string[]; children: ReactNode; storageKey?: string }) {
+export function FavoritesProvider({ knownIds, visibleIds = knownIds, children, storageKey = FAVORITES_KEY }: { knownIds: string[]; visibleIds?: string[]; children: ReactNode; storageKey?: string }) {
   const [state, setState] = useState(() => {
     try { return loadFavorites(localStorage, knownIds, storageKey); } catch { return { ids: [], message: MEMORY_NOTICE }; }
   });
@@ -46,7 +46,7 @@ export function FavoritesProvider({ knownIds, children, storageKey = FAVORITES_K
     addEventListener('storage', sync);
     return () => removeEventListener('storage', sync);
   }, [knownIds, storageKey]);
-  return <FavoritesContext value={{ ...state, toggle: id => {
+  return <FavoritesContext value={{ ...state, ids: state.ids.filter(id => visibleIds.includes(id)), totalCount: state.ids.length, toggle: id => {
     if (!knownIds.includes(id)) return;
     persist(state.ids.includes(id) ? state.ids.filter(x => x !== id) : [...state.ids, id]);
   }, clear: () => persist([], true) }}>{children}</FavoritesContext>;
