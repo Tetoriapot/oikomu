@@ -11,6 +11,7 @@ function positive(value: unknown) { number(value); check(value > 0); }
 function url(value: unknown) { text(value); const parsed = new URL(value); check(parsed.protocol === 'https:' && !parsed.username && !parsed.password); }
 function date(value: unknown) { text(value); check(/^\d{4}-\d{2}-\d{2}$/.test(value) && new Date(`${value}T00:00:00Z`).toISOString().slice(0, 10) === value); }
 function time(value: unknown) { text(value); check(/^([01]\d|2[0-3]):[0-5]\d$/.test(value)); }
+export { check, record, list, text, number, positive, url, date, time };
 function rules(value: unknown) {
   record(value);
   for (const key of ['arrivalStartBeforeMinutes', 'arrivalEndBeforeMinutes', 'matchEndEarliestAfterMinutes', 'matchEndLatestAfterMinutes', 'departureTailMinutes']) positive(value[key]);
@@ -31,6 +32,7 @@ export function validateTimeEvidence(value: unknown): TimeEvidence {
     for (const key of ['id', 'title', 'publisher', 'period', 'kind', 'location', 'finding', 'use', 'limitation']) text(source[key]);
     text(source.id); check(!ids.has(source.id)); ids.add(source.id); url(source.url);
     if (source.relatedUrl !== undefined) url(source.relatedUrl);
+    if (source.stationId !== undefined) text(source.stationId);
   }
   const reference = (id: unknown) => { text(id); check(ids.has(id)); };
   record(value.duration); reference(value.duration.sourceId); reference(value.duration.halftimeSourceId); positive(value.duration.halftimeSeconds);

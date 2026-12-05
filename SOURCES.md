@@ -55,6 +55,17 @@
 
 ## 時間検証の参照URL
 
+2026年12月6日に以下の資料を追加した。各試合の記録票と各調査の詳しい出典はアプリの「検証・参照リンク」で開ける。
+
+|資料|確認した内容|
+|---|---|
+|[Jリーグデータサイトの月別結果](https://data.j-league.or.jp/SFMS01/search?competition_years=2026&section_months=12)|開催日、公式記録の開始時刻、対戦と結果。アプリから各月・各試合の原資料に移動できる。|
+|[G大阪の公式速報](https://www.gamba-osaka.net/c/game/2627/1047.html)・[J2の公式速報](https://www.jleague.jp/match/j2/2026/120511/live-commentary/)|G大阪の前後半終了の経過分と、J2の時刻付き最終プレー。|
+|[日本サッカー協会の天皇杯公式記録](https://www.jfa.jp/match/emperorscup_2026/schedule_result/)|3回戦全16試合の開始時刻、試合所要時間、延長・PK戦の有無。|
+|[国土交通省の区間別混雑率](https://www.mlit.go.jp/report/press/content/002015142.pdf)・[札幌市交通局の週別混雑図](https://www.city.sapporo.jp/st/s110/158367.html)|平日朝の時間帯、区間、列車の方向。札幌は各月の調査週を選べる。|
+|[鹿島の来場者移動調査](https://www.antlers.co.jp/blogs/news/260630ez5xeu)|ホーム9試合の会場到着時刻と交通手段。|
+|[飛田給駅の臨時停車](https://www.ajinomotostadium.com/schedule/2026/1205_16304.php)・[埼玉高速鉄道の臨時ダイヤ](https://staging-www.s-rail.co.jp/news/2026/668.html)・[亀岡駅の増便](https://www.sanga-fc.jp/index.php/news/detail/22149)・[泉中央駅の増便方針](https://www.kotsu.city.sendai.jp/subway/vegalta-zoubin/)|試合日の運行計画、帰宅時の列車の方向、混雑時の事業者の対応。|
+
 確認日2026-10-29。アプリの`#/sources`にも、以下のURLと対象期間・使い方・限界を掲載しています。比較用の数値は`data/time-evidence.json`、判定方法は[時間帯の過去資料照合](docs/09_TIME_VALIDATION.md)を参照してください。
 
 |資料|採用した内容と対象|使える範囲|

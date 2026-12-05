@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "reviewedOn": "2026-10-29",
+  "reviewedOn": "2026-12-06",
   "reviewedRuleVersion": "reference-early-departure-v2",
   "reviewedRules": {"arrivalStartBeforeMinutes": 150, "arrivalEndBeforeMinutes": 15, "matchEndEarliestAfterMinutes": 110, "matchEndLatestAfterMinutes": 130, "departureTailMinutes": 90, "earlyDepartureAfterMinutes": 60},
   "baselineReview": {
@@ -104,6 +104,54 @@
       "finding": "決勝では試合終了、表彰式、インタビューのタイミングで退場のピークを確認し、分散退場の影響も報告されています。",
       "use": "試合後イベントが退場時間を変えることを確認しました。数値の校正には使用していません。",
       "limitation": "J1リーグ戦ではなく、コロナ禍の天皇杯です。現在のJ1へそのまま適用できません。"
+    },
+    {
+      "id": "time-ajino-20261205", "stationId": "st-tobitakyu",
+      "title": "東京ヴェルディ対京都の飛田給駅臨時停車時刻", "publisher": "味の素スタジアム",
+      "url": "https://www.ajinomotostadium.com/schedule/2026/1205_16304.php",
+      "period": "2026-12-05、14時開始予定", "kind": "試合日の運行計画", "location": "交通臨時便の上下線時刻表",
+      "finding": "飛田給駅では、試合前の12:50〜13:42に11本が到着し、試合後の16:11〜16:52に9本が出発する計画でした。",
+      "use": "会場が案内した開始予定時刻を基準に、来場・帰宅の目安と各列車の時刻を照合しました。", "limitation": "この時刻表から乗客数やホームでの待ち時間は分かりません。"
+    },
+    {
+      "id": "time-urawa-20261205", "stationId": "st-urawamisono",
+      "title": "浦和対名古屋の臨時ダイヤ", "publisher": "埼玉高速鉄道",
+      "url": "https://staging-www.s-rail.co.jp/news/2026/668.html",
+      "period": "2026-12-05、14時開始予定", "kind": "試合日の運行計画", "location": "お知らせ本文と臨時ダイヤのPDF",
+      "finding": "埼玉高速鉄道は試合に合わせて臨時列車を設定し、浦和美園駅と東川口駅のきっぷ売り場で混雑を見込んでいました。",
+      "use": "帰宅時に列車の増発や乗車券購入の待ち時間を考慮する例です。", "limitation": "公表時点の見込みです。当日の待ち時間は公表資料からは分かりません。"
+    },
+    {
+      "id": "time-kyoto-20261128", "stationId": "st-kameoka",
+      "title": "京都対C大阪の試合後の増便", "publisher": "京都サンガF.C.",
+      "url": "https://www.sanga-fc.jp/index.php/news/detail/22149",
+      "period": "2026-11-28", "kind": "試合日の運行計画", "location": "電車でのアクセス・試合終了後",
+      "finding": "試合後にJR嵯峨野線で亀岡から嵯峨嵐山・二条・京都方面へ向かう列車の増便が案内されました。",
+      "use": "帰りの列車を調べる際に、試合日と列車の方向を確認できます。", "limitation": "当日の乗車率や改札の通過人数は掲載されていません。"
+    },
+    {
+      "id": "time-sapporo-20261127", "stationId": "st-fukuzumi",
+      "title": "札幌市営地下鉄の朝の混雑状況", "publisher": "札幌市交通局",
+      "url": "https://www.city.sapporo.jp/st/s110/158367.html",
+      "period": "2026-11-24〜11-27の平日4日間", "kind": "列車内の混雑実績", "location": "11月第4週の東豊線・福住発栄町方面",
+      "finding": "8:20〜8:29の欄では、学園前から豊水すすきのまでが「混んでいる」に該当します。同じ列車でも区間によって混み方が変わります。",
+      "use": "福住駅を通る東豊線で、列車の方向と区間を指定して朝の混雑を確認しました。", "limitation": "対象は平日の朝です。試合終了後の福住駅の混雑や乗車待ち時間はこの図からは分かりません。"
+    },
+    {
+      "id": "time-kashima-20260630", "stationId": "st-kashima-stadium",
+      "title": "鹿島ホーム9試合の来場者移動調査", "publisher": "鹿島アントラーズ",
+      "url": "https://www.antlers.co.jp/blogs/news/260630ez5xeu",
+      "period": "2026年のJ1百年構想リーグ、6月30日公表", "kind": "会場への来場調査", "location": "調査結果の主なトピックス",
+      "finding": "開始3時間前には来場者の40.7％がすでに会場に到着していました。照合時の来場目安が始まる30分前です。来場者全体の81.3％が自動車を利用しました。",
+      "use": "鹿島では共通の来場目安より早く会場に着く人が多いことを、駅の詳細にも表示します。", "limitation": "会場への到着を調べた値です。鉄道利用者だけの到着時刻や駅の混雑率は分かりません。"
+    },
+    {
+      "id": "time-sendai-service", "stationId": "st-izumi-chuo",
+      "title": "ベガルタ仙台のホームゲーム後の増便", "publisher": "仙台市交通局",
+      "url": "https://www.kotsu.city.sendai.jp/subway/vegalta-zoubin/",
+      "period": "ホームゲーム開催日の運行方針。2026-12-06確認", "kind": "交通事業者の運行案内", "location": "増便の内容・備考",
+      "finding": "通常の輸送力を超える混雑が予想される日は、試合後に泉中央発富沢行きを1〜2本増便します。混雑時にはホームへの入場を制限する場合があります。",
+      "use": "泉中央駅の帰宅時間帯に、どんな条件で増便や入場制限を行うかを確認しました。", "limitation": "試合ごとの実施本数、入場制限の有無、待ち時間はこの案内には掲載されていません。"
     }
   ],
   "duration": {
@@ -134,6 +182,13 @@
       "arrivalUp": ["17:51", "18:00", "18:11", "18:20", "18:31", "18:41"],
       "departureDown": ["21:08", "21:19", "21:28", "21:36", "21:46"],
       "departureUp": ["21:05", "21:17", "21:29", "21:42", "21:55", "22:05"]
+    },
+    {
+      "sourceId": "time-ajino-20261205", "date": "2026-12-05", "kickoff": "14:00", "stadiumId": "sd-ajino", "stationId": "st-tobitakyu",
+      "arrivalDown": ["12:50", "13:00", "13:10", "13:20", "13:30", "13:40"],
+      "arrivalUp": ["13:02", "13:12", "13:22", "13:32", "13:42"],
+      "departureDown": ["16:18", "16:29", "16:36", "16:46"],
+      "departureUp": ["16:11", "16:22", "16:32", "16:40", "16:52"]
     }
   ]
 }

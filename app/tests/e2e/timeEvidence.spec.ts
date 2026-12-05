@@ -1,6 +1,36 @@
 import { test, expect, chromium, useReferenceData } from './fixtures';
 import { mkdir, writeFile } from 'node:fs/promises';
 
+test('annual records expose source dates, distinguish finish evidence and filter by month and station', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 900 });
+  await page.goto('/?data=j2#/sources');
+  await page.getByText('月別に試合結果と終了記録を見る', { exact: true }).click();
+  await expect(page.getByLabel('開催月')).toHaveValue('2026-12');
+  await page.getByLabel('開催月').scrollIntoViewIfNeeded();
+  await page.screenshot({ path: '../.qa/annual-evidence/month-results-mobile.png' });
+  await expect(page.locator('li').filter({ has: page.locator('a[href*="match_card_id=34340"]') })).toContainText('90+6分');
+  await page.getByLabel('開催月').selectOption('2026-11');
+  await expect(page.locator('li').filter({ has: page.locator('a[href*="2627/1047.html"]') })).toContainText('16:58ごろ');
+  await page.getByLabel('開催月').selectOption('2026-01');
+  await expect(page.getByText('対象大会の試合結果はありません。')).toBeVisible();
+  await page.getByText('天皇杯の所要時間と概算の終了時刻（16試合）').click();
+  await expect(page.locator('li').filter({ has: page.locator('a[href$="/m72.pdf"]') })).toContainText('20:51ごろ終了');
+  await page.getByText('対象週と列車の方向を選ぶ').click();
+  await page.getByLabel('調査した週').selectOption('2025-12-15');
+  await expect(page.getByRole('link', { name: '福住→大通→栄町方面の混雑図（PDF）↗' })).toHaveAttribute('href', /20251215/);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  await page.goto('/?data=j1#/stations/st-kozukue');
+  await page.getByText('平日朝の混雑率を区間別に見る（1区間）').click();
+  await expect(page.getByText('小机→新横浜　7:21〜8:21')).toBeVisible();
+  await expect(page.getByText('JR横浜線　140％')).toBeVisible();
+  await page.getByText('JR横浜線　140％').scrollIntoViewIfNeeded();
+  await page.screenshot({ path: '../.qa/annual-evidence/station-rail-mobile.png' });
+  await page.goto('/?data=j1#/stations/st-kashima-stadium');
+  await expect(page.locator('aside')).toContainText('40.7％');
+  await page.goto('/?data=demo#/stations/st-tobitakyu');
+  await expect(page.getByText('この駅の来場・交通資料')).toHaveCount(0);
+});
+
 test('time explanation opens evidence, preserves search context and favorites', async ({ page }) => {
   await page.goto('/?data=j1#/search?date=2026-11-07&place=station:st-tobitakyu&view=list');
   await page.getByRole('button', { name: '飛田給駅をお気に入りに登録' }).click();
@@ -21,7 +51,7 @@ test('reference list has safe URLs, limitations, all input times and existing of
   await page.goto('/?data=j1#/sources');
   await page.getByRole('button', { name: '参照URL一覧へ' }).click();
   await expect(page.locator('#references-title')).toBeFocused();
-  await expect(page.locator('.reference-card')).toHaveCount(8);
+  await expect(page.locator('.reference-card')).toHaveCount(14);
   for (const card of await page.locator('.reference-card').all()) {
     await expect(card).toContainText('対象：'); await expect(card).toContainText('限界：');
     for (const link of await card.locator('a').all()) {
@@ -42,7 +72,7 @@ test('demo is retained and links to the real-data assessment explicitly', async 
   await page.goto('/?data=demo#/sources?date=2026-11-07');
   await expect(page.locator('main')).toContainText('現在は架空のデモを表示しています');
   await expect(page.locator('.evidence-table')).toHaveCount(0);
-  await expect(page.locator('.reference-card')).toHaveCount(8);
+  await expect(page.locator('.reference-card')).toHaveCount(14);
   await page.getByRole('link', { name: 'J1の検証結果を開く' }).click();
   await expect(page.locator('.evidence-table')).toHaveCount(2);
   await expect(page.locator('.real-banner')).toBeVisible();

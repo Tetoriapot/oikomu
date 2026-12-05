@@ -28,7 +28,7 @@ test('sources explain the changed assumption and preserve before/after evidence'
   const row = page.locator('.evidence-table tbody tr').filter({ hasText: '2025-05-25' }).filter({ hasText: '帰宅・駅出発' });
   await expect(row).toContainText('16:55〜18:45'); await expect(row).toContainText('16:05〜18:45');
   await expect(page.locator('main')).toContainText('全国の駅で混雑が始まる時刻を実測した値ではありません');
-  await expect(page.locator('.reference-card')).toHaveCount(8);
+  await expect(page.locator('.reference-card')).toHaveCount(14);
   await expect(page.locator('main')).not.toContainText('この例だけで全国の係数を変更していません');
 });
 

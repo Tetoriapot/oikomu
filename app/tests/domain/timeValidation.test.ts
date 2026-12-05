@@ -19,13 +19,13 @@ describe('historical time evidence', () => {
     expect(minuteSeconds(6798)).toBe('113分18秒');
   });
   it('retains separate trains in both directions, including the simultaneous 14:20 arrivals', () => {
-    expect(report.plannedArrivals).toBe(27); expect(report.plannedDepartures).toBe(22);
-    expect(report.transport.map(item => [item.arrival.count, item.arrival.included, item.departure.count, item.departure.included])).toEqual([[13, 13, 11, 11], [14, 14, 11, 11]]);
+    expect(report.plannedArrivals).toBe(38); expect(report.plannedDepartures).toBe(31);
+    expect(report.transport.map(item => [item.arrival.count, item.arrival.included, item.departure.count, item.departure.included])).toEqual([[13, 13, 11, 11], [14, 14, 11, 11], [11, 11, 9, 9]]);
     expect([...report.transport[0].arrivalDown, ...report.transport[0].arrivalUp].filter(time => time === '14:20')).toHaveLength(2);
   });
   it('compares historical plans with actual production windows independently', () => {
     expect(report.transport.map(item => [item.arrival.start, item.arrival.end, item.departure.start, item.departure.end].map(minuteClock))).toEqual([
-      ['12:30', '14:45', '16:05', '18:45'], ['16:30', '18:45', '20:05', '22:45'],
+      ['12:30', '14:45', '16:05', '18:45'], ['16:30', '18:45', '20:05', '22:45'], ['11:30', '13:45', '15:05', '17:45'],
     ]);
     for (const item of report.transport) {
       // Scheduled only to exercise the formula against a historical fixture, not to import it as upcoming.
@@ -49,7 +49,7 @@ describe('historical time evidence', () => {
   it('separates a gate observation from station timing and hourly population estimates', () => {
     expect(report.earlyExitGapMinutes).toBe(0);
     expect(report.baselineEarlyExitGapMinutes).toBe(50);
-    expect(report.transport.map(item => [item.baselineDeparture.start, item.baselineDeparture.end].map(minuteClock))).toEqual([['16:55', '18:45'], ['20:55', '22:45']]);
+    expect(report.transport.map(item => [item.baselineDeparture.start, item.baselineDeparture.end].map(minuteClock))).toEqual([['16:55', '18:45'], ['20:55', '22:45'], ['15:55', '17:45']]);
     expect(report.todoroki).toEqual({ peakIncluded: true, modelDepartureEnd: 235, walkMinutes: 15 });
     expect(evidence.todoroki.grainMinutes).toBe(60);
     expect(evidence.todoroki.departureReportedUntilMinutes).toBe(240);

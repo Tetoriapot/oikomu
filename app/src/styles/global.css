@@ -206,6 +206,9 @@ dd { margin: 0; }
 .evidence-table th, .evidence-table td { padding: 12px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
 .evidence-table thead { background: var(--background); }
 .evidence-detail { margin-top: 20px; }
+.evidence-filter { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin: 12px 0; }
+.evidence-filter select { max-width: 100%; min-height: 44px; }
+.record-links { display: flex; flex-wrap: wrap; gap: 0 20px; }
 .evidence-detail summary { cursor: pointer; min-height: 44px; font-weight: 700; padding: 8px 0; }
 .reference-list { list-style: none; padding: 0; display: grid; gap: 16px; margin: 20px 0 0; }
 .source-url { overflow-wrap: anywhere; word-break: normal; display: block; min-height: 44px; padding: 8px 0; font-size: 14px; }
