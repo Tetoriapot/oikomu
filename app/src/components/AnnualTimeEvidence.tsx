@@ -5,6 +5,7 @@ import type { DemoRules } from '../domain/types';
 import { clockMinutes, minuteClock, minuteSeconds } from '../domain/timeValidation';
 import { validateAnnualEvidence } from '../data/validateAnnualEvidence';
 import { RailEvidence } from './RailEvidence';
+import { ForecastEvidence } from './ForecastEvidence';
 
 function MatchRecord({ game, halftime }: { game: HistoricalResult; halftime: number }) {
   const end = game.finish;
@@ -36,6 +37,7 @@ function AnnualReview({ annual, rules, halftime }: { annual: AnnualEvidence; rul
   const latest = rules.matchEndLatestAfterMinutes;
   const inRange = regular.filter(g => g.seconds >= earliest * 60 && g.seconds <= latest * 60).length;
   return <>
+    <ForecastEvidence />
     <section className="panel spaced validation-result" aria-labelledby="annual-results">
       <h2 id="annual-results">過去1年の公式試合結果</h2>
       <p>{annual.fromDate}〜{annual.throughDate}に開催された{matches.length}試合を、実際の開始時刻とともに収録しました。J1、J2、J1昇格プレーオフ、百年構想リーグが対象です。J2・J3合同大会は2026/27シーズンのJ2クラブが出場した試合を含みます。</p>

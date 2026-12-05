@@ -326,6 +326,8 @@ dialog textarea { width: 100%; min-height: 120px; border: 1px solid var(--inputB
 .snapshot-list li { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; padding: 12px 0; border-bottom: 1px solid var(--border); font-size: 14px; }
 .snapshot-list a { min-height: 44px; display: inline-flex; align-items: center; }
 .help-page details p { margin: 12px 0; }
+.match-forecast { margin-block: 10px; padding: 8px 12px; border-inline-start: 3px solid var(--primary); background: var(--primarySoft); border-radius: 0 4px 4px 0; }
+.match-forecast p { margin: 3px 0; }
 .demo-banner { flex-wrap: wrap; align-items: center; }
 .real-banner .demo-label { padding: 1px 7px; border-radius: 4px; }
 @media (max-width: 760px) {

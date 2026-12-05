@@ -33,6 +33,7 @@ export interface TimeEvidence {
   reviewedRules: TimeRuleSnapshot;
   baselineReview?: { ruleVersion: string; rules: TimeRuleSnapshot };
   duration: { sourceId: string; halftimeSourceId: string; halftimeSeconds: number; seasons: { year: number; gameSeconds: number }[] };
+  kashima?: { sourceId: string; stadiumId: string; minutesBefore: number; games: number; arrivedPercent: number };
   todoroki: { sourceId: string; arrivalPeakMinutes: number; departureReportedUntilMinutes: number; grainMinutes: number; stationId: string; stadiumId: string };
   kokuritsu: { sourceId: string; date: string; kickoff: string; earlyExitMinutes: number; endMinutes: number; exitCompleteMinutes: number };
   transportCases: TransportCase[];

@@ -167,6 +167,7 @@
     ]
   },
   "todoroki": {"sourceId": "time-todoroki-2024", "arrivalPeakMinutes": -60, "departureReportedUntilMinutes": 240, "grainMinutes": 60, "stationId": "st-shinmaruko", "stadiumId": "sd-todoroki"},
+  "kashima": {"sourceId": "time-kashima-20260630", "stadiumId": "sd-kashima", "minutesBefore": 180, "games": 9, "arrivedPercent": 40.7},
   "kokuritsu": {"sourceId": "time-kokuritsu-2024", "date": "2024-09-14", "kickoff": "19:00", "earlyExitMinutes": 60, "endMinutes": 120, "exitCompleteMinutes": 180},
   "transportCases": [
     {

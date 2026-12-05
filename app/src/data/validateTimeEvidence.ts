@@ -39,6 +39,12 @@ export function validateTimeEvidence(value: unknown): TimeEvidence {
   list(value.duration.seasons); const years = new Set<number>();
   for (const season of value.duration.seasons) { record(season); positive(season.year); positive(season.gameSeconds); number(season.year); check(!years.has(season.year)); years.add(season.year); }
   record(value.todoroki); reference(value.todoroki.sourceId); number(value.todoroki.arrivalPeakMinutes); positive(value.todoroki.departureReportedUntilMinutes); positive(value.todoroki.grainMinutes); text(value.todoroki.stationId); text(value.todoroki.stadiumId);
+  if (value.kashima !== undefined) {
+    record(value.kashima); reference(value.kashima.sourceId); text(value.kashima.stadiumId);
+    positive(value.kashima.minutesBefore); positive(value.kashima.games);
+    const percent = value.kashima.arrivedPercent;
+    check(typeof percent === 'number' && percent >= 0 && percent <= 100);
+  }
   record(value.kokuritsu); reference(value.kokuritsu.sourceId); date(value.kokuritsu.date); time(value.kokuritsu.kickoff);
   number(value.kokuritsu.earlyExitMinutes); number(value.kokuritsu.endMinutes); number(value.kokuritsu.exitCompleteMinutes);
   check(value.kokuritsu.earlyExitMinutes >= 0 && value.kokuritsu.earlyExitMinutes < value.kokuritsu.endMinutes && value.kokuritsu.endMinutes <= value.kokuritsu.exitCompleteMinutes);
