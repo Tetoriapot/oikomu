@@ -8,7 +8,7 @@ import { getVenueArrival } from '../../src/data/forecastReference';
 
 const annual = validateAnnualEvidence(rawAnnual);
 const model = buildForecastModel(annual, observations, 15);
-const game = referenceData.matches.find(m => m.id === 'j1-2026-27-gosaka-yokohamafm')!;
+const game = referenceData.matches.filter(m => m.matchDate !== null).find(m => m.id === 'j1-2026-27-gosaka-yokohamafm')!;
 const walk = referenceData.accessLinks.find(a => a.stationId === 'st-banpaku')!;
 const before = Date.parse('2026-12-06T14:59:59+09:00');
 

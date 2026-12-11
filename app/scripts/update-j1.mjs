@@ -4,6 +4,8 @@ import path from 'node:path';
 import { setTimeout as rateLimit } from 'node:timers/promises';
 import { parseSchedule, parseDetailNote, buildDataset, matchFieldError, sha256 } from './j1-source.mjs';
 import { validateDataset } from '../src/data/validate.ts';
+import { J1_SEASON_SCHEDULE } from '../src/data/seasonSchedule.ts';
+import { undatedFixtures } from './undated-fixtures.mjs';
 
 const root = process.env.OIKOMU_DATA_DIR ? pathToFileURL(path.resolve(process.env.OIKOMU_DATA_DIR) + path.sep) : new URL('../../data/', import.meta.url);
 const league = process.argv.find(value => value.startsWith('--league='))?.slice('--league='.length) ?? 'j1';
@@ -20,7 +22,7 @@ async function restore(file, contents) {
 }
 async function fetchText(url) {
   const target = new URL(url);
-  if (target.protocol !== 'https:' || target.hostname !== 'www.jleague.jp') throw new Error('公式サイト以外は取得できません。');
+  if (target.protocol !== 'https:' || (target.hostname !== 'www.jleague.jp' && target.href !== J1_SEASON_SCHEDULE)) throw new Error('公式サイト以外は取得できません。');
   await rateLimit(500);
   const response = await fetch(url, { signal: AbortSignal.timeout(30_000), redirect: 'error', headers: { 'User-Agent': 'OikomuDemo/1.1 (+https://github.com/Tetoriapot/oikomu)' } });
   if (!response.ok) throw new Error(`公式データを取得できませんでした（${response.status}）。`);
@@ -47,7 +49,15 @@ try {
         rows.set(m.officialId, { ...m, checkedAt, note: '' });
       }
     }
-    if (rows.size !== 380) throw new Error(`全380試合のうち${rows.size}試合しか取得できませんでした。`);
+    const matches = [...rows.values()];
+    if (league === 'j1' && access.season === '2026-27' && matches.length < 380) {
+      const html = await fetchText(J1_SEASON_SCHEDULE), checkedAt = new Date().toISOString();
+      const undated = undatedFixtures(html, access, matches, checkedAt);
+      scheduleSources.push({ url: J1_SEASON_SCHEDULE, checkedAt, sha256: sha256(html), count: undated.length });
+      matches.push(...undated);
+      process.stdout.write(`J1の公式シーズン一覧で開催日未定の${undated.length}試合を確認しました。\n`);
+    }
+    if (matches.length !== 380) throw new Error(`全380試合のうち${matches.length}試合しか取得できませんでした。`);
     let count = 0;
     for (const match of rows.values()) {
       if (match.state === 'game-over') continue;
@@ -56,7 +66,7 @@ try {
       match.checkedAt = new Date().toISOString();
       if (++count % 25 === 0) process.stdout.write(`試合の注記を${count}件確認しました。\n`);
     }
-    raw = { season: access.season, updatedAt: new Date().toISOString(), scheduleSources, matches: [...rows.values()] };
+    raw = { season: access.season, updatedAt: new Date().toISOString(), scheduleSources, matches };
   }
   const data = buildDataset(raw, access, previous, validateDataset, league);
   const temp = new URL(`${league}.pending.json`, root);

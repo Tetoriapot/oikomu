@@ -58,7 +58,7 @@ describe('J1 official snapshot', () => {
     expect(result.count).toBe(0);
   });
   it('does not infer a venue or station for TBD venues', () => {
-    const match = data.matches.find(m => m.status === 'venue_tbd')!;
+    const match = data.matches.filter(m => m.matchDate !== null).find(m => m.status === 'venue_tbd')!;
     expect(summarizeDay(data, match.matchDate, all).venueTbd).toContainEqual(match);
     expect(summarizeDay(data, match.matchDate, { type: 'stadium', id: data.teams.find(t => t.id === match.homeTeamId)!.defaultStadiumId }).matches).not.toContainEqual(match);
   });

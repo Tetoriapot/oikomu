@@ -19,15 +19,16 @@ export interface Change {
   changedAt: string; // ISO 8601、オフセット必須
   note: string;
 }
-export interface Match {
+interface MatchFields {
   id: string; competitionName: string; homeTeamId: string; awayTeamId: string;
-  matchDate: DateKey; kickoffLocalTime: LocalTime | null; stadiumId: string | null;
+  kickoffLocalTime: LocalTime | null; stadiumId: string | null;
   status: MatchStatus; history: Change[]; isDemo: boolean; sourceId: string | null; note: string;
   round?: number; checkedAt?: string;
-  // date_tbd uses the source's anchor in matchDate; never present it as a confirmed date.
+  // For candidate dates, matchDate is the source's anchor. Without candidates it is null.
   candidateDates?: DateKey[];
   conditionalDates?: DateKey[];
 }
+export type Match = MatchFields & ({ matchDate: DateKey } | { matchDate: null; status: 'date_tbd' });
 export interface Coverage { stadiumId: string; startDate: DateKey; endDate: DateKey; state: 'demo_complete' | 'official_snapshot'; }
 export interface Source { id: string; title: string; url: string; checkedOn: DateKey; purpose: 'venue_station_reference' | 'match_schedule'; }
 export interface DemoRules {

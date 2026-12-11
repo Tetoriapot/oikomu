@@ -1,5 +1,6 @@
 import { createHash } from 'node:crypto';
 import { validDate, validTime } from '../src/domain/dates.ts';
+import { J1_SEASON_SCHEDULE } from '../src/data/seasonSchedule.ts';
 
 // Parse JSON embedded in public server-rendered HTML; never execute page scripts.
 export function flightRecords(html) {
@@ -103,8 +104,13 @@ export function buildDataset(raw, access, previous, validate, league = 'j1') {
   if (raw.season !== access.season || raw.matches.length !== 380) throw new Error('対象シーズンの全380試合が揃っていません。');
   const matches = [], sources = [...access.sources], pairs = new Set(), perTeam = new Map(), perRound = new Map();
   for (const row of raw.matches) {
-    if (!new RegExp(`^https://www\\.jleague\\.jp/match/${league}/\\d{4}/\\d{6}/$`).test(row.url)) throw matchFieldError(league, row, 'url', row.url, '公式試合URLのリーグが一致しません。');
-    const state = effectiveState(row, league);
+    const undated = row.url === J1_SEASON_SCHEDULE && league === 'j1' && raw.season === '2026-27';
+    if (undated) {
+      if (row.state !== 'date_tbd' || row.date !== null || row.dateText !== '未定' || row.time !== '未定' || row.officialId !== null) {
+        throw matchFieldError(league, row, '開催日・時刻', [row.dateText, row.date, row.time], '公式シーズン一覧の未定表示と取得値が一致しません。');
+      }
+    } else if (!new RegExp(`^https://www\\.jleague\\.jp/match/${league}/\\d{4}/\\d{6}/$`).test(row.url)) throw matchFieldError(league, row, 'url', row.url, '公式試合URLのリーグが一致しません。');
+    const state = undated ? 'date_tbd' : effectiveState(row, league);
     const home = access.teams.find(t => normalize(t.name) === normalize(row.home));
     const away = access.teams.find(t => normalize(t.name) === normalize(row.away));
     if (!home || !away || home.id === away.id) throw matchFieldError(league, row, 'home/away', [row.home, row.away], '異なる2クラブを特定できません。');
@@ -118,7 +124,7 @@ export function buildDataset(raw, access, previous, validate, league = 'j1') {
     const dates = noteDates(row.note, raw.season);
     const sourceId = `src-${id}`;
     sources.push({ id: sourceId, title: `Jリーグ公式 第${row.round}節 ${row.home} vs ${row.away}`, url: row.url, checkedOn: jstDate(row.checkedAt), purpose: 'match_schedule' });
-    const status = state === 'game-over' ? 'completed' : state === 'cancelled' ? 'cancelled' : state === 'postponed' ? 'postponed' : dates.candidateDates.length ? 'date_tbd' : !stadium ? 'venue_tbd' : row.time === '未定' ? 'time_tbd' : 'scheduled';
+    const status = state === 'game-over' ? 'completed' : state === 'cancelled' ? 'cancelled' : state === 'postponed' ? 'postponed' : undated || dates.candidateDates.length ? 'date_tbd' : !stadium ? 'venue_tbd' : row.time === '未定' ? 'time_tbd' : 'scheduled';
     const note = status === 'cancelled' && row.scheduleRemark ? [...new Set([row.scheduleRemark, row.note].filter(Boolean))].join('\n') : row.note;
     const match = { id, competitionName: `${raw.season.replace('-', '/')} 明治安田${league.toUpperCase()}リーグ`, homeTeamId: home.id, awayTeamId: away.id,
       matchDate: row.date, kickoffLocalTime: ['scheduled', 'completed'].includes(status) ? row.time : null,
@@ -141,7 +147,7 @@ export function buildDataset(raw, access, previous, validate, league = 'j1') {
       scheduleUrl: `https://www.jleague.jp/${league}/match/search-list/?category=${league}&period=custom&startdate=${rangeStart}&enddate=${rangeEnd}`, freshnessDays: 7,
       notice: `デモ版・実験公開中。${league.toUpperCase()}公式日程の確認時点の情報です。公開版は毎日0:00（日本時間）に取得を開始します。反映の遅れや失敗があるため、最新の公式案内も確認してください。` },
     regions: access.regions, stations: access.stations, stadiums: access.stadiums, accessLinks: access.accessLinks,
-    teams: access.teams, matches: matches.sort((a,b) => a.matchDate.localeCompare(b.matchDate) || a.id.localeCompare(b.id)),
+    teams: access.teams, matches: matches.sort((a,b) => (a.matchDate ?? '未定').localeCompare(b.matchDate ?? '未定') || a.id.localeCompare(b.id)),
     coverage: access.stadiums.map(s => ({ stadiumId: s.id, startDate: rangeStart, endDate: rangeEnd, state: 'official_snapshot' })), sources,
     rules: { version: 'reference-early-departure-v2', arrivalStartBeforeMinutes: 150, arrivalEndBeforeMinutes: 15,
       matchEndEarliestAfterMinutes: 110, matchEndLatestAfterMinutes: 130, earlyDepartureAfterMinutes: 60, departureTailMinutes: 90, validatedForRealUse: false },

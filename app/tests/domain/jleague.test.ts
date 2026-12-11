@@ -33,7 +33,7 @@ describe('J1 and J2 datasets', () => {
   it('finds J2 stations and sums each league exactly once at shared venues', () => {
     const station = j2.stations.find(item => !j1.stations.some(other => other.id === item.id))!;
     expect(placeCandidates(all, station.name).some(candidate => candidate.place.type === 'station' && candidate.place.id === station.id)).toBe(true);
-    for (const date of new Set(all.matches.filter(match => match.stadiumId === 'sd-kokuritsu').map(match => match.matchDate))) {
+    for (const date of new Set(all.matches.flatMap(match => match.stadiumId === 'sd-kokuritsu' && match.matchDate !== null ? [match.matchDate] : []))) {
       const place = { type: 'stadium' as const, id: 'sd-kokuritsu' };
       expect(summarizeDay(all, date, place).count).toBe(summarizeDay(j1, date, place).count + summarizeDay(j2, date, place).count);
     }

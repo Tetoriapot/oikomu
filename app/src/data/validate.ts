@@ -1,5 +1,6 @@
 import type { DemoDataset } from '../domain/types';
 import { validDate, validTime } from '../domain/dates.ts';
+import { J1_SEASON_SCHEDULE } from './seasonSchedule.ts';
 
 const officialHosts = new Set([
   'www.ajinomotostadium.com', 'www.nissan-stadium.jp', 'www.stadium2002.com', 'jefunited.co.jp', 'reysol.co.jp',
@@ -42,7 +43,7 @@ export function validateDataset(input: unknown): DemoDataset {
     regions: ['id', 'name'], stations: ['id', 'name', 'kana', 'regionId'],
     stadiums: ['id', 'name', 'regionId', 'accessSourceId', 'accessUrl'],
     teams: ['id', 'name', 'defaultStadiumId'], sources: ['id', 'title', 'url', 'checkedOn', 'purpose'],
-    matches: ['id', 'competitionName', 'homeTeamId', 'awayTeamId', 'matchDate', 'status', 'note'],
+    matches: ['id', 'competitionName', 'homeTeamId', 'awayTeamId', 'status', 'note'],
     accessLinks: ['stadiumId', 'stationId', 'basis'], coverage: ['stadiumId', 'startDate', 'endDate', 'state'],
   };
   for (const [key, keys] of Object.entries(fields)) {
@@ -73,7 +74,13 @@ export function validateDataset(input: unknown): DemoDataset {
   }
   const has = (rows: { id: string }[], id: string | null) => rows.some(x => x.id === id);
   for (const station of data.stations) assert(has(data.regions, station.regionId) && Number.isInteger(station.sortOrder), '駅の参照が不正です。');
-  for (const source of data.sources) assert(safeAccessUrl(source.url) && validDate(source.checkedOn) && (source.purpose === 'venue_station_reference' || (!demo && source.purpose === 'match_schedule' && new URL(source.url).hostname === 'www.jleague.jp')), '出典が不正です。');
+  for (const source of data.sources) {
+    const seasonIndex = source.url === J1_SEASON_SCHEDULE && data.meta.season === '2026-27' && ['j1', 'jleague'].includes(data.meta.mode);
+    const allowed = source.purpose === 'match_schedule'
+      ? !demo && (seasonIndex || (safeAccessUrl(source.url) && new URL(source.url).hostname === 'www.jleague.jp'))
+      : source.purpose === 'venue_station_reference' && safeAccessUrl(source.url);
+    assert(allowed && validDate(source.checkedOn), '出典が不正です。');
+  }
   for (const stadium of data.stadiums) assert(has(data.regions, stadium.regionId) && data.sources.some(s => s.id === stadium.accessSourceId && s.purpose === 'venue_station_reference' && s.url === stadium.accessUrl) && safeAccessUrl(stadium.accessUrl), '会場の参照が不正です。');
   for (const team of data.teams) assert(has(data.stadiums, team.defaultStadiumId) && team.isDemo === demo, 'チームの参照が不正です。');
   const links = new Set<string>();
@@ -99,20 +106,26 @@ export function validateDataset(input: unknown): DemoDataset {
     assert(has(data.teams, match.homeTeamId) && has(data.teams, match.awayTeamId) && match.homeTeamId !== match.awayTeamId && match.isDemo === demo, '試合の参照が不正です。');
     if (demo) assert(match.sourceId === null, 'サンプルの出典はnullです。');
     else {
-      assert(data.sources.some(s => s.id === match.sourceId && s.purpose === 'match_schedule'), '公式日程の出典がありません。');
+      const source = data.sources.find(s => s.id === match.sourceId && s.purpose === 'match_schedule');
+      assert(source, '公式日程の出典がありません。');
       assert(timestamp(match.checkedAt) && Date.parse(match.checkedAt!) <= Date.parse(data.meta.updatedAt!) && Number.isInteger(match.round) && match.round! >= 1 && match.round! <= 38, '試合の確認日時・節が不正です。');
       for (const key of ['candidateDates', 'conditionalDates'] as const) {
         strings(match[key]);
         const dates = match[key]!;
         assert(new Set(dates).size === dates.length && dates.every(d => validDate(d) && d >= data.meta.rangeStart && d <= data.meta.rangeEnd), '候補日が不正です。');
       }
-      assert(match.status === 'date_tbd' ? match.candidateDates!.length >= 2 && match.candidateDates!.includes(match.matchDate) && !!match.note : match.candidateDates!.length === 0, '日程未定と候補日が一致しません。');
+      if (match.matchDate === null) {
+        assert(match.status === 'date_tbd' && match.id.startsWith('j1-') && source.url === J1_SEASON_SCHEDULE && !match.candidateDates!.length && !match.conditionalDates!.length, '開催日未定の出典または候補日が不正です。');
+      } else {
+        assert(source.url !== J1_SEASON_SCHEDULE && (match.status === 'date_tbd' ? match.candidateDates!.length >= 2 && match.candidateDates!.includes(match.matchDate) && !!match.note : match.candidateDates!.length === 0), '日程未定と候補日が一致しません。');
+      }
     }
-    assert(validDate(match.matchDate) && match.matchDate >= data.meta.rangeStart && match.matchDate <= data.meta.rangeEnd, '試合の日付が不正です。');
+    const date = match.matchDate;
+    assert(date === null ? !demo && match.status === 'date_tbd' : typeof date === 'string' && validDate(date) && date >= data.meta.rangeStart && date <= data.meta.rangeEnd, '試合の日付が不正です。');
     assert(['scheduled', 'time_tbd', 'venue_tbd', 'postponed', 'cancelled', ...(!demo ? ['date_tbd', 'completed'] : [])].includes(match.status), '試合の状態が不正です。');
     assert(match.status === 'venue_tbd' ? match.stadiumId === null : match.status === 'date_tbd' ? match.stadiumId === null || has(data.stadiums, match.stadiumId) : has(data.stadiums, match.stadiumId), '会場と状態が一致しません。');
     assert(['scheduled', 'completed'].includes(match.status) ? typeof match.kickoffLocalTime === 'string' && validTime(match.kickoffLocalTime) : match.kickoffLocalTime === null, '時刻と状態が一致しません。');
-    if (match.stadiumId) assert(data.coverage.some(c => c.stadiumId === match.stadiumId && c.startDate <= match.matchDate && match.matchDate <= c.endDate), '試合が収録範囲外です。');
+    if (match.stadiumId && date !== null) assert(data.coverage.some(c => c.stadiumId === match.stadiumId && c.startDate <= date && date <= c.endDate), '試合が収録範囲外です。');
     assert(Array.isArray(match.history), '変更履歴が不正です。');
     let previous = '';
     for (const change of match.history) {
@@ -122,7 +135,7 @@ export function validateDataset(input: unknown): DemoDataset {
       previous = change.changedAt;
       for (const value of [change.fromValue, change.toValue]) {
         assert(value === null || typeof value === 'string', '変更値が不正です。');
-        if (change.field === 'matchDate') assert(value !== null && validDate(value), '変更日が不正です。');
+        if (change.field === 'matchDate') assert(value === null ? !demo : validDate(value), '変更日が不正です。');
         if (change.field === 'stadiumId') assert(value === null || has(data.stadiums, value), '変更会場が不正です。');
         if (change.field === 'kickoffLocalTime') assert(value === null || validTime(value), '変更時刻が不正です。');
       }

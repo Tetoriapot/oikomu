@@ -27,12 +27,12 @@ export function expandPlace(data: DemoDataset, place: Place) {
   });
   return { links, stadiumIds: new Set(links.map(l => l.stadiumId)), stationIds: new Set(links.map(l => l.stationId)) };
 }
-export const sortMatches = (a: Match, b: Match) => a.matchDate.localeCompare(b.matchDate) || (a.kickoffLocalTime ?? '99:99').localeCompare(b.kickoffLocalTime ?? '99:99') || a.id.localeCompare(b.id);
+export const sortMatches = (a: Match, b: Match) => (a.matchDate ?? '未定').localeCompare(b.matchDate ?? '未定') || (a.kickoffLocalTime ?? '99:99').localeCompare(b.kickoffLocalTime ?? '99:99') || a.id.localeCompare(b.id);
 export const isActive = (match: Match) => match.status === 'scheduled' || match.status === 'time_tbd' || match.status === 'completed';
 export function filterMatches(data: DemoDataset, date: string, place: Place) {
   const scope = expandPlace(data, place);
   const earliest = addDays(date, -1), latest = addDays(date, 1);
-  return data.matches.filter(match => match.matchDate >= earliest && match.matchDate <= latest && isActive(match) && scope.stadiumIds.has(match.stadiumId ?? '') &&
+  return data.matches.filter(match => match.matchDate !== null && match.matchDate >= earliest && match.matchDate <= latest && isActive(match) && scope.stadiumIds.has(match.stadiumId ?? '') &&
     data.coverage.some(c => c.stadiumId === match.stadiumId && c.startDate <= date && date <= c.endDate) &&
     (match.matchDate === date || scope.links.some(link => calculateWindows(match, link, data.rules).some(w => clipToDay(w, date))))).sort(sortMatches);
 }
@@ -60,11 +60,11 @@ export function summarizeDay(data: DemoDataset, date: string, place: Place) {
     timedStationCount: rows.filter(r => r.windows.length).length,
     timeTbd: matches.filter(m => m.matchDate === date && m.status === 'time_tbd').length,
     completed: matches.filter(m => m.matchDate === date && m.status === 'completed').length,
-    previousDayReturn: rows.some(r => r.windows.some(w => w.kind === 'departure' && w.matchIds.some(id => matches.some(m => m.id === id && m.matchDate < date)))),
+    previousDayReturn: rows.some(r => r.windows.some(w => w.kind === 'departure' && w.matchIds.some(id => matches.some(m => m.id === id && m.matchDate !== null && m.matchDate < date)))),
     hasChanges: notices.length > 0 || matches.some(m => m.history.length > 0),
   };
 }
 export function upcomingMatches(data: DemoDataset, stationId: string, date: string, limit = 5) {
   const scope = expandPlace(data, { type: 'station', id: stationId });
-  return data.matches.filter(m => m.status !== 'completed' && (isActive(m) || m.status === 'date_tbd') && (m.matchDate >= date || m.candidateDates?.some(d => d >= date)) && scope.stadiumIds.has(m.stadiumId ?? '')).sort(sortMatches).slice(0, limit);
+  return data.matches.filter(m => m.matchDate !== null && m.status !== 'completed' && (isActive(m) || m.status === 'date_tbd') && (m.matchDate >= date || m.candidateDates?.some(d => d >= date)) && scope.stadiumIds.has(m.stadiumId ?? '')).sort(sortMatches).slice(0, limit);
 }

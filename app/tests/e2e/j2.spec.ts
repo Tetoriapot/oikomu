@@ -7,7 +7,7 @@ import { summarizeDay } from '../../src/domain/search';
 const j1 = validateDataset(JSON.parse(readFileSync(new URL('../../../data/j1.json', import.meta.url), 'utf8')));
 const j2 = validateDataset(JSON.parse(readFileSync(new URL('../../../data/j2.json', import.meta.url), 'utf8')));
 const combined = combineDatasets(j1, j2);
-const match = j2.matches.find(item => item.status === 'scheduled' && j2.accessLinks.some(link => link.stadiumId === item.stadiumId && link.accessMode === 'walk' && !j1.stations.some(station => station.id === link.stationId)))!;
+const match = j2.matches.filter(item => item.matchDate !== null).find(item => item.status === 'scheduled' && j2.accessLinks.some(link => link.stadiumId === item.stadiumId && link.accessMode === 'walk' && !j1.stations.some(station => station.id === link.stationId)))!;
 const access = j2.accessLinks.find(link => link.stadiumId === match.stadiumId && link.accessMode === 'walk' && !j1.stations.some(station => station.id === link.stationId))!;
 const station = j2.stations.find(item => item.id === access.stationId)!;
 const search = `/search?date=${match.matchDate}&place=station:${station.id}&view=list`;

@@ -16,9 +16,9 @@ export function previousSnapshots(match: Match) {
 }
 export function buildChangeNotices(data: DemoDataset): ChangeNotice[] {
   return data.matches.flatMap(match => {
-    const notices: ChangeNotice[] = previousSnapshots(match).map(snapshot => ({
+    const notices: ChangeNotice[] = previousSnapshots(match).flatMap(snapshot => snapshot.matchDate === null ? [] : [{
       match, date: snapshot.matchDate, stadiumId: snapshot.stadiumId, kind: snapshot.change.field, change: snapshot.change,
-    }));
+    }]);
     if (match.status === 'postponed' || match.status === 'cancelled') notices.push({ match, date: match.matchDate, stadiumId: match.stadiumId, kind: match.status });
     return notices;
   });
