@@ -4,13 +4,85 @@ import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { spawnSync } from 'node:child_process';
+import { gunzipSync } from 'node:zlib';
 import { buildDataset, parseSchedule } from '../../scripts/j1-source.mjs';
 import { validateDataset } from '../../src/data/validate';
 
 const read = name => JSON.parse(readFileSync(new URL(`../../../data/${name}`, import.meta.url), 'utf8'));
 const html = record => `<script>self.__next_f.push(${JSON.stringify([1, '1:' + JSON.stringify(record) + '\n'])})</script>`;
 
+// Reconstruct the interrupted fixture from its pre-match snapshot and the official cancellation format.
+const interrupted = {
+  id: '2026120608', state: 'live', isCanceled: true, cancelText: '試合中止',
+  scheduleRemark: '雷の影響により試合途中で中止。代替日は未定', time: '15:00',
+  detailHref: '/match/j2/2026/120608', homeTeam: { fullName: 'ＦＣ今治' },
+  awayTeam: { fullName: '大分トリニータ' }, stadiumFullName: 'アシックス里山スタジアム',
+};
+const round21 = { gameKindId: 6, leagueName: 'j2', matchDate: '$D2026-12-06T00:00:00.000Z', seasonText: '第21節' };
+
 describe('J2 official source import', () => {
+  it.each(['live', 'ticket'])('imports a confirmed cancellation with state %s, then tracks the replay', state => {
+    const [row] = parseSchedule(html({ ...round21, matches: [{ ...interrupted, state }] }), 'j2');
+    expect(row).toMatchObject({ officialId: interrupted.id, state, isCanceled: true, cancelText: '試合中止', scheduleRemark: interrupted.scheduleRemark });
+    const { raw, dataset: previous } = JSON.parse(gunzipSync(readFileSync(new URL('../../../data/history/j2-20261205T171806700Z.json.gz', import.meta.url))));
+    const source = raw.matches.find(m => m.officialId === interrupted.id);
+    const id = 'j2-2026-27-imabari-oita';
+    const replay = { ...source, officialId: '2027021402', date: '2027-02-14', time: '14:00',
+      url: 'https://www.jleague.jp/match/j2/2027/021402/', checkedAt: '2026-12-11T07:30:00Z' };
+    const access = read('j2-access.json');
+    Object.assign(source, row, { checkedAt: '2026-12-09T02:34:56Z', note: '' });
+    raw.updatedAt = source.checkedAt;
+    const cancelled = buildDataset(raw, access, previous, validateDataset, 'j2');
+    expect(cancelled.matches).toHaveLength(380);
+    expect(cancelled.matches.find(m => m.id === id)).toMatchObject({ status: 'cancelled', kickoffLocalTime: null, note: interrupted.scheduleRemark });
+
+    raw.matches[raw.matches.indexOf(source)] = replay;
+    raw.updatedAt = replay.checkedAt;
+    const restored = buildDataset(raw, access, cancelled, validateDataset, 'j2').matches.find(m => m.id === id);
+    expect(restored).toMatchObject({ status: 'scheduled', matchDate: '2027-02-14', kickoffLocalTime: '14:00' });
+    expect(restored.history).toContainEqual(expect.objectContaining({ field: 'matchDate', fromValue: '2026-12-06', toValue: '2027-02-14' }));
+  });
+
+  it.each([
+    [{ state: 'new-state' }, 'state', '"new-state"', '組み合わせ'],
+    [{ isCanceled: false, cancelText: undefined }, 'state', '"live"', '対応していません'],
+    [{ isCanceled: 'true' }, 'isCanceled', '"true"', '真偽値'],
+    [{ cancelText: '試合中断' }, 'cancelText', '"試合中断"', '試合中止'],
+    [{ isCanceled: false }, 'cancelText', '"試合中止"', 'フラグ'],
+    [{ stadiumFullName: null }, 'stadiumFullName', 'null', '文字列'],
+    [{ time: '25:00' }, 'time', '"25:00"', '開始時刻'],
+    [{ awayTeam: {} }, 'awayTeam.fullName', '（項目なし）', '文字列'],
+  ])('identifies the rejected field and value for %j', (change, field, value, reason) => {
+    const parse = () => parseSchedule(html({ ...round21, matches: [{ ...interrupted, ...change }] }), 'j2');
+    for (const detail of [interrupted.id, 'ＦＣ今治', `項目=${field}`, `取得値=${value}`, reason]) expect(parse).toThrow(detail);
+  });
+
+  it('exits with match diagnostics and preserves the last good snapshot on invalid official input', () => {
+    const root = mkdtempSync(path.join(tmpdir(), 'oikomu-j2-invalid-'));
+    try {
+      for (const dir of ['sources', 'history']) mkdirSync(path.join(root, dir));
+      const manifest = read('collection-j2.json');
+      const latestArchive = manifest.snapshots.at(-1).path.slice('data/'.length);
+      const retained = ['j2.json', 'sources/j2-2026-27.json', latestArchive, 'collection.json', 'j1.json'];
+      for (const name of [...retained, 'collection-j2.json', 'j2-access.json']) {
+        writeFileSync(path.join(root, name), readFileSync(new URL(`../../../data/${name}`, import.meta.url)));
+      }
+      const bad = html({ ...round21, matches: [{ ...interrupted, state: 'unknown' }] });
+      const mock = pathToFileURL(path.join(root, 'official-response.mjs'));
+      writeFileSync(mock, `globalThis.fetch = async () => new Response(${JSON.stringify(bad)});`);
+      const result = spawnSync(process.execPath, [fileURLToPath(new URL('../../scripts/collect-j1.mjs', import.meta.url)), '--league=j2'], {
+        env: { ...process.env, OIKOMU_DATA_DIR: root, NODE_OPTIONS: `--import=${mock.href}` }, encoding: 'utf8',
+      });
+      expect(result.status, result.stderr).toBe(1);
+      for (const detail of ['2026120608', 'ＦＣ今治', '大分トリニータ', '項目=state', '取得値="unknown"', '組み合わせ']) expect(result.stderr).toContain(detail);
+      for (const name of retained) expect(readFileSync(path.join(root, name)).equals(readFileSync(new URL(`../../../data/${name}`, import.meta.url)))).toBe(true);
+      expect(JSON.parse(readFileSync(path.join(root, 'collection-j2.json'), 'utf8'))).toEqual({
+        ...manifest, latestAttempt: { status: 'failed', startedAt: expect.any(String), finishedAt: expect.any(String) },
+      });
+    } finally {
+      rmSync(root, { recursive: true, force: true });
+    }
+  });
   it('rebuilds all 380 J2 matches and uses each actual venue', () => {
     const raw = read('sources/j2-2026-27.json'), access = read('j2-access.json'), current = read('j2.json');
     const data = buildDataset(raw, access, current, validateDataset, 'j2');

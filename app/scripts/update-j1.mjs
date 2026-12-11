@@ -2,7 +2,7 @@ import fs from 'node:fs/promises';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import path from 'node:path';
 import { setTimeout as rateLimit } from 'node:timers/promises';
-import { parseSchedule, parseDetailNote, buildDataset, sha256 } from './j1-source.mjs';
+import { parseSchedule, parseDetailNote, buildDataset, matchFieldError, sha256 } from './j1-source.mjs';
 import { validateDataset } from '../src/data/validate.ts';
 
 const root = process.env.OIKOMU_DATA_DIR ? pathToFileURL(path.resolve(process.env.OIKOMU_DATA_DIR) + path.sep) : new URL('../../data/', import.meta.url);
@@ -43,7 +43,7 @@ try {
       const html = await fetchText(url), checkedAt = new Date().toISOString(), matches = parseSchedule(html, league);
       scheduleSources.push({ url, checkedAt, sha256: sha256(html), count: matches.length });
       for (const m of matches) {
-        if (rows.has(m.officialId)) throw new Error('期間をまたいだ重複試合があります。');
+        if (rows.has(m.officialId)) throw matchFieldError(league, m, 'id', m.officialId, '期間をまたいだ重複試合があります。');
         rows.set(m.officialId, { ...m, checkedAt, note: '' });
       }
     }
@@ -51,7 +51,8 @@ try {
     let count = 0;
     for (const match of rows.values()) {
       if (match.state === 'game-over') continue;
-      match.note = parseDetailNote(await fetchText(match.url));
+      const html = await fetchText(match.url).catch(error => { throw matchFieldError(league, match, 'url', match.url, error.message); });
+      match.note = parseDetailNote(html, (value, reason) => matchFieldError(league, match, 'afterCanceledInfo', value, reason));
       match.checkedAt = new Date().toISOString();
       if (++count % 25 === 0) process.stdout.write(`試合の注記を${count}件確認しました。\n`);
     }
