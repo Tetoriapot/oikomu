@@ -8,7 +8,7 @@
     "rangeStart": "2026-08-01",
     "rangeEnd": "2027-06-30",
     "season": "2026-27",
-    "updatedAt": "2026-12-11T07:30:01.796Z",
+    "updatedAt": "2026-12-11T14:23:38.133Z",
     "scheduleUrl": "https://www.jleague.jp/j2/match/search-list/?category=j2&period=custom&startdate=2026-08-01&enddate=2027-06-30",
     "freshnessDays": 7,
     "notice": "デモ版・実験公開中。J2公式日程の確認時点の情報です。公開版は毎日0:00（日本時間）に取得を開始します。反映の遅れや失敗があるため、最新の公式案内も確認してください。"
@@ -1450,7 +1450,7 @@
       "sourceId": "src-j2-2026-27-fujieda-sendai",
       "note": "",
       "round": 1,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -1468,7 +1468,7 @@
       "sourceId": "src-j2-2026-27-hachinohe-toyama",
       "note": "",
       "round": 1,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -1486,7 +1486,7 @@
       "sourceId": "src-j2-2026-27-iwata-akita",
       "note": "",
       "round": 1,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -1504,7 +1504,7 @@
       "sourceId": "src-j2-2026-27-miyazaki-yokohamafc",
       "note": "",
       "round": 1,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -1522,7 +1522,7 @@
       "sourceId": "src-j2-2026-27-oita-shonan",
       "note": "",
       "round": 1,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -1540,7 +1540,7 @@
       "sourceId": "src-j2-2026-27-omiya-niigata",
       "note": "",
       "round": 1,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -1558,7 +1558,7 @@
       "sourceId": "src-j2-2026-27-sapporo-tokushima",
       "note": "",
       "round": 1,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -1576,7 +1576,7 @@
       "sourceId": "src-j2-2026-27-tosu-kofu",
       "note": "",
       "round": 1,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -1594,7 +1594,7 @@
       "sourceId": "src-j2-2026-27-iwaki-imabari",
       "note": "",
       "round": 1,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -1612,7 +1612,7 @@
       "sourceId": "src-j2-2026-27-yamagata-tochigi-city",
       "note": "",
       "round": 1,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -1630,7 +1630,7 @@
       "sourceId": "src-j2-2026-27-akita-toyama",
       "note": "",
       "round": 2,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -1648,7 +1648,7 @@
       "sourceId": "src-j2-2026-27-fujieda-iwaki",
       "note": "",
       "round": 2,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -1666,7 +1666,7 @@
       "sourceId": "src-j2-2026-27-imabari-omiya",
       "note": "",
       "round": 2,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -1684,7 +1684,7 @@
       "sourceId": "src-j2-2026-27-kofu-miyazaki",
       "note": "",
       "round": 2,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -1702,7 +1702,7 @@
       "sourceId": "src-j2-2026-27-niigata-sapporo",
       "note": "",
       "round": 2,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -1720,7 +1720,7 @@
       "sourceId": "src-j2-2026-27-sendai-oita",
       "note": "",
       "round": 2,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -1738,7 +1738,7 @@
       "sourceId": "src-j2-2026-27-shonan-yamagata",
       "note": "",
       "round": 2,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -1756,7 +1756,7 @@
       "sourceId": "src-j2-2026-27-tochigi-city-hachinohe",
       "note": "",
       "round": 2,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -1774,7 +1774,7 @@
       "sourceId": "src-j2-2026-27-tokushima-tosu",
       "note": "",
       "round": 2,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -1792,7 +1792,7 @@
       "sourceId": "src-j2-2026-27-yokohamafc-iwata",
       "note": "",
       "round": 2,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -1810,7 +1810,7 @@
       "sourceId": "src-j2-2026-27-akita-kofu",
       "note": "",
       "round": 3,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -1828,7 +1828,7 @@
       "sourceId": "src-j2-2026-27-hachinohe-sendai",
       "note": "",
       "round": 3,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -1846,7 +1846,7 @@
       "sourceId": "src-j2-2026-27-iwata-tokushima",
       "note": "",
       "round": 3,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -1864,7 +1864,7 @@
       "sourceId": "src-j2-2026-27-miyazaki-shonan",
       "note": "",
       "round": 3,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -1882,7 +1882,7 @@
       "sourceId": "src-j2-2026-27-niigata-fujieda",
       "note": "",
       "round": 3,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -1900,7 +1900,7 @@
       "sourceId": "src-j2-2026-27-oita-iwaki",
       "note": "",
       "round": 3,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -1918,7 +1918,7 @@
       "sourceId": "src-j2-2026-27-sapporo-omiya",
       "note": "",
       "round": 3,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -1936,7 +1936,7 @@
       "sourceId": "src-j2-2026-27-tosu-tochigi-city",
       "note": "",
       "round": 3,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -1954,7 +1954,7 @@
       "sourceId": "src-j2-2026-27-toyama-imabari",
       "note": "",
       "round": 3,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -1972,7 +1972,7 @@
       "sourceId": "src-j2-2026-27-yamagata-yokohamafc",
       "note": "",
       "round": 3,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -1990,7 +1990,7 @@
       "sourceId": "src-j2-2026-27-hachinohe-akita",
       "note": "",
       "round": 4,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -2008,7 +2008,7 @@
       "sourceId": "src-j2-2026-27-imabari-yamagata",
       "note": "",
       "round": 4,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -2026,7 +2026,7 @@
       "sourceId": "src-j2-2026-27-iwaki-niigata",
       "note": "",
       "round": 4,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -2044,7 +2044,7 @@
       "sourceId": "src-j2-2026-27-kofu-sapporo",
       "note": "",
       "round": 4,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -2062,7 +2062,7 @@
       "sourceId": "src-j2-2026-27-omiya-shonan",
       "note": "",
       "round": 4,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -2080,7 +2080,7 @@
       "sourceId": "src-j2-2026-27-sendai-miyazaki",
       "note": "",
       "round": 4,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -2098,7 +2098,7 @@
       "sourceId": "src-j2-2026-27-tochigi-city-iwata",
       "note": "",
       "round": 4,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -2116,7 +2116,7 @@
       "sourceId": "src-j2-2026-27-tokushima-oita",
       "note": "",
       "round": 4,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -2134,7 +2134,7 @@
       "sourceId": "src-j2-2026-27-toyama-fujieda",
       "note": "",
       "round": 4,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -2152,7 +2152,7 @@
       "sourceId": "src-j2-2026-27-yokohamafc-tosu",
       "note": "",
       "round": 4,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -2170,7 +2170,7 @@
       "sourceId": "src-j2-2026-27-fujieda-hachinohe",
       "note": "",
       "round": 5,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -2188,7 +2188,7 @@
       "sourceId": "src-j2-2026-27-shonan-sendai",
       "note": "",
       "round": 5,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -2206,7 +2206,7 @@
       "sourceId": "src-j2-2026-27-tokushima-iwaki",
       "note": "",
       "round": 5,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -2224,7 +2224,7 @@
       "sourceId": "src-j2-2026-27-tosu-miyazaki",
       "note": "",
       "round": 5,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -2242,7 +2242,7 @@
       "sourceId": "src-j2-2026-27-yamagata-kofu",
       "note": "",
       "round": 5,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -2260,7 +2260,7 @@
       "sourceId": "src-j2-2026-27-akita-omiya",
       "note": "",
       "round": 5,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -2278,7 +2278,7 @@
       "sourceId": "src-j2-2026-27-iwata-toyama",
       "note": "",
       "round": 5,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -2296,7 +2296,7 @@
       "sourceId": "src-j2-2026-27-oita-imabari",
       "note": "",
       "round": 5,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -2314,7 +2314,7 @@
       "sourceId": "src-j2-2026-27-sapporo-tochigi-city",
       "note": "",
       "round": 5,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -2332,7 +2332,7 @@
       "sourceId": "src-j2-2026-27-yokohamafc-niigata",
       "note": "",
       "round": 5,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -2350,7 +2350,7 @@
       "sourceId": "src-j2-2026-27-akita-tokushima",
       "note": "",
       "round": 6,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -2368,7 +2368,7 @@
       "sourceId": "src-j2-2026-27-hachinohe-shonan",
       "note": "",
       "round": 6,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -2386,7 +2386,7 @@
       "sourceId": "src-j2-2026-27-imabari-tosu",
       "note": "",
       "round": 6,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -2404,7 +2404,7 @@
       "sourceId": "src-j2-2026-27-iwaki-yokohamafc",
       "note": "",
       "round": 6,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -2422,7 +2422,7 @@
       "sourceId": "src-j2-2026-27-kofu-iwata",
       "note": "",
       "round": 6,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -2440,7 +2440,7 @@
       "sourceId": "src-j2-2026-27-miyazaki-fujieda",
       "note": "",
       "round": 6,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -2458,7 +2458,7 @@
       "sourceId": "src-j2-2026-27-omiya-oita",
       "note": "",
       "round": 6,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -2476,7 +2476,7 @@
       "sourceId": "src-j2-2026-27-toyama-tochigi-city",
       "note": "",
       "round": 6,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -2494,7 +2494,7 @@
       "sourceId": "src-j2-2026-27-niigata-yamagata",
       "note": "",
       "round": 6,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -2512,7 +2512,7 @@
       "sourceId": "src-j2-2026-27-sendai-sapporo",
       "note": "",
       "round": 6,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -2530,7 +2530,7 @@
       "sourceId": "src-j2-2026-27-hachinohe-miyazaki",
       "note": "",
       "round": 7,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -2548,7 +2548,7 @@
       "sourceId": "src-j2-2026-27-fujieda-omiya",
       "note": "",
       "round": 7,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -2566,7 +2566,7 @@
       "sourceId": "src-j2-2026-27-kofu-tokushima",
       "note": "",
       "round": 7,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -2584,7 +2584,7 @@
       "sourceId": "src-j2-2026-27-niigata-iwata",
       "note": "",
       "round": 7,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -2602,7 +2602,7 @@
       "sourceId": "src-j2-2026-27-sapporo-oita",
       "note": "",
       "round": 7,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -2620,7 +2620,7 @@
       "sourceId": "src-j2-2026-27-shonan-akita",
       "note": "",
       "round": 7,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -2638,7 +2638,7 @@
       "sourceId": "src-j2-2026-27-tosu-iwaki",
       "note": "",
       "round": 7,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -2656,7 +2656,7 @@
       "sourceId": "src-j2-2026-27-yamagata-toyama",
       "note": "",
       "round": 7,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -2674,7 +2674,7 @@
       "sourceId": "src-j2-2026-27-yokohamafc-imabari",
       "note": "",
       "round": 7,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -2692,7 +2692,7 @@
       "sourceId": "src-j2-2026-27-tochigi-city-sendai",
       "note": "",
       "round": 7,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -2710,7 +2710,7 @@
       "sourceId": "src-j2-2026-27-akita-niigata",
       "note": "",
       "round": 8,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -2728,7 +2728,7 @@
       "sourceId": "src-j2-2026-27-imabari-shonan",
       "note": "",
       "round": 8,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -2746,7 +2746,7 @@
       "sourceId": "src-j2-2026-27-iwaki-sendai",
       "note": "",
       "round": 8,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -2764,7 +2764,7 @@
       "sourceId": "src-j2-2026-27-iwata-hachinohe",
       "note": "",
       "round": 8,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -2782,7 +2782,7 @@
       "sourceId": "src-j2-2026-27-miyazaki-sapporo",
       "note": "",
       "round": 8,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -2800,7 +2800,7 @@
       "sourceId": "src-j2-2026-27-oita-fujieda",
       "note": "",
       "round": 8,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -2818,7 +2818,7 @@
       "sourceId": "src-j2-2026-27-omiya-kofu",
       "note": "",
       "round": 8,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -2836,7 +2836,7 @@
       "sourceId": "src-j2-2026-27-tokushima-tochigi-city",
       "note": "",
       "round": 8,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -2854,7 +2854,7 @@
       "sourceId": "src-j2-2026-27-toyama-yokohamafc",
       "note": "",
       "round": 8,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -2872,7 +2872,7 @@
       "sourceId": "src-j2-2026-27-yamagata-tosu",
       "note": "",
       "round": 8,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -2890,7 +2890,7 @@
       "sourceId": "src-j2-2026-27-fujieda-shonan",
       "note": "",
       "round": 9,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -2908,7 +2908,7 @@
       "sourceId": "src-j2-2026-27-kofu-toyama",
       "note": "",
       "round": 9,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -2926,7 +2926,7 @@
       "sourceId": "src-j2-2026-27-niigata-tokushima",
       "note": "",
       "round": 9,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -2944,7 +2944,7 @@
       "sourceId": "src-j2-2026-27-oita-yamagata",
       "note": "",
       "round": 9,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -2962,7 +2962,7 @@
       "sourceId": "src-j2-2026-27-tochigi-city-imabari",
       "note": "",
       "round": 9,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -2980,7 +2980,7 @@
       "sourceId": "src-j2-2026-27-akita-tosu",
       "note": "",
       "round": 9,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -2998,7 +2998,7 @@
       "sourceId": "src-j2-2026-27-hachinohe-yokohamafc",
       "note": "",
       "round": 9,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -3016,7 +3016,7 @@
       "sourceId": "src-j2-2026-27-miyazaki-omiya",
       "note": "",
       "round": 9,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -3034,7 +3034,7 @@
       "sourceId": "src-j2-2026-27-sapporo-iwaki",
       "note": "",
       "round": 9,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -3052,7 +3052,7 @@
       "sourceId": "src-j2-2026-27-sendai-iwata",
       "note": "",
       "round": 9,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -3070,7 +3070,7 @@
       "sourceId": "src-j2-2026-27-iwata-sapporo",
       "note": "",
       "round": 10,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -3088,7 +3088,7 @@
       "sourceId": "src-j2-2026-27-kofu-tochigi-city",
       "note": "",
       "round": 10,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -3106,7 +3106,7 @@
       "sourceId": "src-j2-2026-27-omiya-hachinohe",
       "note": "",
       "round": 10,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -3124,7 +3124,7 @@
       "sourceId": "src-j2-2026-27-tokushima-imabari",
       "note": "",
       "round": 10,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -3142,7 +3142,7 @@
       "sourceId": "src-j2-2026-27-tosu-fujieda",
       "note": "",
       "round": 10,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -3160,7 +3160,7 @@
       "sourceId": "src-j2-2026-27-yokohamafc-oita",
       "note": "",
       "round": 10,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -3178,7 +3178,7 @@
       "sourceId": "src-j2-2026-27-iwaki-akita",
       "note": "",
       "round": 10,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -3196,7 +3196,7 @@
       "sourceId": "src-j2-2026-27-shonan-niigata",
       "note": "",
       "round": 10,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -3214,7 +3214,7 @@
       "sourceId": "src-j2-2026-27-toyama-miyazaki",
       "note": "",
       "round": 10,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -3232,7 +3232,7 @@
       "sourceId": "src-j2-2026-27-yamagata-sendai",
       "note": "",
       "round": 10,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -3250,7 +3250,7 @@
       "sourceId": "src-j2-2026-27-fujieda-yamagata",
       "note": "",
       "round": 11,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -3268,7 +3268,7 @@
       "sourceId": "src-j2-2026-27-imabari-hachinohe",
       "note": "",
       "round": 11,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -3286,7 +3286,7 @@
       "sourceId": "src-j2-2026-27-miyazaki-iwata",
       "note": "",
       "round": 11,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -3304,7 +3304,7 @@
       "sourceId": "src-j2-2026-27-oita-niigata",
       "note": "",
       "round": 11,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -3322,7 +3322,7 @@
       "sourceId": "src-j2-2026-27-sapporo-akita",
       "note": "",
       "round": 11,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -3340,7 +3340,7 @@
       "sourceId": "src-j2-2026-27-sendai-tokushima",
       "note": "",
       "round": 11,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -3358,7 +3358,7 @@
       "sourceId": "src-j2-2026-27-tochigi-city-yokohamafc",
       "note": "",
       "round": 11,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -3376,7 +3376,7 @@
       "sourceId": "src-j2-2026-27-tosu-omiya",
       "note": "",
       "round": 11,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -3394,7 +3394,7 @@
       "sourceId": "src-j2-2026-27-toyama-shonan",
       "note": "",
       "round": 11,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -3412,7 +3412,7 @@
       "sourceId": "src-j2-2026-27-iwaki-kofu",
       "note": "",
       "round": 11,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -3430,7 +3430,7 @@
       "sourceId": "src-j2-2026-27-iwata-oita",
       "note": "",
       "round": 12,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -3448,7 +3448,7 @@
       "sourceId": "src-j2-2026-27-kofu-yokohamafc",
       "note": "",
       "round": 12,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -3466,7 +3466,7 @@
       "sourceId": "src-j2-2026-27-miyazaki-akita",
       "note": "",
       "round": 12,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -3484,7 +3484,7 @@
       "sourceId": "src-j2-2026-27-niigata-tosu",
       "note": "",
       "round": 12,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -3502,7 +3502,7 @@
       "sourceId": "src-j2-2026-27-omiya-toyama",
       "note": "",
       "round": 12,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -3520,7 +3520,7 @@
       "sourceId": "src-j2-2026-27-sendai-imabari",
       "note": "",
       "round": 12,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -3538,7 +3538,7 @@
       "sourceId": "src-j2-2026-27-shonan-iwaki",
       "note": "",
       "round": 12,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -3556,7 +3556,7 @@
       "sourceId": "src-j2-2026-27-tochigi-city-fujieda",
       "note": "",
       "round": 12,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -3574,7 +3574,7 @@
       "sourceId": "src-j2-2026-27-tokushima-hachinohe",
       "note": "",
       "round": 12,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -3592,7 +3592,7 @@
       "sourceId": "src-j2-2026-27-yamagata-sapporo",
       "note": "",
       "round": 12,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -3610,7 +3610,7 @@
       "sourceId": "src-j2-2026-27-fujieda-tokushima",
       "note": "",
       "round": 13,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -3628,7 +3628,7 @@
       "sourceId": "src-j2-2026-27-omiya-yokohamafc",
       "note": "",
       "round": 13,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -3646,7 +3646,7 @@
       "sourceId": "src-j2-2026-27-akita-imabari",
       "note": "",
       "round": 13,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -3664,7 +3664,7 @@
       "sourceId": "src-j2-2026-27-iwaki-iwata",
       "note": "",
       "round": 13,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -3682,7 +3682,7 @@
       "sourceId": "src-j2-2026-27-niigata-sendai",
       "note": "",
       "round": 13,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -3700,7 +3700,7 @@
       "sourceId": "src-j2-2026-27-oita-kofu",
       "note": "",
       "round": 13,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -3718,7 +3718,7 @@
       "sourceId": "src-j2-2026-27-shonan-tochigi-city",
       "note": "",
       "round": 13,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -3736,7 +3736,7 @@
       "sourceId": "src-j2-2026-27-tosu-hachinohe",
       "note": "",
       "round": 13,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -3754,7 +3754,7 @@
       "sourceId": "src-j2-2026-27-toyama-sapporo",
       "note": "",
       "round": 13,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -3772,7 +3772,7 @@
       "sourceId": "src-j2-2026-27-yamagata-miyazaki",
       "note": "",
       "round": 13,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -3790,7 +3790,7 @@
       "sourceId": "src-j2-2026-27-akita-fujieda",
       "note": "",
       "round": 14,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -3808,7 +3808,7 @@
       "sourceId": "src-j2-2026-27-hachinohe-yamagata",
       "note": "",
       "round": 14,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -3826,7 +3826,7 @@
       "sourceId": "src-j2-2026-27-imabari-kofu",
       "note": "",
       "round": 14,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -3844,7 +3844,7 @@
       "sourceId": "src-j2-2026-27-iwata-tosu",
       "note": "",
       "round": 14,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -3862,7 +3862,7 @@
       "sourceId": "src-j2-2026-27-miyazaki-oita",
       "note": "",
       "round": 14,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -3880,7 +3880,7 @@
       "sourceId": "src-j2-2026-27-niigata-toyama",
       "note": "",
       "round": 14,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -3898,7 +3898,7 @@
       "sourceId": "src-j2-2026-27-sapporo-shonan",
       "note": "",
       "round": 14,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -3916,7 +3916,7 @@
       "sourceId": "src-j2-2026-27-sendai-omiya",
       "note": "",
       "round": 14,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -3934,7 +3934,7 @@
       "sourceId": "src-j2-2026-27-tochigi-city-iwaki",
       "note": "",
       "round": 14,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -3952,7 +3952,7 @@
       "sourceId": "src-j2-2026-27-tokushima-yokohamafc",
       "note": "",
       "round": 14,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -3970,7 +3970,7 @@
       "sourceId": "src-j2-2026-27-fujieda-iwata",
       "note": "",
       "round": 15,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -3988,7 +3988,7 @@
       "sourceId": "src-j2-2026-27-imabari-sapporo",
       "note": "",
       "round": 15,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -4006,7 +4006,7 @@
       "sourceId": "src-j2-2026-27-kofu-niigata",
       "note": "",
       "round": 15,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -4024,7 +4024,7 @@
       "sourceId": "src-j2-2026-27-miyazaki-tochigi-city",
       "note": "",
       "round": 15,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -4042,7 +4042,7 @@
       "sourceId": "src-j2-2026-27-oita-hachinohe",
       "note": "",
       "round": 15,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -4060,7 +4060,7 @@
       "sourceId": "src-j2-2026-27-omiya-iwaki",
       "note": "",
       "round": 15,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -4078,7 +4078,7 @@
       "sourceId": "src-j2-2026-27-shonan-tosu",
       "note": "",
       "round": 15,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -4096,7 +4096,7 @@
       "sourceId": "src-j2-2026-27-toyama-sendai",
       "note": "",
       "round": 15,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -4114,7 +4114,7 @@
       "sourceId": "src-j2-2026-27-yamagata-tokushima",
       "note": "",
       "round": 15,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -4132,7 +4132,7 @@
       "sourceId": "src-j2-2026-27-yokohamafc-akita",
       "note": "",
       "round": 15,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -4150,7 +4150,7 @@
       "sourceId": "src-j2-2026-27-akita-oita",
       "note": "",
       "round": 16,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -4168,7 +4168,7 @@
       "sourceId": "src-j2-2026-27-iwaki-yamagata",
       "note": "",
       "round": 16,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -4186,7 +4186,7 @@
       "sourceId": "src-j2-2026-27-niigata-imabari",
       "note": "",
       "round": 16,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -4204,7 +4204,7 @@
       "sourceId": "src-j2-2026-27-tokushima-miyazaki",
       "note": "",
       "round": 16,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -4222,7 +4222,7 @@
       "sourceId": "src-j2-2026-27-tosu-toyama",
       "note": "",
       "round": 16,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -4240,7 +4240,7 @@
       "sourceId": "src-j2-2026-27-yokohamafc-fujieda",
       "note": "",
       "round": 16,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -4258,7 +4258,7 @@
       "sourceId": "src-j2-2026-27-hachinohe-sapporo",
       "note": "",
       "round": 16,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -4276,7 +4276,7 @@
       "sourceId": "src-j2-2026-27-iwata-shonan",
       "note": "",
       "round": 16,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -4294,7 +4294,7 @@
       "sourceId": "src-j2-2026-27-sendai-kofu",
       "note": "",
       "round": 16,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -4312,7 +4312,7 @@
       "sourceId": "src-j2-2026-27-tochigi-city-omiya",
       "note": "",
       "round": 16,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -4330,7 +4330,7 @@
       "sourceId": "src-j2-2026-27-fujieda-kofu",
       "note": "",
       "round": 17,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -4348,7 +4348,7 @@
       "sourceId": "src-j2-2026-27-niigata-miyazaki",
       "note": "",
       "round": 17,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -4366,7 +4366,7 @@
       "sourceId": "src-j2-2026-27-oita-tochigi-city",
       "note": "",
       "round": 17,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -4384,7 +4384,7 @@
       "sourceId": "src-j2-2026-27-omiya-yamagata",
       "note": "",
       "round": 17,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -4402,7 +4402,7 @@
       "sourceId": "src-j2-2026-27-shonan-yokohamafc",
       "note": "",
       "round": 17,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -4420,7 +4420,7 @@
       "sourceId": "src-j2-2026-27-hachinohe-iwaki",
       "note": "",
       "round": 17,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -4438,7 +4438,7 @@
       "sourceId": "src-j2-2026-27-imabari-iwata",
       "note": "",
       "round": 17,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -4456,7 +4456,7 @@
       "sourceId": "src-j2-2026-27-sapporo-tosu",
       "note": "",
       "round": 17,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -4474,7 +4474,7 @@
       "sourceId": "src-j2-2026-27-sendai-akita",
       "note": "",
       "round": 17,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -4492,7 +4492,7 @@
       "sourceId": "src-j2-2026-27-toyama-tokushima",
       "note": "",
       "round": 17,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -4518,7 +4518,7 @@
       "sourceId": "src-j2-2026-27-akita-yamagata",
       "note": "",
       "round": 18,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -4544,7 +4544,7 @@
       "sourceId": "src-j2-2026-27-fujieda-imabari",
       "note": "",
       "round": 18,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -4570,7 +4570,7 @@
       "sourceId": "src-j2-2026-27-iwata-omiya",
       "note": "",
       "round": 18,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -4596,7 +4596,7 @@
       "sourceId": "src-j2-2026-27-kofu-hachinohe",
       "note": "",
       "round": 18,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -4622,7 +4622,7 @@
       "sourceId": "src-j2-2026-27-miyazaki-iwaki",
       "note": "",
       "round": 18,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -4648,7 +4648,7 @@
       "sourceId": "src-j2-2026-27-tochigi-city-niigata",
       "note": "",
       "round": 18,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -4674,7 +4674,7 @@
       "sourceId": "src-j2-2026-27-tosu-sendai",
       "note": "",
       "round": 18,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -4700,7 +4700,7 @@
       "sourceId": "src-j2-2026-27-toyama-oita",
       "note": "",
       "round": 18,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -4726,7 +4726,7 @@
       "sourceId": "src-j2-2026-27-yokohamafc-sapporo",
       "note": "",
       "round": 18,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -4744,7 +4744,7 @@
       "sourceId": "src-j2-2026-27-tokushima-shonan",
       "note": "",
       "round": 18,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -4762,7 +4762,7 @@
       "sourceId": "src-j2-2026-27-hachinohe-niigata",
       "note": "",
       "round": 19,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -4780,7 +4780,7 @@
       "sourceId": "src-j2-2026-27-imabari-miyazaki",
       "note": "",
       "round": 19,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -4798,7 +4798,7 @@
       "sourceId": "src-j2-2026-27-iwaki-toyama",
       "note": "",
       "round": 19,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -4816,7 +4816,7 @@
       "sourceId": "src-j2-2026-27-omiya-tokushima",
       "note": "",
       "round": 19,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -4834,7 +4834,7 @@
       "sourceId": "src-j2-2026-27-sapporo-fujieda",
       "note": "",
       "round": 19,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -4852,7 +4852,7 @@
       "sourceId": "src-j2-2026-27-shonan-kofu",
       "note": "",
       "round": 19,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -4870,7 +4870,7 @@
       "sourceId": "src-j2-2026-27-tochigi-city-akita",
       "note": "",
       "round": 19,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -4888,7 +4888,7 @@
       "sourceId": "src-j2-2026-27-tosu-oita",
       "note": "",
       "round": 19,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -4906,7 +4906,7 @@
       "sourceId": "src-j2-2026-27-yamagata-iwata",
       "note": "",
       "round": 19,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -4924,7 +4924,7 @@
       "sourceId": "src-j2-2026-27-yokohamafc-sendai",
       "note": "",
       "round": 19,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -4957,7 +4957,7 @@
       "sourceId": "src-j2-2026-27-omiya-imabari",
       "note": "",
       "round": 20,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -4990,7 +4990,7 @@
       "sourceId": "src-j2-2026-27-akita-yokohamafc",
       "note": "",
       "round": 20,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -5008,7 +5008,7 @@
       "sourceId": "src-j2-2026-27-hachinohe-fujieda",
       "note": "",
       "round": 20,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -5041,7 +5041,7 @@
       "sourceId": "src-j2-2026-27-iwaki-sapporo",
       "note": "",
       "round": 20,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -5074,7 +5074,7 @@
       "sourceId": "src-j2-2026-27-iwata-tochigi-city",
       "note": "",
       "round": 20,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -5107,7 +5107,7 @@
       "sourceId": "src-j2-2026-27-miyazaki-tosu",
       "note": "",
       "round": 20,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -5140,7 +5140,7 @@
       "sourceId": "src-j2-2026-27-niigata-kofu",
       "note": "",
       "round": 20,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -5173,7 +5173,7 @@
       "sourceId": "src-j2-2026-27-oita-tokushima",
       "note": "",
       "round": 20,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -5206,7 +5206,7 @@
       "sourceId": "src-j2-2026-27-sendai-yamagata",
       "note": "",
       "round": 20,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -5239,7 +5239,7 @@
       "sourceId": "src-j2-2026-27-shonan-toyama",
       "note": "",
       "round": 20,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -5272,7 +5272,7 @@
       "sourceId": "src-j2-2026-27-fujieda-akita",
       "note": "",
       "round": 21,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -5305,7 +5305,7 @@
       "sourceId": "src-j2-2026-27-kofu-tosu",
       "note": "",
       "round": 21,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -5338,7 +5338,7 @@
       "sourceId": "src-j2-2026-27-sapporo-niigata",
       "note": "",
       "round": 21,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -5371,7 +5371,7 @@
       "sourceId": "src-j2-2026-27-tochigi-city-miyazaki",
       "note": "",
       "round": 21,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -5389,7 +5389,7 @@
       "sourceId": "src-j2-2026-27-tokushima-iwata",
       "note": "",
       "round": 21,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -5422,7 +5422,7 @@
       "sourceId": "src-j2-2026-27-yokohamafc-hachinohe",
       "note": "",
       "round": 21,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -5440,7 +5440,7 @@
       "sourceId": "src-j2-2026-27-sendai-shonan",
       "note": "",
       "round": 21,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -5458,7 +5458,7 @@
       "sourceId": "src-j2-2026-27-toyama-omiya",
       "note": "",
       "round": 21,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -5476,7 +5476,7 @@
       "sourceId": "src-j2-2026-27-yamagata-iwaki",
       "note": "",
       "round": 21,
-      "checkedAt": "2026-12-11T07:27:13.803Z",
+      "checkedAt": "2026-12-11T14:20:32.357Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -5494,7 +5494,7 @@
       "sourceId": "src-j2-2026-27-fujieda-tochigi-city",
       "note": "",
       "round": 22,
-      "checkedAt": "2026-12-11T07:27:20.022Z",
+      "checkedAt": "2026-12-11T14:20:39.303Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -5512,7 +5512,7 @@
       "sourceId": "src-j2-2026-27-iwaki-tokushima",
       "note": "",
       "round": 22,
-      "checkedAt": "2026-12-11T07:27:22.689Z",
+      "checkedAt": "2026-12-11T14:20:42.571Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -5530,7 +5530,7 @@
       "sourceId": "src-j2-2026-27-kofu-akita",
       "note": "",
       "round": 22,
-      "checkedAt": "2026-12-11T07:27:17.301Z",
+      "checkedAt": "2026-12-11T14:20:35.765Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -5548,7 +5548,7 @@
       "sourceId": "src-j2-2026-27-oita-miyazaki",
       "note": "",
       "round": 22,
-      "checkedAt": "2026-12-11T07:27:21.845Z",
+      "checkedAt": "2026-12-11T14:20:41.649Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -5566,7 +5566,7 @@
       "sourceId": "src-j2-2026-27-omiya-sendai",
       "note": "",
       "round": 22,
-      "checkedAt": "2026-12-11T07:27:19.173Z",
+      "checkedAt": "2026-12-11T14:20:37.921Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -5584,7 +5584,7 @@
       "sourceId": "src-j2-2026-27-sapporo-toyama",
       "note": "",
       "round": 22,
-      "checkedAt": "2026-12-11T07:27:18.247Z",
+      "checkedAt": "2026-12-11T14:20:36.864Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -5602,7 +5602,7 @@
       "sourceId": "src-j2-2026-27-tosu-yokohamafc",
       "note": "",
       "round": 22,
-      "checkedAt": "2026-12-11T07:27:20.917Z",
+      "checkedAt": "2026-12-11T14:20:40.752Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -5620,7 +5620,7 @@
       "sourceId": "src-j2-2026-27-iwata-niigata",
       "note": "",
       "round": 22,
-      "checkedAt": "2026-12-11T07:27:26.134Z",
+      "checkedAt": "2026-12-11T14:20:45.280Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -5638,7 +5638,7 @@
       "sourceId": "src-j2-2026-27-shonan-imabari",
       "note": "",
       "round": 22,
-      "checkedAt": "2026-12-11T07:27:25.047Z",
+      "checkedAt": "2026-12-11T14:20:44.304Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -5656,7 +5656,7 @@
       "sourceId": "src-j2-2026-27-yamagata-hachinohe",
       "note": "",
       "round": 22,
-      "checkedAt": "2026-12-11T07:27:24.122Z",
+      "checkedAt": "2026-12-11T14:20:43.460Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -5689,7 +5689,7 @@
       "sourceId": "src-j2-2026-27-imabari-oita",
       "note": "",
       "round": 21,
-      "checkedAt": "2026-12-11T07:27:26.964Z",
+      "checkedAt": "2026-12-11T14:20:46.140Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -5715,7 +5715,7 @@
       "sourceId": "src-j2-2026-27-iwata-kofu",
       "note": " ",
       "round": 23,
-      "checkedAt": "2026-12-11T07:27:32.160Z",
+      "checkedAt": "2026-12-11T14:20:50.533Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -5741,7 +5741,7 @@
       "sourceId": "src-j2-2026-27-shonan-hachinohe",
       "note": " ",
       "round": 23,
-      "checkedAt": "2026-12-11T07:27:31.309Z",
+      "checkedAt": "2026-12-11T14:20:49.563Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -5767,7 +5767,7 @@
       "sourceId": "src-j2-2026-27-tochigi-city-sapporo",
       "note": " ",
       "round": 23,
-      "checkedAt": "2026-12-11T07:27:29.046Z",
+      "checkedAt": "2026-12-11T14:20:47.020Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -5793,7 +5793,7 @@
       "sourceId": "src-j2-2026-27-tosu-niigata",
       "note": " ",
       "round": 23,
-      "checkedAt": "2026-12-11T07:27:33.437Z",
+      "checkedAt": "2026-12-11T14:20:51.373Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -5819,7 +5819,7 @@
       "sourceId": "src-j2-2026-27-yokohamafc-omiya",
       "note": " ",
       "round": 23,
-      "checkedAt": "2026-12-11T07:27:30.491Z",
+      "checkedAt": "2026-12-11T14:20:48.427Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -5852,7 +5852,7 @@
       "sourceId": "src-j2-2026-27-imabari-akita",
       "note": "",
       "round": 23,
-      "checkedAt": "2026-12-11T07:27:37.641Z",
+      "checkedAt": "2026-12-11T14:20:55.509Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -5885,7 +5885,7 @@
       "sourceId": "src-j2-2026-27-iwaki-fujieda",
       "note": "",
       "round": 23,
-      "checkedAt": "2026-12-11T07:27:34.366Z",
+      "checkedAt": "2026-12-11T14:20:52.209Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -5918,7 +5918,7 @@
       "sourceId": "src-j2-2026-27-miyazaki-yamagata",
       "note": "",
       "round": 23,
-      "checkedAt": "2026-12-11T07:27:36.297Z",
+      "checkedAt": "2026-12-11T14:20:54.499Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -5951,7 +5951,7 @@
       "sourceId": "src-j2-2026-27-oita-sendai",
       "note": "",
       "round": 23,
-      "checkedAt": "2026-12-11T07:27:38.630Z",
+      "checkedAt": "2026-12-11T14:20:56.379Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -5984,7 +5984,7 @@
       "sourceId": "src-j2-2026-27-tokushima-toyama",
       "note": "",
       "round": 23,
-      "checkedAt": "2026-12-11T07:27:35.178Z",
+      "checkedAt": "2026-12-11T14:20:53.630Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -6002,7 +6002,7 @@
       "sourceId": "src-j2-2026-27-fujieda-oita",
       "note": "※２／２７（土）　ｏｒ　２／２８（日）",
       "round": 24,
-      "checkedAt": "2026-12-11T07:27:43.113Z",
+      "checkedAt": "2026-12-11T14:21:01.700Z",
       "candidateDates": [
         "2027-02-27",
         "2027-02-28"
@@ -6023,7 +6023,7 @@
       "sourceId": "src-j2-2026-27-kofu-shonan",
       "note": "※２／２７（土）　ｏｒ　２／２８（日）",
       "round": 24,
-      "checkedAt": "2026-12-11T07:27:42.311Z",
+      "checkedAt": "2026-12-11T14:21:00.594Z",
       "candidateDates": [
         "2027-02-27",
         "2027-02-28"
@@ -6044,7 +6044,7 @@
       "sourceId": "src-j2-2026-27-omiya-iwata",
       "note": "※２／２７（土）　ｏｒ　２／２８（日）",
       "round": 24,
-      "checkedAt": "2026-12-11T07:27:40.355Z",
+      "checkedAt": "2026-12-11T14:20:58.185Z",
       "candidateDates": [
         "2027-02-27",
         "2027-02-28"
@@ -6065,7 +6065,7 @@
       "sourceId": "src-j2-2026-27-sapporo-hachinohe",
       "note": "※２／２７（土）　ｏｒ　２／２８（日）",
       "round": 24,
-      "checkedAt": "2026-12-11T07:27:39.559Z",
+      "checkedAt": "2026-12-11T14:20:57.289Z",
       "candidateDates": [
         "2027-02-27",
         "2027-02-28"
@@ -6086,7 +6086,7 @@
       "sourceId": "src-j2-2026-27-yokohamafc-yamagata",
       "note": "※２／２７（土）　ｏｒ　２／２８（日）",
       "round": 24,
-      "checkedAt": "2026-12-11T07:27:41.185Z",
+      "checkedAt": "2026-12-11T14:20:59.026Z",
       "candidateDates": [
         "2027-02-27",
         "2027-02-28"
@@ -6122,7 +6122,7 @@
       "sourceId": "src-j2-2026-27-imabari-toyama",
       "note": "",
       "round": 24,
-      "checkedAt": "2026-12-11T07:27:47.260Z",
+      "checkedAt": "2026-12-11T14:21:06.120Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -6155,7 +6155,7 @@
       "sourceId": "src-j2-2026-27-miyazaki-niigata",
       "note": "",
       "round": 24,
-      "checkedAt": "2026-12-11T07:27:43.969Z",
+      "checkedAt": "2026-12-11T14:21:02.596Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -6188,7 +6188,7 @@
       "sourceId": "src-j2-2026-27-sendai-iwaki",
       "note": "",
       "round": 24,
-      "checkedAt": "2026-12-11T07:27:44.799Z",
+      "checkedAt": "2026-12-11T14:21:03.507Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -6221,7 +6221,7 @@
       "sourceId": "src-j2-2026-27-tochigi-city-tosu",
       "note": "",
       "round": 24,
-      "checkedAt": "2026-12-11T07:27:45.598Z",
+      "checkedAt": "2026-12-11T14:21:04.380Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -6254,7 +6254,7 @@
       "sourceId": "src-j2-2026-27-tokushima-akita",
       "note": "",
       "round": 24,
-      "checkedAt": "2026-12-11T07:27:46.409Z",
+      "checkedAt": "2026-12-11T14:21:05.251Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -6280,7 +6280,7 @@
       "sourceId": "src-j2-2026-27-iwata-fujieda",
       "note": " ",
       "round": 25,
-      "checkedAt": "2026-12-11T07:27:51.858Z",
+      "checkedAt": "2026-12-11T14:21:11.194Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -6306,7 +6306,7 @@
       "sourceId": "src-j2-2026-27-niigata-tochigi-city",
       "note": " ",
       "round": 25,
-      "checkedAt": "2026-12-11T07:27:50.140Z",
+      "checkedAt": "2026-12-11T14:21:08.945Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -6332,7 +6332,7 @@
       "sourceId": "src-j2-2026-27-omiya-sapporo",
       "note": " ",
       "round": 25,
-      "checkedAt": "2026-12-11T07:27:48.378Z",
+      "checkedAt": "2026-12-11T14:21:06.982Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -6358,7 +6358,7 @@
       "sourceId": "src-j2-2026-27-shonan-tokushima",
       "note": " ",
       "round": 25,
-      "checkedAt": "2026-12-11T07:27:49.303Z",
+      "checkedAt": "2026-12-11T14:21:07.856Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -6384,7 +6384,7 @@
       "sourceId": "src-j2-2026-27-tosu-yamagata",
       "note": " ",
       "round": 25,
-      "checkedAt": "2026-12-11T07:27:50.965Z",
+      "checkedAt": "2026-12-11T14:21:09.836Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -6417,7 +6417,7 @@
       "sourceId": "src-j2-2026-27-hachinohe-imabari",
       "note": "",
       "round": 25,
-      "checkedAt": "2026-12-11T07:27:52.738Z",
+      "checkedAt": "2026-12-11T14:21:12.570Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -6450,7 +6450,7 @@
       "sourceId": "src-j2-2026-27-iwaki-miyazaki",
       "note": "",
       "round": 25,
-      "checkedAt": "2026-12-11T07:27:56.170Z",
+      "checkedAt": "2026-12-11T14:21:17.902Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -6483,7 +6483,7 @@
       "sourceId": "src-j2-2026-27-kofu-oita",
       "note": "",
       "round": 25,
-      "checkedAt": "2026-12-11T07:27:53.669Z",
+      "checkedAt": "2026-12-11T14:21:13.951Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -6516,7 +6516,7 @@
       "sourceId": "src-j2-2026-27-sendai-yokohamafc",
       "note": "",
       "round": 25,
-      "checkedAt": "2026-12-11T07:27:54.480Z",
+      "checkedAt": "2026-12-11T14:21:15.082Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -6549,7 +6549,7 @@
       "sourceId": "src-j2-2026-27-toyama-akita",
       "note": "",
       "round": 25,
-      "checkedAt": "2026-12-11T07:27:55.362Z",
+      "checkedAt": "2026-12-11T14:21:16.500Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -6575,7 +6575,7 @@
       "sourceId": "src-j2-2026-27-akita-iwaki",
       "note": " ",
       "round": 26,
-      "checkedAt": "2026-12-11T07:27:58.661Z",
+      "checkedAt": "2026-12-11T14:21:22.005Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -6601,7 +6601,7 @@
       "sourceId": "src-j2-2026-27-fujieda-toyama",
       "note": " ",
       "round": 26,
-      "checkedAt": "2026-12-11T07:28:03.799Z",
+      "checkedAt": "2026-12-11T14:21:26.288Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -6627,7 +6627,7 @@
       "sourceId": "src-j2-2026-27-miyazaki-kofu",
       "note": " ",
       "round": 26,
-      "checkedAt": "2026-12-11T07:28:06.085Z",
+      "checkedAt": "2026-12-11T14:21:28.632Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -6653,7 +6653,7 @@
       "sourceId": "src-j2-2026-27-oita-iwata",
       "note": " ",
       "round": 26,
-      "checkedAt": "2026-12-11T07:27:57.007Z",
+      "checkedAt": "2026-12-11T14:21:19.698Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -6679,7 +6679,7 @@
       "sourceId": "src-j2-2026-27-sendai-hachinohe",
       "note": " ",
       "round": 26,
-      "checkedAt": "2026-12-11T07:27:57.818Z",
+      "checkedAt": "2026-12-11T14:21:20.572Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -6705,7 +6705,7 @@
       "sourceId": "src-j2-2026-27-shonan-omiya",
       "note": " ",
       "round": 26,
-      "checkedAt": "2026-12-11T07:28:02.676Z",
+      "checkedAt": "2026-12-11T14:21:25.430Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -6731,7 +6731,7 @@
       "sourceId": "src-j2-2026-27-tochigi-city-tokushima",
       "note": " ",
       "round": 26,
-      "checkedAt": "2026-12-11T07:28:01.198Z",
+      "checkedAt": "2026-12-11T14:21:24.292Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -6757,7 +6757,7 @@
       "sourceId": "src-j2-2026-27-tosu-imabari",
       "note": " ",
       "round": 26,
-      "checkedAt": "2026-12-11T07:28:04.693Z",
+      "checkedAt": "2026-12-11T14:21:27.216Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -6783,7 +6783,7 @@
       "sourceId": "src-j2-2026-27-yamagata-niigata",
       "note": " ",
       "round": 26,
-      "checkedAt": "2026-12-11T07:27:59.920Z",
+      "checkedAt": "2026-12-11T14:21:23.394Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -6816,7 +6816,7 @@
       "sourceId": "src-j2-2026-27-sapporo-yokohamafc",
       "note": "",
       "round": 26,
-      "checkedAt": "2026-12-11T07:28:07.012Z",
+      "checkedAt": "2026-12-11T14:21:30.024Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -6842,7 +6842,7 @@
       "sourceId": "src-j2-2026-27-akita-iwata",
       "note": "",
       "round": 27,
-      "checkedAt": "2026-12-11T07:28:09.586Z",
+      "checkedAt": "2026-12-11T14:21:33.152Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -6868,7 +6868,7 @@
       "sourceId": "src-j2-2026-27-fujieda-tosu",
       "note": "",
       "round": 27,
-      "checkedAt": "2026-12-11T07:28:14.266Z",
+      "checkedAt": "2026-12-11T14:21:38.223Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -6894,7 +6894,7 @@
       "sourceId": "src-j2-2026-27-hachinohe-tochigi-city",
       "note": "",
       "round": 27,
-      "checkedAt": "2026-12-11T07:28:07.938Z",
+      "checkedAt": "2026-12-11T14:21:31.423Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -6920,7 +6920,7 @@
       "sourceId": "src-j2-2026-27-imabari-sendai",
       "note": "",
       "round": 27,
-      "checkedAt": "2026-12-11T07:28:08.758Z",
+      "checkedAt": "2026-12-11T14:21:32.270Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -6946,7 +6946,7 @@
       "sourceId": "src-j2-2026-27-kofu-yamagata",
       "note": "",
       "round": 27,
-      "checkedAt": "2026-12-11T07:28:11.372Z",
+      "checkedAt": "2026-12-11T14:21:34.877Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -6972,7 +6972,7 @@
       "sourceId": "src-j2-2026-27-niigata-shonan",
       "note": "",
       "round": 27,
-      "checkedAt": "2026-12-11T07:28:12.608Z",
+      "checkedAt": "2026-12-11T14:21:35.980Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -6998,7 +6998,7 @@
       "sourceId": "src-j2-2026-27-oita-sapporo",
       "note": "",
       "round": 27,
-      "checkedAt": "2026-12-11T07:28:16.835Z",
+      "checkedAt": "2026-12-11T14:21:40.504Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -7024,7 +7024,7 @@
       "sourceId": "src-j2-2026-27-tokushima-omiya",
       "note": "",
       "round": 27,
-      "checkedAt": "2026-12-11T07:28:15.090Z",
+      "checkedAt": "2026-12-11T14:21:39.623Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -7050,7 +7050,7 @@
       "sourceId": "src-j2-2026-27-toyama-iwaki",
       "note": "",
       "round": 27,
-      "checkedAt": "2026-12-11T07:28:13.379Z",
+      "checkedAt": "2026-12-11T14:21:37.092Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -7076,7 +7076,7 @@
       "sourceId": "src-j2-2026-27-yokohamafc-miyazaki",
       "note": "",
       "round": 27,
-      "checkedAt": "2026-12-11T07:28:10.406Z",
+      "checkedAt": "2026-12-11T14:21:34.018Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -7102,7 +7102,7 @@
       "sourceId": "src-j2-2026-27-sapporo-yamagata",
       "note": " ",
       "round": 28,
-      "checkedAt": "2026-12-11T07:28:17.692Z",
+      "checkedAt": "2026-12-11T14:21:42.127Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -7135,7 +7135,7 @@
       "sourceId": "src-j2-2026-27-hachinohe-kofu",
       "note": "",
       "round": 28,
-      "checkedAt": "2026-12-11T07:28:18.556Z",
+      "checkedAt": "2026-12-11T14:21:43.257Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -7168,7 +7168,7 @@
       "sourceId": "src-j2-2026-27-imabari-tochigi-city",
       "note": "",
       "round": 28,
-      "checkedAt": "2026-12-11T07:28:25.468Z",
+      "checkedAt": "2026-12-11T14:21:51.100Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -7201,7 +7201,7 @@
       "sourceId": "src-j2-2026-27-iwaki-oita",
       "note": "",
       "round": 28,
-      "checkedAt": "2026-12-11T07:28:26.672Z",
+      "checkedAt": "2026-12-11T14:21:52.059Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -7234,7 +7234,7 @@
       "sourceId": "src-j2-2026-27-iwata-miyazaki",
       "note": "",
       "round": 28,
-      "checkedAt": "2026-12-11T07:28:23.867Z",
+      "checkedAt": "2026-12-11T14:21:48.333Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -7267,7 +7267,7 @@
       "sourceId": "src-j2-2026-27-omiya-akita",
       "note": "",
       "round": 28,
-      "checkedAt": "2026-12-11T07:28:20.212Z",
+      "checkedAt": "2026-12-11T14:21:44.998Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -7300,7 +7300,7 @@
       "sourceId": "src-j2-2026-27-sendai-fujieda",
       "note": "",
       "round": 28,
-      "checkedAt": "2026-12-11T07:28:19.407Z",
+      "checkedAt": "2026-12-11T14:21:44.118Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -7333,7 +7333,7 @@
       "sourceId": "src-j2-2026-27-tokushima-niigata",
       "note": "",
       "round": 28,
-      "checkedAt": "2026-12-11T07:28:24.675Z",
+      "checkedAt": "2026-12-11T14:21:49.674Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -7366,7 +7366,7 @@
       "sourceId": "src-j2-2026-27-toyama-tosu",
       "note": "",
       "round": 28,
-      "checkedAt": "2026-12-11T07:28:22.828Z",
+      "checkedAt": "2026-12-11T14:21:47.282Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -7399,7 +7399,7 @@
       "sourceId": "src-j2-2026-27-yokohamafc-shonan",
       "note": "",
       "round": 28,
-      "checkedAt": "2026-12-11T07:28:21.502Z",
+      "checkedAt": "2026-12-11T14:21:46.430Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -7425,7 +7425,7 @@
       "sourceId": "src-j2-2026-27-fujieda-yokohamafc",
       "note": " ",
       "round": 29,
-      "checkedAt": "2026-12-11T07:28:30.017Z",
+      "checkedAt": "2026-12-11T14:21:57.288Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -7451,7 +7451,7 @@
       "sourceId": "src-j2-2026-27-niigata-iwaki",
       "note": " ",
       "round": 29,
-      "checkedAt": "2026-12-11T07:28:29.187Z",
+      "checkedAt": "2026-12-11T14:21:55.901Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -7477,7 +7477,7 @@
       "sourceId": "src-j2-2026-27-shonan-sapporo",
       "note": " ",
       "round": 29,
-      "checkedAt": "2026-12-11T07:28:28.370Z",
+      "checkedAt": "2026-12-11T14:21:54.575Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -7503,7 +7503,7 @@
       "sourceId": "src-j2-2026-27-tochigi-city-toyama",
       "note": "",
       "round": 29,
-      "checkedAt": "2026-12-11T07:28:27.486Z",
+      "checkedAt": "2026-12-11T14:21:53.480Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -7529,7 +7529,7 @@
       "sourceId": "src-j2-2026-27-tosu-iwata",
       "note": " ",
       "round": 29,
-      "checkedAt": "2026-12-11T07:28:30.856Z",
+      "checkedAt": "2026-12-11T14:21:58.706Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -7562,7 +7562,7 @@
       "sourceId": "src-j2-2026-27-akita-sendai",
       "note": "",
       "round": 29,
-      "checkedAt": "2026-12-11T07:28:32.533Z",
+      "checkedAt": "2026-12-11T14:22:00.468Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -7602,7 +7602,7 @@
       "sourceId": "src-j2-2026-27-hachinohe-oita",
       "note": "",
       "round": 29,
-      "checkedAt": "2026-12-11T07:28:31.722Z",
+      "checkedAt": "2026-12-11T14:21:59.559Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -7635,7 +7635,7 @@
       "sourceId": "src-j2-2026-27-kofu-omiya",
       "note": "",
       "round": 29,
-      "checkedAt": "2026-12-11T07:28:34.427Z",
+      "checkedAt": "2026-12-11T14:22:02.356Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -7668,7 +7668,7 @@
       "sourceId": "src-j2-2026-27-miyazaki-tokushima",
       "note": "",
       "round": 29,
-      "checkedAt": "2026-12-11T07:28:35.335Z",
+      "checkedAt": "2026-12-11T14:22:03.431Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -7701,7 +7701,7 @@
       "sourceId": "src-j2-2026-27-yamagata-imabari",
       "note": "",
       "round": 29,
-      "checkedAt": "2026-12-11T07:28:33.356Z",
+      "checkedAt": "2026-12-11T14:22:01.350Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -7727,7 +7727,7 @@
       "sourceId": "src-j2-2026-27-iwata-yokohamafc",
       "note": " ",
       "round": 30,
-      "checkedAt": "2026-12-11T07:28:39.352Z",
+      "checkedAt": "2026-12-11T14:22:07.979Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -7753,7 +7753,7 @@
       "sourceId": "src-j2-2026-27-oita-tosu",
       "note": " ",
       "round": 30,
-      "checkedAt": "2026-12-11T07:28:40.280Z",
+      "checkedAt": "2026-12-11T14:22:09.021Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -7779,7 +7779,7 @@
       "sourceId": "src-j2-2026-27-omiya-fujieda",
       "note": " ",
       "round": 30,
-      "checkedAt": "2026-12-11T07:28:38.512Z",
+      "checkedAt": "2026-12-11T14:22:06.674Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -7805,7 +7805,7 @@
       "sourceId": "src-j2-2026-27-sapporo-kofu",
       "note": " ",
       "round": 30,
-      "checkedAt": "2026-12-11T07:28:36.158Z",
+      "checkedAt": "2026-12-11T14:22:04.344Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -7831,7 +7831,7 @@
       "sourceId": "src-j2-2026-27-sendai-tochigi-city",
       "note": " ",
       "round": 30,
-      "checkedAt": "2026-12-11T07:28:37.197Z",
+      "checkedAt": "2026-12-11T14:22:05.824Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -7864,7 +7864,7 @@
       "sourceId": "src-j2-2026-27-akita-miyazaki",
       "note": "",
       "round": 30,
-      "checkedAt": "2026-12-11T07:28:41.226Z",
+      "checkedAt": "2026-12-11T14:22:10.441Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -7897,7 +7897,7 @@
       "sourceId": "src-j2-2026-27-imabari-niigata",
       "note": "",
       "round": 30,
-      "checkedAt": "2026-12-11T07:28:44.339Z",
+      "checkedAt": "2026-12-11T14:22:13.908Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -7930,7 +7930,7 @@
       "sourceId": "src-j2-2026-27-iwaki-shonan",
       "note": "",
       "round": 30,
-      "checkedAt": "2026-12-11T07:28:45.166Z",
+      "checkedAt": "2026-12-11T14:22:14.785Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -7963,7 +7963,7 @@
       "sourceId": "src-j2-2026-27-tokushima-yamagata",
       "note": "",
       "round": 30,
-      "checkedAt": "2026-12-11T07:28:42.918Z",
+      "checkedAt": "2026-12-11T14:22:12.681Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -7996,7 +7996,7 @@
       "sourceId": "src-j2-2026-27-toyama-hachinohe",
       "note": "",
       "round": 30,
-      "checkedAt": "2026-12-11T07:28:42.088Z",
+      "checkedAt": "2026-12-11T14:22:11.554Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -8022,7 +8022,7 @@
       "sourceId": "src-j2-2026-27-iwata-imabari",
       "note": " ",
       "round": 31,
-      "checkedAt": "2026-12-11T07:28:49.408Z",
+      "checkedAt": "2026-12-11T14:22:19.218Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -8048,7 +8048,7 @@
       "sourceId": "src-j2-2026-27-kofu-iwaki",
       "note": " ",
       "round": 31,
-      "checkedAt": "2026-12-11T07:28:47.705Z",
+      "checkedAt": "2026-12-11T14:22:17.483Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -8074,7 +8074,7 @@
       "sourceId": "src-j2-2026-27-miyazaki-sendai",
       "note": " ",
       "round": 31,
-      "checkedAt": "2026-12-11T07:28:51.129Z",
+      "checkedAt": "2026-12-11T14:22:22.016Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -8100,7 +8100,7 @@
       "sourceId": "src-j2-2026-27-niigata-akita",
       "note": " ",
       "round": 31,
-      "checkedAt": "2026-12-11T07:28:48.580Z",
+      "checkedAt": "2026-12-11T14:22:18.353Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -8126,7 +8126,7 @@
       "sourceId": "src-j2-2026-27-shonan-fujieda",
       "note": " ",
       "round": 31,
-      "checkedAt": "2026-12-11T07:28:46.813Z",
+      "checkedAt": "2026-12-11T14:22:16.583Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -8152,7 +8152,7 @@
       "sourceId": "src-j2-2026-27-tosu-sapporo",
       "note": " ",
       "round": 31,
-      "checkedAt": "2026-12-11T07:28:50.204Z",
+      "checkedAt": "2026-12-11T14:22:20.891Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -8178,7 +8178,7 @@
       "sourceId": "src-j2-2026-27-yokohamafc-tokushima",
       "note": " ",
       "round": 31,
-      "checkedAt": "2026-12-11T07:28:45.948Z",
+      "checkedAt": "2026-12-11T14:22:15.696Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -8218,7 +8218,7 @@
       "sourceId": "src-j2-2026-27-hachinohe-omiya",
       "note": "",
       "round": 31,
-      "checkedAt": "2026-12-11T07:28:51.940Z",
+      "checkedAt": "2026-12-11T14:22:22.884Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -8251,7 +8251,7 @@
       "sourceId": "src-j2-2026-27-oita-toyama",
       "note": "",
       "round": 31,
-      "checkedAt": "2026-12-11T07:28:53.579Z",
+      "checkedAt": "2026-12-11T14:22:24.638Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -8284,7 +8284,7 @@
       "sourceId": "src-j2-2026-27-tochigi-city-yamagata",
       "note": "",
       "round": 31,
-      "checkedAt": "2026-12-11T07:28:52.752Z",
+      "checkedAt": "2026-12-11T14:22:23.776Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -8310,7 +8310,7 @@
       "sourceId": "src-j2-2026-27-fujieda-niigata",
       "note": " ",
       "round": 32,
-      "checkedAt": "2026-12-11T07:28:58.098Z",
+      "checkedAt": "2026-12-11T14:22:28.664Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -8336,7 +8336,7 @@
       "sourceId": "src-j2-2026-27-imabari-yokohamafc",
       "note": " ",
       "round": 32,
-      "checkedAt": "2026-12-11T07:28:59.400Z",
+      "checkedAt": "2026-12-11T14:22:29.566Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -8362,7 +8362,7 @@
       "sourceId": "src-j2-2026-27-iwaki-tochigi-city",
       "note": " ",
       "round": 32,
-      "checkedAt": "2026-12-11T07:28:54.958Z",
+      "checkedAt": "2026-12-11T14:22:25.501Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -8388,7 +8388,7 @@
       "sourceId": "src-j2-2026-27-kofu-sendai",
       "note": " ",
       "round": 32,
-      "checkedAt": "2026-12-11T07:28:56.780Z",
+      "checkedAt": "2026-12-11T14:22:27.800Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -8414,7 +8414,7 @@
       "sourceId": "src-j2-2026-27-omiya-miyazaki",
       "note": " ",
       "round": 32,
-      "checkedAt": "2026-12-11T07:28:55.761Z",
+      "checkedAt": "2026-12-11T14:22:26.883Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -8447,7 +8447,7 @@
       "sourceId": "src-j2-2026-27-akita-shonan",
       "note": "",
       "round": 32,
-      "checkedAt": "2026-12-11T07:29:01.856Z",
+      "checkedAt": "2026-12-11T14:22:31.836Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -8487,7 +8487,7 @@
       "sourceId": "src-j2-2026-27-hachinohe-tosu",
       "note": "",
       "round": 32,
-      "checkedAt": "2026-12-11T07:29:00.324Z",
+      "checkedAt": "2026-12-11T14:22:30.440Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -8520,7 +8520,7 @@
       "sourceId": "src-j2-2026-27-tokushima-sapporo",
       "note": "",
       "round": 32,
-      "checkedAt": "2026-12-11T07:29:04.976Z",
+      "checkedAt": "2026-12-11T14:22:34.942Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -8553,7 +8553,7 @@
       "sourceId": "src-j2-2026-27-toyama-iwata",
       "note": "",
       "round": 32,
-      "checkedAt": "2026-12-11T07:29:04.157Z",
+      "checkedAt": "2026-12-11T14:22:34.079Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -8586,7 +8586,7 @@
       "sourceId": "src-j2-2026-27-yamagata-oita",
       "note": "",
       "round": 32,
-      "checkedAt": "2026-12-11T07:29:03.295Z",
+      "checkedAt": "2026-12-11T14:22:32.698Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -8612,7 +8612,7 @@
       "sourceId": "src-j2-2026-27-iwata-iwaki",
       "note": " ",
       "round": 33,
-      "checkedAt": "2026-12-11T07:29:05.976Z",
+      "checkedAt": "2026-12-11T14:22:35.849Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -8638,7 +8638,7 @@
       "sourceId": "src-j2-2026-27-miyazaki-hachinohe",
       "note": " ",
       "round": 33,
-      "checkedAt": "2026-12-11T07:29:13.809Z",
+      "checkedAt": "2026-12-11T14:22:44.457Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -8664,7 +8664,7 @@
       "sourceId": "src-j2-2026-27-niigata-omiya",
       "note": " ",
       "round": 33,
-      "checkedAt": "2026-12-11T07:29:10.526Z",
+      "checkedAt": "2026-12-11T14:22:41.114Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -8690,7 +8690,7 @@
       "sourceId": "src-j2-2026-27-oita-akita",
       "note": " ",
       "round": 33,
-      "checkedAt": "2026-12-11T07:29:12.682Z",
+      "checkedAt": "2026-12-11T14:22:43.548Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -8716,7 +8716,7 @@
       "sourceId": "src-j2-2026-27-sendai-toyama",
       "note": " ",
       "round": 33,
-      "checkedAt": "2026-12-11T07:29:06.806Z",
+      "checkedAt": "2026-12-11T14:22:36.733Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -8742,7 +8742,7 @@
       "sourceId": "src-j2-2026-27-tochigi-city-shonan",
       "note": " ",
       "round": 33,
-      "checkedAt": "2026-12-11T07:29:08.524Z",
+      "checkedAt": "2026-12-11T14:22:38.732Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -8768,7 +8768,7 @@
       "sourceId": "src-j2-2026-27-tosu-tokushima",
       "note": " ",
       "round": 33,
-      "checkedAt": "2026-12-11T07:29:11.832Z",
+      "checkedAt": "2026-12-11T14:22:42.648Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -8794,7 +8794,7 @@
       "sourceId": "src-j2-2026-27-yamagata-fujieda",
       "note": " ",
       "round": 33,
-      "checkedAt": "2026-12-11T07:29:07.660Z",
+      "checkedAt": "2026-12-11T14:22:37.871Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -8820,7 +8820,7 @@
       "sourceId": "src-j2-2026-27-yokohamafc-kofu",
       "note": " ",
       "round": 33,
-      "checkedAt": "2026-12-11T07:29:09.704Z",
+      "checkedAt": "2026-12-11T14:22:40.205Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -8853,7 +8853,7 @@
       "sourceId": "src-j2-2026-27-sapporo-imabari",
       "note": "",
       "round": 33,
-      "checkedAt": "2026-12-11T07:29:14.662Z",
+      "checkedAt": "2026-12-11T14:22:45.398Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -8879,7 +8879,7 @@
       "sourceId": "src-j2-2026-27-akita-hachinohe",
       "note": "",
       "round": 34,
-      "checkedAt": "2026-12-11T07:29:17.733Z",
+      "checkedAt": "2026-12-11T14:22:48.425Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -8905,7 +8905,7 @@
       "sourceId": "src-j2-2026-27-iwaki-tosu",
       "note": "",
       "round": 34,
-      "checkedAt": "2026-12-11T07:29:23.342Z",
+      "checkedAt": "2026-12-11T14:22:54.351Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -8931,7 +8931,7 @@
       "sourceId": "src-j2-2026-27-iwata-sendai",
       "note": "",
       "round": 34,
-      "checkedAt": "2026-12-11T07:29:22.052Z",
+      "checkedAt": "2026-12-11T14:22:53.450Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -8957,7 +8957,7 @@
       "sourceId": "src-j2-2026-27-kofu-imabari",
       "note": "",
       "round": 34,
-      "checkedAt": "2026-12-11T07:29:20.266Z",
+      "checkedAt": "2026-12-11T14:22:51.290Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -8983,7 +8983,7 @@
       "sourceId": "src-j2-2026-27-niigata-yokohamafc",
       "note": "",
       "round": 34,
-      "checkedAt": "2026-12-11T07:29:21.188Z",
+      "checkedAt": "2026-12-11T14:22:52.648Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -9009,7 +9009,7 @@
       "sourceId": "src-j2-2026-27-omiya-tochigi-city",
       "note": "",
       "round": 34,
-      "checkedAt": "2026-12-11T07:29:18.509Z",
+      "checkedAt": "2026-12-11T14:22:49.289Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -9035,7 +9035,7 @@
       "sourceId": "src-j2-2026-27-sapporo-miyazaki",
       "note": "",
       "round": 34,
-      "checkedAt": "2026-12-11T07:29:16.919Z",
+      "checkedAt": "2026-12-11T14:22:47.136Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -9061,7 +9061,7 @@
       "sourceId": "src-j2-2026-27-shonan-oita",
       "note": "",
       "round": 34,
-      "checkedAt": "2026-12-11T07:29:19.338Z",
+      "checkedAt": "2026-12-11T14:22:50.164Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -9087,7 +9087,7 @@
       "sourceId": "src-j2-2026-27-tokushima-fujieda",
       "note": "",
       "round": 34,
-      "checkedAt": "2026-12-11T07:29:24.188Z",
+      "checkedAt": "2026-12-11T14:22:55.216Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -9113,7 +9113,7 @@
       "sourceId": "src-j2-2026-27-toyama-yamagata",
       "note": "",
       "round": 34,
-      "checkedAt": "2026-12-11T07:29:15.654Z",
+      "checkedAt": "2026-12-11T14:22:46.285Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -9139,7 +9139,7 @@
       "sourceId": "src-j2-2026-27-fujieda-sapporo",
       "note": " ",
       "round": 35,
-      "checkedAt": "2026-12-11T07:29:25.177Z",
+      "checkedAt": "2026-12-11T14:22:56.105Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -9165,7 +9165,7 @@
       "sourceId": "src-j2-2026-27-imabari-tokushima",
       "note": " ",
       "round": 35,
-      "checkedAt": "2026-12-11T07:29:25.985Z",
+      "checkedAt": "2026-12-11T14:22:57.520Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -9205,7 +9205,7 @@
       "sourceId": "src-j2-2026-27-hachinohe-iwata",
       "note": "",
       "round": 35,
-      "checkedAt": "2026-12-11T07:29:26.795Z",
+      "checkedAt": "2026-12-11T14:22:58.372Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -9238,7 +9238,7 @@
       "sourceId": "src-j2-2026-27-miyazaki-toyama",
       "note": "",
       "round": 35,
-      "checkedAt": "2026-12-11T07:29:33.623Z",
+      "checkedAt": "2026-12-11T14:23:07.326Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -9271,7 +9271,7 @@
       "sourceId": "src-j2-2026-27-oita-omiya",
       "note": "",
       "round": 35,
-      "checkedAt": "2026-12-11T07:29:32.123Z",
+      "checkedAt": "2026-12-11T14:23:05.994Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -9304,7 +9304,7 @@
       "sourceId": "src-j2-2026-27-sendai-niigata",
       "note": "",
       "round": 35,
-      "checkedAt": "2026-12-11T07:29:27.713Z",
+      "checkedAt": "2026-12-11T14:22:59.426Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -9337,7 +9337,7 @@
       "sourceId": "src-j2-2026-27-tochigi-city-kofu",
       "note": "",
       "round": 35,
-      "checkedAt": "2026-12-11T07:29:29.331Z",
+      "checkedAt": "2026-12-11T14:23:02.366Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -9370,7 +9370,7 @@
       "sourceId": "src-j2-2026-27-tosu-akita",
       "note": "",
       "round": 35,
-      "checkedAt": "2026-12-11T07:29:31.258Z",
+      "checkedAt": "2026-12-11T14:23:04.594Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -9403,7 +9403,7 @@
       "sourceId": "src-j2-2026-27-yamagata-shonan",
       "note": "",
       "round": 35,
-      "checkedAt": "2026-12-11T07:29:28.535Z",
+      "checkedAt": "2026-12-11T14:23:00.904Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -9436,7 +9436,7 @@
       "sourceId": "src-j2-2026-27-yokohamafc-iwaki",
       "note": "",
       "round": 35,
-      "checkedAt": "2026-12-11T07:29:30.458Z",
+      "checkedAt": "2026-12-11T14:23:03.236Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -9462,7 +9462,7 @@
       "sourceId": "src-j2-2026-27-imabari-fujieda",
       "note": "",
       "round": 36,
-      "checkedAt": "2026-12-11T07:29:42.011Z",
+      "checkedAt": "2026-12-11T14:23:17.619Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -9488,7 +9488,7 @@
       "sourceId": "src-j2-2026-27-iwaki-hachinohe",
       "note": "",
       "round": 36,
-      "checkedAt": "2026-12-11T07:29:42.877Z",
+      "checkedAt": "2026-12-11T14:23:18.556Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -9514,7 +9514,7 @@
       "sourceId": "src-j2-2026-27-niigata-oita",
       "note": "",
       "round": 36,
-      "checkedAt": "2026-12-11T07:29:40.281Z",
+      "checkedAt": "2026-12-11T14:23:15.176Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -9540,7 +9540,7 @@
       "sourceId": "src-j2-2026-27-omiya-tosu",
       "note": "",
       "round": 36,
-      "checkedAt": "2026-12-11T07:29:37.363Z",
+      "checkedAt": "2026-12-11T14:23:12.031Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -9566,7 +9566,7 @@
       "sourceId": "src-j2-2026-27-sapporo-iwata",
       "note": "",
       "round": 36,
-      "checkedAt": "2026-12-11T07:29:34.903Z",
+      "checkedAt": "2026-12-11T14:23:08.212Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -9592,7 +9592,7 @@
       "sourceId": "src-j2-2026-27-shonan-miyazaki",
       "note": "",
       "round": 36,
-      "checkedAt": "2026-12-11T07:29:39.473Z",
+      "checkedAt": "2026-12-11T14:23:14.327Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -9618,7 +9618,7 @@
       "sourceId": "src-j2-2026-27-tokushima-sendai",
       "note": "",
       "round": 36,
-      "checkedAt": "2026-12-11T07:29:35.711Z",
+      "checkedAt": "2026-12-11T14:23:09.864Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -9644,7 +9644,7 @@
       "sourceId": "src-j2-2026-27-toyama-kofu",
       "note": "",
       "round": 36,
-      "checkedAt": "2026-12-11T07:29:41.193Z",
+      "checkedAt": "2026-12-11T14:23:16.497Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -9670,7 +9670,7 @@
       "sourceId": "src-j2-2026-27-yamagata-akita",
       "note": "",
       "round": 36,
-      "checkedAt": "2026-12-11T07:29:36.542Z",
+      "checkedAt": "2026-12-11T14:23:10.752Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -9696,7 +9696,7 @@
       "sourceId": "src-j2-2026-27-yokohamafc-tochigi-city",
       "note": "",
       "round": 36,
-      "checkedAt": "2026-12-11T07:29:38.201Z",
+      "checkedAt": "2026-12-11T14:23:12.928Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -9722,7 +9722,7 @@
       "sourceId": "src-j2-2026-27-kofu-fujieda",
       "note": " ",
       "round": 37,
-      "checkedAt": "2026-12-11T07:29:46.014Z",
+      "checkedAt": "2026-12-11T14:23:21.335Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -9748,7 +9748,7 @@
       "sourceId": "src-j2-2026-27-sapporo-sendai",
       "note": " ",
       "round": 37,
-      "checkedAt": "2026-12-11T07:29:44.138Z",
+      "checkedAt": "2026-12-11T14:23:19.547Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -9774,7 +9774,7 @@
       "sourceId": "src-j2-2026-27-tosu-shonan",
       "note": " ",
       "round": 37,
-      "checkedAt": "2026-12-11T07:29:44.942Z",
+      "checkedAt": "2026-12-11T14:23:20.463Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -9807,7 +9807,7 @@
       "sourceId": "src-j2-2026-27-akita-tochigi-city",
       "note": "",
       "round": 37,
-      "checkedAt": "2026-12-11T07:29:48.845Z",
+      "checkedAt": "2026-12-11T14:23:24.181Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -9847,7 +9847,7 @@
       "sourceId": "src-j2-2026-27-hachinohe-tokushima",
       "note": "",
       "round": 37,
-      "checkedAt": "2026-12-11T07:29:47.122Z",
+      "checkedAt": "2026-12-11T14:23:22.198Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -9880,7 +9880,7 @@
       "sourceId": "src-j2-2026-27-iwaki-omiya",
       "note": "",
       "round": 37,
-      "checkedAt": "2026-12-11T07:29:48.046Z",
+      "checkedAt": "2026-12-11T14:23:23.301Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -9913,7 +9913,7 @@
       "sourceId": "src-j2-2026-27-iwata-yamagata",
       "note": "",
       "round": 37,
-      "checkedAt": "2026-12-11T07:29:50.463Z",
+      "checkedAt": "2026-12-11T14:23:25.985Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -9946,7 +9946,7 @@
       "sourceId": "src-j2-2026-27-miyazaki-imabari",
       "note": "",
       "round": 37,
-      "checkedAt": "2026-12-11T07:29:52.554Z",
+      "checkedAt": "2026-12-11T14:23:28.019Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -9979,7 +9979,7 @@
       "sourceId": "src-j2-2026-27-oita-yokohamafc",
       "note": "",
       "round": 37,
-      "checkedAt": "2026-12-11T07:29:51.432Z",
+      "checkedAt": "2026-12-11T14:23:26.897Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -10012,7 +10012,7 @@
       "sourceId": "src-j2-2026-27-toyama-niigata",
       "note": "",
       "round": 37,
-      "checkedAt": "2026-12-11T07:29:49.659Z",
+      "checkedAt": "2026-12-11T14:23:25.077Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -10038,7 +10038,7 @@
       "sourceId": "src-j2-2026-27-akita-sapporo",
       "note": "",
       "round": 38,
-      "checkedAt": "2026-12-11T07:29:54.213Z",
+      "checkedAt": "2026-12-11T14:23:29.735Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -10064,7 +10064,7 @@
       "sourceId": "src-j2-2026-27-fujieda-miyazaki",
       "note": "",
       "round": 38,
-      "checkedAt": "2026-12-11T07:29:59.760Z",
+      "checkedAt": "2026-12-11T14:23:36.334Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -10090,7 +10090,7 @@
       "sourceId": "src-j2-2026-27-imabari-iwaki",
       "note": "",
       "round": 38,
-      "checkedAt": "2026-12-11T07:30:01.796Z",
+      "checkedAt": "2026-12-11T14:23:38.133Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -10116,7 +10116,7 @@
       "sourceId": "src-j2-2026-27-niigata-hachinohe",
       "note": "",
       "round": 38,
-      "checkedAt": "2026-12-11T07:29:58.826Z",
+      "checkedAt": "2026-12-11T14:23:34.943Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -10142,7 +10142,7 @@
       "sourceId": "src-j2-2026-27-sendai-tosu",
       "note": "",
       "round": 38,
-      "checkedAt": "2026-12-11T07:29:53.390Z",
+      "checkedAt": "2026-12-11T14:23:28.867Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -10168,7 +10168,7 @@
       "sourceId": "src-j2-2026-27-shonan-iwata",
       "note": "",
       "round": 38,
-      "checkedAt": "2026-12-11T07:29:57.987Z",
+      "checkedAt": "2026-12-11T14:23:33.565Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -10194,7 +10194,7 @@
       "sourceId": "src-j2-2026-27-tochigi-city-oita",
       "note": "",
       "round": 38,
-      "checkedAt": "2026-12-11T07:29:55.893Z",
+      "checkedAt": "2026-12-11T14:23:31.436Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -10220,7 +10220,7 @@
       "sourceId": "src-j2-2026-27-tokushima-kofu",
       "note": "",
       "round": 38,
-      "checkedAt": "2026-12-11T07:30:00.872Z",
+      "checkedAt": "2026-12-11T14:23:37.136Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -10246,7 +10246,7 @@
       "sourceId": "src-j2-2026-27-yamagata-omiya",
       "note": "",
       "round": 38,
-      "checkedAt": "2026-12-11T07:29:55.026Z",
+      "checkedAt": "2026-12-11T14:23:30.582Z",
       "candidateDates": [],
       "conditionalDates": []
     },
@@ -10272,7 +10272,7 @@
       "sourceId": "src-j2-2026-27-yokohamafc-toyama",
       "note": "",
       "round": 38,
-      "checkedAt": "2026-12-11T07:29:57.140Z",
+      "checkedAt": "2026-12-11T14:23:32.430Z",
       "candidateDates": [],
       "conditionalDates": []
     }

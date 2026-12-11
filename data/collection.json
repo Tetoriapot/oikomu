@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "lastSuccessAt": "2026-12-11T00:09:05.801Z",
   "latestAttempt": {
-    "startedAt": "2026-12-11T00:05:30.831Z",
-    "finishedAt": "2026-12-11T00:09:05.919Z",
-    "status": "success"
+    "startedAt": "2026-12-11T14:20:25.126Z",
+    "finishedAt": "2026-12-11T14:20:30.867Z",
+    "status": "failed"
   },
   "snapshots": [
     {
