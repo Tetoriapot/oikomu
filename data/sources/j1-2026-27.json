@@ -1,24 +1,30 @@
 {
   "season": "2026-27",
-  "updatedAt": "2026-12-11T00:09:05.801Z",
+  "updatedAt": "2026-12-11T14:42:13.708Z",
   "scheduleSources": [
     {
       "url": "https://www.jleague.jp/j1/match/search-list/?category=j1&period=custom&startdate=2026-08-01&enddate=2026-12-31",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "sha256": "471766eff4112d37ef367d0fc6f4953bb5478dd0915eda548adf6b9581a400b8",
       "count": 199
     },
     {
       "url": "https://www.jleague.jp/j1/match/search-list/?category=j1&period=custom&startdate=2027-01-01&enddate=2027-03-31",
-      "checkedAt": "2026-12-11T00:05:33.396Z",
-      "sha256": "235aa4cc7dd364713a68019d27c99e37214c0cc3873075704d23dcfb3e551ee6",
-      "count": 70
+      "checkedAt": "2026-12-11T14:38:30.976Z",
+      "sha256": "f535a46e172bd10c550de135b8a1984fb46115614edcae628553a57205aae68e",
+      "count": 67
     },
     {
       "url": "https://www.jleague.jp/j1/match/search-list/?category=j1&period=custom&startdate=2027-04-01&enddate=2027-06-30",
-      "checkedAt": "2026-12-11T00:05:34.420Z",
-      "sha256": "107c4118c92477c2fa53915315e740ae776fc9e0bd9c5b9bf380a16ca3ff5d96",
+      "checkedAt": "2026-12-11T14:38:31.982Z",
+      "sha256": "4a206f3750d083b7c94e0dfcd21d2446e474609b79342a51b2e6e52b693e746c",
       "count": 111
+    },
+    {
+      "url": "https://data.j-league.or.jp/SFMS01/search?competition_years=2026&competition_ids=725",
+      "checkedAt": "2026-12-11T14:38:34.099Z",
+      "sha256": "1d9a08fcb016f6c6aae08d589b5fb8b86391591f33c621e083acf4ccbbad7b13",
+      "count": 3
     }
   ],
   "matches": [
@@ -32,7 +38,7 @@
       "away": "鹿島アントラーズ",
       "stadium": "ＭＵＦＧスタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/080701/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -45,7 +51,7 @@
       "away": "浦和レッズ",
       "stadium": "パナソニック スタジアム 吹田",
       "url": "https://www.jleague.jp/match/j1/2026/080702/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -58,7 +64,7 @@
       "away": "水戸ホーリーホック",
       "stadium": "三協フロンテア柏スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/080801/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -71,7 +77,7 @@
       "away": "ＦＣ町田ゼルビア",
       "stadium": "味の素スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/080802/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -84,7 +90,7 @@
       "away": "清水エスパルス",
       "stadium": "豊田スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/080803/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -97,7 +103,7 @@
       "away": "ファジアーノ岡山",
       "stadium": "YANMAR HANASAKA STADIUM",
       "url": "https://www.jleague.jp/match/j1/2026/080804/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -110,7 +116,7 @@
       "away": "ヴィッセル神戸",
       "stadium": "ベスト電器スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/080805/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -123,7 +129,7 @@
       "away": "ジェフユナイテッド千葉",
       "stadium": "エディオンピースウイング広島",
       "url": "https://www.jleague.jp/match/j1/2026/080806/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -136,7 +142,7 @@
       "away": "川崎フロンターレ",
       "stadium": "味の素スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/080901/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -149,7 +155,7 @@
       "away": "京都サンガF.C.",
       "stadium": "PEACE STADIUM Connected by SoftBank",
       "url": "https://www.jleague.jp/match/j1/2026/080902/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -162,7 +168,7 @@
       "away": "柏レイソル",
       "stadium": "ＭＵＦＧスタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/081401/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -175,7 +181,7 @@
       "away": "名古屋グランパス",
       "stadium": "メルカリスタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/081501/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -188,7 +194,7 @@
       "away": "ガンバ大阪",
       "stadium": "水戸信用金庫スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/081502/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -201,7 +207,7 @@
       "away": "横浜Ｆ・マリノス",
       "stadium": "ＩＡＩスタジアム日本平",
       "url": "https://www.jleague.jp/match/j1/2026/081503/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -214,7 +220,7 @@
       "away": "Ｖ・ファーレン長崎",
       "stadium": "ＪＦＥ晴れの国スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/081504/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -227,7 +233,7 @@
       "away": "サンフレッチェ広島",
       "stadium": "埼玉スタジアム２００２",
       "url": "https://www.jleague.jp/match/j1/2026/081505/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -240,7 +246,7 @@
       "away": "ＦＣ町田ゼルビア",
       "stadium": "フクダ電子アリーナ",
       "url": "https://www.jleague.jp/match/j1/2026/081506/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -253,7 +259,7 @@
       "away": "京都サンガF.C.",
       "stadium": "Ｕｖａｎｃｅとどろきスタジアム　ｂｙ　Ｆｕｊｉｔｓｕ",
       "url": "https://www.jleague.jp/match/j1/2026/081507/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -266,7 +272,7 @@
       "away": "ＦＣ東京",
       "stadium": "ノエビアスタジアム神戸",
       "url": "https://www.jleague.jp/match/j1/2026/081508/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -279,7 +285,7 @@
       "away": "セレッソ大阪",
       "stadium": "ベスト電器スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/081509/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -292,7 +298,7 @@
       "away": "Ｖ・ファーレン長崎",
       "stadium": "三協フロンテア柏スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/082102/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -305,7 +311,7 @@
       "away": "ジェフユナイテッド千葉",
       "stadium": "ＭＵＦＧスタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/082101/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -318,7 +324,7 @@
       "away": "アビスパ福岡",
       "stadium": "メルカリスタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/082201/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -331,7 +337,7 @@
       "away": "東京ヴェルディ",
       "stadium": "ＪＦＥ晴れの国スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/082202/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -344,7 +350,7 @@
       "away": "ガンバ大阪",
       "stadium": "豊田スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/082203/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -357,7 +363,7 @@
       "away": "水戸ホーリーホック",
       "stadium": "サンガスタジアム by ＫＹＯＣＥＲＡ",
       "url": "https://www.jleague.jp/match/j1/2026/082204/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -370,7 +376,7 @@
       "away": "清水エスパルス",
       "stadium": "YANMAR HANASAKA STADIUM",
       "url": "https://www.jleague.jp/match/j1/2026/082205/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -383,7 +389,7 @@
       "away": "川崎フロンターレ",
       "stadium": "エディオンピースウイング広島",
       "url": "https://www.jleague.jp/match/j1/2026/082206/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -396,7 +402,7 @@
       "away": "ヴィッセル神戸",
       "stadium": "日産スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/082207/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -409,7 +415,7 @@
       "away": "浦和レッズ",
       "stadium": "ＭＵＦＧスタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/082301/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -422,7 +428,7 @@
       "away": "ＦＣ町田ゼルビア",
       "stadium": "水戸信用金庫スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/082901/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -435,7 +441,7 @@
       "away": "サンフレッチェ広島",
       "stadium": "パナソニック スタジアム 吹田",
       "url": "https://www.jleague.jp/match/j1/2026/082902/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -448,7 +454,7 @@
       "away": "柏レイソル",
       "stadium": "ＩＡＩスタジアム日本平",
       "url": "https://www.jleague.jp/match/j1/2026/082903/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -461,7 +467,7 @@
       "away": "ＦＣ東京",
       "stadium": "PEACE STADIUM Connected by SoftBank",
       "url": "https://www.jleague.jp/match/j1/2026/082904/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -474,7 +480,7 @@
       "away": "横浜Ｆ・マリノス",
       "stadium": "埼玉スタジアム２００２",
       "url": "https://www.jleague.jp/match/j1/2026/082905/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -487,7 +493,7 @@
       "away": "鹿島アントラーズ",
       "stadium": "味の素スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/082906/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -500,7 +506,7 @@
       "away": "ジェフユナイテッド千葉",
       "stadium": "Ｕｖａｎｃｅとどろきスタジアム　ｂｙ　Ｆｕｊｉｔｓｕ",
       "url": "https://www.jleague.jp/match/j1/2026/082907/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -513,7 +519,7 @@
       "away": "ファジアーノ岡山",
       "stadium": "豊田スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/082908/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -526,7 +532,7 @@
       "away": "アビスパ福岡",
       "stadium": "サンガスタジアム by ＫＹＯＣＥＲＡ",
       "url": "https://www.jleague.jp/match/j1/2026/082909/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -539,7 +545,7 @@
       "away": "セレッソ大阪",
       "stadium": "ノエビアスタジアム神戸",
       "url": "https://www.jleague.jp/match/j1/2026/082910/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -552,7 +558,7 @@
       "away": "鹿島アントラーズ",
       "stadium": "水戸信用金庫スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/090216/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -565,7 +571,7 @@
       "away": "ファジアーノ岡山",
       "stadium": "フクダ電子アリーナ",
       "url": "https://www.jleague.jp/match/j1/2026/090217/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -578,7 +584,7 @@
       "away": "ヴィッセル神戸",
       "stadium": "味の素スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/090218/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -591,7 +597,7 @@
       "away": "川崎フロンターレ",
       "stadium": "町田ＧＩＯＮスタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/090219/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -604,7 +610,7 @@
       "away": "京都サンガF.C.",
       "stadium": "日産スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/090220/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -617,7 +623,7 @@
       "away": "ＦＣ東京",
       "stadium": "ＩＡＩスタジアム日本平",
       "url": "https://www.jleague.jp/match/j1/2026/090221/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -630,7 +636,7 @@
       "away": "柏レイソル",
       "stadium": "YANMAR HANASAKA STADIUM",
       "url": "https://www.jleague.jp/match/j1/2026/090222/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -643,7 +649,7 @@
       "away": "名古屋グランパス",
       "stadium": "エディオンピースウイング広島",
       "url": "https://www.jleague.jp/match/j1/2026/090223/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -656,7 +662,7 @@
       "away": "浦和レッズ",
       "stadium": "ベスト電器スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/090224/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -669,7 +675,7 @@
       "away": "ガンバ大阪",
       "stadium": "PEACE STADIUM Connected by SoftBank",
       "url": "https://www.jleague.jp/match/j1/2026/090225/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -682,7 +688,7 @@
       "away": "水戸ホーリーホック",
       "stadium": "ベスト電器スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/090501/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -695,7 +701,7 @@
       "away": "浦和レッズ",
       "stadium": "メルカリスタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/090603/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -708,7 +714,7 @@
       "away": "ガンバ大阪",
       "stadium": "フクダ電子アリーナ",
       "url": "https://www.jleague.jp/match/j1/2026/090604/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -721,7 +727,7 @@
       "away": "ＦＣ町田ゼルビア",
       "stadium": "豊田スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/090605/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -734,7 +740,7 @@
       "away": "サンフレッチェ広島",
       "stadium": "ＪＦＥ晴れの国スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/090606/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -747,7 +753,7 @@
       "away": "横浜Ｆ・マリノス",
       "stadium": "三協フロンテア柏スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/090607/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -760,7 +766,7 @@
       "away": "清水エスパルス",
       "stadium": "ＭＵＦＧスタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/090602/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -773,7 +779,7 @@
       "away": "東京ヴェルディ",
       "stadium": "YANMAR HANASAKA STADIUM",
       "url": "https://www.jleague.jp/match/j1/2026/090608/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -786,7 +792,7 @@
       "away": "Ｖ・ファーレン長崎",
       "stadium": "ノエビアスタジアム神戸",
       "url": "https://www.jleague.jp/match/j1/2026/090609/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -799,7 +805,7 @@
       "away": "京都サンガF.C.",
       "stadium": "味の素スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/090610/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -812,7 +818,7 @@
       "away": "柏レイソル",
       "stadium": "サンガスタジアム by ＫＹＯＣＥＲＡ",
       "url": "https://www.jleague.jp/match/j1/2026/091101/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -825,7 +831,7 @@
       "away": "鹿島アントラーズ",
       "stadium": "ノエビアスタジアム神戸",
       "url": "https://www.jleague.jp/match/j1/2026/091102/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -838,7 +844,7 @@
       "away": "川崎フロンターレ",
       "stadium": "水戸信用金庫スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/091202/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -851,7 +857,7 @@
       "away": "アビスパ福岡",
       "stadium": "ＩＡＩスタジアム日本平",
       "url": "https://www.jleague.jp/match/j1/2026/091203/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -864,7 +870,7 @@
       "away": "横浜Ｆ・マリノス",
       "stadium": "ＭＵＦＧスタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/091201/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -877,7 +883,7 @@
       "away": "ＦＣ東京",
       "stadium": "パナソニック スタジアム 吹田",
       "url": "https://www.jleague.jp/match/j1/2026/091204/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -890,7 +896,7 @@
       "away": "セレッソ大阪",
       "stadium": "エディオンピースウイング広島",
       "url": "https://www.jleague.jp/match/j1/2026/091205/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -903,7 +909,7 @@
       "away": "名古屋グランパス",
       "stadium": "PEACE STADIUM Connected by SoftBank",
       "url": "https://www.jleague.jp/match/j1/2026/091206/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -916,7 +922,7 @@
       "away": "ジェフユナイテッド千葉",
       "stadium": "味の素スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/091302/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -929,7 +935,7 @@
       "away": "ファジアーノ岡山",
       "stadium": "埼玉スタジアム２００２",
       "url": "https://www.jleague.jp/match/j1/2026/091303/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -942,7 +948,7 @@
       "away": "鹿島アントラーズ",
       "stadium": "Ｕｖａｎｃｅとどろきスタジアム　ｂｙ　Ｆｕｊｉｔｓｕ",
       "url": "https://www.jleague.jp/match/j1/2026/091909/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -955,7 +961,7 @@
       "away": "サンフレッチェ広島",
       "stadium": "ベスト電器スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/091903/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -968,7 +974,7 @@
       "away": "東京ヴェルディ",
       "stadium": "埼玉スタジアム２００２",
       "url": "https://www.jleague.jp/match/j1/2026/091904/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -981,7 +987,7 @@
       "away": "ジェフユナイテッド千葉",
       "stadium": "ＩＡＩスタジアム日本平",
       "url": "https://www.jleague.jp/match/j1/2026/091905/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -994,7 +1000,7 @@
       "away": "セレッソ大阪",
       "stadium": "PEACE STADIUM Connected by SoftBank",
       "url": "https://www.jleague.jp/match/j1/2026/091906/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1007,7 +1013,7 @@
       "away": "名古屋グランパス",
       "stadium": "ＭＵＦＧスタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/091902/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1020,7 +1026,7 @@
       "away": "京都サンガF.C.",
       "stadium": "ＪＦＥ晴れの国スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/091907/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1033,7 +1039,7 @@
       "away": "水戸ホーリーホック",
       "stadium": "日産スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/091908/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1046,7 +1052,7 @@
       "away": "柏レイソル",
       "stadium": "町田ＧＩＯＮスタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/092001/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1059,7 +1065,7 @@
       "away": "ヴィッセル神戸",
       "stadium": "パナソニック スタジアム 吹田",
       "url": "https://www.jleague.jp/match/j1/2026/092002/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1072,7 +1078,7 @@
       "away": "ガンバ大阪",
       "stadium": "メルカリスタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/100903/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1085,7 +1091,7 @@
       "away": "ヴィッセル神戸",
       "stadium": "三協フロンテア柏スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/100901/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1098,7 +1104,7 @@
       "away": "横浜Ｆ・マリノス",
       "stadium": "YANMAR HANASAKA STADIUM",
       "url": "https://www.jleague.jp/match/j1/2026/101008/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1111,7 +1117,7 @@
       "away": "浦和レッズ",
       "stadium": "味の素スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/101009/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1124,7 +1130,7 @@
       "away": "ファジアーノ岡山",
       "stadium": "ベスト電器スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/101010/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1137,7 +1143,7 @@
       "away": "ＦＣ町田ゼルビア",
       "stadium": "サンガスタジアム by ＫＹＯＣＥＲＡ",
       "url": "https://www.jleague.jp/match/j1/2026/101012/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1150,7 +1156,7 @@
       "away": "Ｖ・ファーレン長崎",
       "stadium": "フクダ電子アリーナ",
       "url": "https://www.jleague.jp/match/j1/2026/101101/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1163,7 +1169,7 @@
       "away": "清水エスパルス",
       "stadium": "水戸信用金庫スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/101102/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1176,7 +1182,7 @@
       "away": "サンフレッチェ広島",
       "stadium": "味の素スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/101103/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1189,7 +1195,7 @@
       "away": "名古屋グランパス",
       "stadium": "Ｕｖａｎｃｅとどろきスタジアム　ｂｙ　Ｆｕｊｉｔｓｕ",
       "url": "https://www.jleague.jp/match/j1/2026/101104/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1202,7 +1208,7 @@
       "away": "ガンバ大阪",
       "stadium": "ＩＡＩスタジアム日本平",
       "url": "https://www.jleague.jp/match/j1/2026/101715/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1215,7 +1221,7 @@
       "away": "横浜Ｆ・マリノス",
       "stadium": "フクダ電子アリーナ",
       "url": "https://www.jleague.jp/match/j1/2026/101707/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1228,7 +1234,7 @@
       "away": "ＦＣ東京",
       "stadium": "味の素スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/101708/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1241,7 +1247,7 @@
       "away": "京都サンガF.C.",
       "stadium": "エディオンピースウイング広島",
       "url": "https://www.jleague.jp/match/j1/2026/101710/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1254,7 +1260,7 @@
       "away": "Ｖ・ファーレン長崎",
       "stadium": "メルカリスタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/101711/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1267,7 +1273,7 @@
       "away": "川崎フロンターレ",
       "stadium": "YANMAR HANASAKA STADIUM",
       "url": "https://www.jleague.jp/match/j1/2026/101712/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1280,7 +1286,7 @@
       "away": "浦和レッズ",
       "stadium": "水戸信用金庫スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/101713/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1293,7 +1299,7 @@
       "away": "名古屋グランパス",
       "stadium": "三協フロンテア柏スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/101714/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1306,7 +1312,7 @@
       "away": "ヴィッセル神戸",
       "stadium": "ＪＦＥ晴れの国スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/101813/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1319,7 +1325,7 @@
       "away": "アビスパ福岡",
       "stadium": "町田ＧＩＯＮスタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/101812/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1332,7 +1338,7 @@
       "away": "柏レイソル",
       "stadium": "味の素スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/102108/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1345,7 +1351,7 @@
       "away": "ヴィッセル神戸",
       "stadium": "Ｕｖａｎｃｅとどろきスタジアム　ｂｙ　Ｆｕｊｉｔｓｕ",
       "url": "https://www.jleague.jp/match/j1/2026/102109/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1358,7 +1364,7 @@
       "away": "東京ヴェルディ",
       "stadium": "ＭＵＦＧスタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/102107/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1371,7 +1377,7 @@
       "away": "ＦＣ町田ゼルビア",
       "stadium": "ＩＡＩスタジアム日本平",
       "url": "https://www.jleague.jp/match/j1/2026/102110/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1384,7 +1390,7 @@
       "away": "セレッソ大阪",
       "stadium": "豊田スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/102111/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1397,7 +1403,7 @@
       "away": "鹿島アントラーズ",
       "stadium": "サンガスタジアム by ＫＹＯＣＥＲＡ",
       "url": "https://www.jleague.jp/match/j1/2026/102112/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1410,7 +1416,7 @@
       "away": "水戸ホーリーホック",
       "stadium": "ＪＦＥ晴れの国スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/102113/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1423,7 +1429,7 @@
       "away": "ガンバ大阪",
       "stadium": "ベスト電器スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/102114/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1436,7 +1442,7 @@
       "away": "サンフレッチェ広島",
       "stadium": "PEACE STADIUM Connected by SoftBank",
       "url": "https://www.jleague.jp/match/j1/2026/102115/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1449,7 +1455,7 @@
       "away": "ジェフユナイテッド千葉",
       "stadium": "埼玉スタジアム２００２",
       "url": "https://www.jleague.jp/match/j1/2026/102116/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1462,7 +1468,7 @@
       "away": "清水エスパルス",
       "stadium": "エディオンピースウイング広島",
       "url": "https://www.jleague.jp/match/j1/2026/102406/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1475,7 +1481,7 @@
       "away": "柏レイソル",
       "stadium": "メルカリスタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/102407/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1488,7 +1494,7 @@
       "away": "アビスパ福岡",
       "stadium": "味の素スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/102408/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1501,7 +1507,7 @@
       "away": "ＦＣ町田ゼルビア",
       "stadium": "ノエビアスタジアム神戸",
       "url": "https://www.jleague.jp/match/j1/2026/102410/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1514,7 +1520,7 @@
       "away": "京都サンガF.C.",
       "stadium": "パナソニック スタジアム 吹田",
       "url": "https://www.jleague.jp/match/j1/2026/102409/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1527,7 +1533,7 @@
       "away": "横浜Ｆ・マリノス",
       "stadium": "豊田スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/102502/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1540,7 +1546,7 @@
       "away": "Ｖ・ファーレン長崎",
       "stadium": "埼玉スタジアム２００２",
       "url": "https://www.jleague.jp/match/j1/2026/102503/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1553,7 +1559,7 @@
       "away": "ジェフユナイテッド千葉",
       "stadium": "YANMAR HANASAKA STADIUM",
       "url": "https://www.jleague.jp/match/j1/2026/102504/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1566,7 +1572,7 @@
       "away": "水戸ホーリーホック",
       "stadium": "味の素スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/102505/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1579,7 +1585,7 @@
       "away": "ファジアーノ岡山",
       "stadium": "Ｕｖａｎｃｅとどろきスタジアム　ｂｙ　Ｆｕｊｉｔｓｕ",
       "url": "https://www.jleague.jp/match/j1/2026/102506/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1592,7 +1598,7 @@
       "away": "サンフレッチェ広島",
       "stadium": "水戸信用金庫スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/103107/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1605,7 +1611,7 @@
       "away": "清水エスパルス",
       "stadium": "サンガスタジアム by ＫＹＯＣＥＲＡ",
       "url": "https://www.jleague.jp/match/j1/2026/103112/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1618,7 +1624,7 @@
       "away": "ＦＣ東京",
       "stadium": "ＪＦＥ晴れの国スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/103109/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1631,7 +1637,7 @@
       "away": "セレッソ大阪",
       "stadium": "メルカリスタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/103110/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1644,7 +1650,7 @@
       "away": "名古屋グランパス",
       "stadium": "ノエビアスタジアム神戸",
       "url": "https://www.jleague.jp/match/j1/2026/103113/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1657,7 +1663,7 @@
       "away": "浦和レッズ",
       "stadium": "三協フロンテア柏スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/103111/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1670,7 +1676,7 @@
       "away": "川崎フロンターレ",
       "stadium": "日産スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/110101/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1683,7 +1689,7 @@
       "away": "アビスパ福岡",
       "stadium": "フクダ電子アリーナ",
       "url": "https://www.jleague.jp/match/j1/2026/110102/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1696,7 +1702,7 @@
       "away": "東京ヴェルディ",
       "stadium": "PEACE STADIUM Connected by SoftBank",
       "url": "https://www.jleague.jp/match/j1/2026/110103/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1709,7 +1715,7 @@
       "away": "ガンバ大阪",
       "stadium": "町田ＧＩＯＮスタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/110109/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1722,7 +1728,7 @@
       "away": "東京ヴェルディ",
       "stadium": "ＩＡＩスタジアム日本平",
       "url": "https://www.jleague.jp/match/j1/2026/110706/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1735,7 +1741,7 @@
       "away": "ファジアーノ岡山",
       "stadium": "日産スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/110707/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1748,7 +1754,7 @@
       "away": "京都サンガF.C.",
       "stadium": "豊田スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/110708/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1761,7 +1767,7 @@
       "away": "鹿島アントラーズ",
       "stadium": "味の素スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/110709/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1774,7 +1780,7 @@
       "away": "Ｖ・ファーレン長崎",
       "stadium": "ベスト電器スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/110710/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1787,7 +1793,7 @@
       "away": "川崎フロンターレ",
       "stadium": "三協フロンテア柏スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/110711/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1800,7 +1806,7 @@
       "away": "サンフレッチェ広島",
       "stadium": "町田ＧＩＯＮスタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/110803/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1813,7 +1819,7 @@
       "away": "浦和レッズ",
       "stadium": "ＭＵＦＧスタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/110802/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1826,7 +1832,7 @@
       "away": "セレッソ大阪",
       "stadium": "パナソニック スタジアム 吹田",
       "url": "https://www.jleague.jp/match/j1/2026/110804/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1839,7 +1845,7 @@
       "away": "水戸ホーリーホック",
       "stadium": "フクダ電子アリーナ",
       "url": "https://www.jleague.jp/match/j1/2026/110805/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1852,7 +1858,7 @@
       "away": "清水エスパルス",
       "stadium": "メルカリスタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/112002/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1865,7 +1871,7 @@
       "away": "ジェフユナイテッド千葉",
       "stadium": "三協フロンテア柏スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/112001/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1878,7 +1884,7 @@
       "away": "水戸ホーリーホック",
       "stadium": "ノエビアスタジアム神戸",
       "url": "https://www.jleague.jp/match/j1/2026/112003/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1891,7 +1897,7 @@
       "away": "名古屋グランパス",
       "stadium": "味の素スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/112101/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1904,7 +1910,7 @@
       "away": "Ｖ・ファーレン長崎",
       "stadium": "町田ＧＩＯＮスタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/112102/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1917,7 +1923,7 @@
       "away": "浦和レッズ",
       "stadium": "サンガスタジアム by ＫＹＯＣＥＲＡ",
       "url": "https://www.jleague.jp/match/j1/2026/112108/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1930,7 +1936,7 @@
       "away": "横浜Ｆ・マリノス",
       "stadium": "エディオンピースウイング広島",
       "url": "https://www.jleague.jp/match/j1/2026/112103/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1943,7 +1949,7 @@
       "away": "アビスパ福岡",
       "stadium": "Ｕｖａｎｃｅとどろきスタジアム　ｂｙ　Ｆｕｊｉｔｓｕ",
       "url": "https://www.jleague.jp/match/j1/2026/112104/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1956,7 +1962,7 @@
       "away": "ＦＣ東京",
       "stadium": "YANMAR HANASAKA STADIUM",
       "url": "https://www.jleague.jp/match/j1/2026/112105/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1969,7 +1975,7 @@
       "away": "ファジアーノ岡山",
       "stadium": "パナソニック スタジアム 吹田",
       "url": "https://www.jleague.jp/match/j1/2026/112106/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1982,7 +1988,7 @@
       "away": "東京ヴェルディ",
       "stadium": "水戸信用金庫スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/112501/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -1995,7 +2001,7 @@
       "away": "名古屋グランパス",
       "stadium": "フクダ電子アリーナ",
       "url": "https://www.jleague.jp/match/j1/2026/112502/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -2008,7 +2014,7 @@
       "away": "サンフレッチェ広島",
       "stadium": "味の素スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/112503/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -2021,7 +2027,7 @@
       "away": "清水エスパルス",
       "stadium": "ＪＦＥ晴れの国スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/112504/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -2034,7 +2040,7 @@
       "away": "横浜Ｆ・マリノス",
       "stadium": "ベスト電器スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/112505/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -2047,7 +2053,7 @@
       "away": "川崎フロンターレ",
       "stadium": "PEACE STADIUM Connected by SoftBank",
       "url": "https://www.jleague.jp/match/j1/2026/112506/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -2060,7 +2066,7 @@
       "away": "セレッソ大阪",
       "stadium": "埼玉スタジアム２００２",
       "url": "https://www.jleague.jp/match/j1/2026/112507/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -2073,7 +2079,7 @@
       "away": "浦和レッズ",
       "stadium": "ＩＡＩスタジアム日本平",
       "url": "https://www.jleague.jp/match/j1/2026/112803/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -2086,7 +2092,7 @@
       "away": "セレッソ大阪",
       "stadium": "サンガスタジアム by ＫＹＯＣＥＲＡ",
       "url": "https://www.jleague.jp/match/j1/2026/112807/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -2099,7 +2105,7 @@
       "away": "ファジアーノ岡山",
       "stadium": "メルカリスタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/112804/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -2112,7 +2118,7 @@
       "away": "ジェフユナイテッド千葉",
       "stadium": "ノエビアスタジアム神戸",
       "url": "https://www.jleague.jp/match/j1/2026/112808/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -2125,7 +2131,7 @@
       "away": "サンフレッチェ広島",
       "stadium": "三協フロンテア柏スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/112806/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -2138,7 +2144,7 @@
       "away": "Ｖ・ファーレン長崎",
       "stadium": "水戸信用金庫スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/112902/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -2151,7 +2157,7 @@
       "away": "ＦＣ東京",
       "stadium": "日産スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/112903/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -2164,7 +2170,7 @@
       "away": "ガンバ大阪",
       "stadium": "Ｕｖａｎｃｅとどろきスタジアム　ｂｙ　Ｆｕｊｉｔｓｕ",
       "url": "https://www.jleague.jp/match/j1/2026/112928/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -2177,7 +2183,7 @@
       "away": "アビスパ福岡",
       "stadium": "豊田スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/112904/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -2190,7 +2196,7 @@
       "away": "東京ヴェルディ",
       "stadium": "町田ＧＩＯＮスタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/112927/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -2203,7 +2209,7 @@
       "away": "川崎フロンターレ",
       "stadium": "ＭＵＦＧスタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/120401/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -2216,7 +2222,7 @@
       "away": "鹿島アントラーズ",
       "stadium": "フクダ電子アリーナ",
       "url": "https://www.jleague.jp/match/j1/2026/120502/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -2229,7 +2235,7 @@
       "away": "名古屋グランパス",
       "stadium": "埼玉スタジアム２００２",
       "url": "https://www.jleague.jp/match/j1/2026/120503/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -2242,7 +2248,7 @@
       "away": "京都サンガF.C.",
       "stadium": "味の素スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/120504/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -2255,7 +2261,7 @@
       "away": "水戸ホーリーホック",
       "stadium": "YANMAR HANASAKA STADIUM",
       "url": "https://www.jleague.jp/match/j1/2026/120505/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -2268,7 +2274,7 @@
       "away": "清水エスパルス",
       "stadium": "PEACE STADIUM Connected by SoftBank",
       "url": "https://www.jleague.jp/match/j1/2026/120506/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -2281,7 +2287,7 @@
       "away": "ヴィッセル神戸",
       "stadium": "エディオンピースウイング広島",
       "url": "https://www.jleague.jp/match/j1/2026/120603/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -2294,7 +2300,7 @@
       "away": "横浜Ｆ・マリノス",
       "stadium": "パナソニック スタジアム 吹田",
       "url": "https://www.jleague.jp/match/j1/2026/120604/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -2307,7 +2313,7 @@
       "away": "アビスパ福岡",
       "stadium": "三協フロンテア柏スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/120618/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -2320,7 +2326,7 @@
       "away": "ファジアーノ岡山",
       "stadium": "町田ＧＩＯＮスタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/120602/",
-      "checkedAt": "2026-12-11T00:05:32.383Z",
+      "checkedAt": "2026-12-11T14:38:29.786Z",
       "note": ""
     },
     {
@@ -2333,7 +2339,7 @@
       "away": "ヴィッセル神戸",
       "stadium": "ＩＡＩスタジアム日本平",
       "url": "https://www.jleague.jp/match/j1/2026/121201/",
-      "checkedAt": "2026-12-11T00:05:35.377Z",
+      "checkedAt": "2026-12-11T14:38:35.275Z",
       "note": ""
     },
     {
@@ -2346,7 +2352,7 @@
       "away": "ＦＣ町田ゼルビア",
       "stadium": "YANMAR HANASAKA STADIUM",
       "url": "https://www.jleague.jp/match/j1/2026/121202/",
-      "checkedAt": "2026-12-11T00:05:36.224Z",
+      "checkedAt": "2026-12-11T14:38:36.172Z",
       "note": ""
     },
     {
@@ -2359,7 +2365,7 @@
       "away": "東京ヴェルディ",
       "stadium": "パナソニック スタジアム 吹田",
       "url": "https://www.jleague.jp/match/j1/2026/121203/",
-      "checkedAt": "2026-12-11T00:05:37.698Z",
+      "checkedAt": "2026-12-11T14:38:37.077Z",
       "note": ""
     },
     {
@@ -2372,7 +2378,7 @@
       "away": "Ｖ・ファーレン長崎",
       "stadium": "日産スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/121302/",
-      "checkedAt": "2026-12-11T00:05:38.698Z",
+      "checkedAt": "2026-12-11T14:38:38.446Z",
       "note": ""
     },
     {
@@ -2385,7 +2391,7 @@
       "away": "ジェフユナイテッド千葉",
       "stadium": "サンガスタジアム by ＫＹＯＣＥＲＡ",
       "url": "https://www.jleague.jp/match/j1/2026/121303/",
-      "checkedAt": "2026-12-11T00:05:39.712Z",
+      "checkedAt": "2026-12-11T14:38:39.392Z",
       "note": ""
     },
     {
@@ -2398,7 +2404,7 @@
       "away": "柏レイソル",
       "stadium": "ＪＦＥ晴れの国スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/121304/",
-      "checkedAt": "2026-12-11T00:05:40.649Z",
+      "checkedAt": "2026-12-11T14:38:40.434Z",
       "note": ""
     },
     {
@@ -2411,7 +2417,7 @@
       "away": "鹿島アントラーズ",
       "stadium": "エディオンピースウイング広島",
       "url": "https://www.jleague.jp/match/j1/2026/121305/",
-      "checkedAt": "2026-12-11T00:05:42.410Z",
+      "checkedAt": "2026-12-11T14:38:41.330Z",
       "note": ""
     },
     {
@@ -2424,7 +2430,7 @@
       "away": "川崎フロンターレ",
       "stadium": "埼玉スタジアム２００２",
       "url": "https://www.jleague.jp/match/j1/2026/121306/",
-      "checkedAt": "2026-12-11T00:05:43.318Z",
+      "checkedAt": "2026-12-11T14:38:42.711Z",
       "note": ""
     },
     {
@@ -2437,7 +2443,7 @@
       "away": "水戸ホーリーホック",
       "stadium": "豊田スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/121307/",
-      "checkedAt": "2026-12-11T00:05:44.507Z",
+      "checkedAt": "2026-12-11T14:38:43.627Z",
       "note": ""
     },
     {
@@ -2450,7 +2456,7 @@
       "away": "ＦＣ東京",
       "stadium": "ベスト電器スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/121308/",
-      "checkedAt": "2026-12-11T00:05:45.587Z",
+      "checkedAt": "2026-12-11T14:38:44.967Z",
       "note": ""
     },
     {
@@ -2463,7 +2469,7 @@
       "away": "ＦＣ町田ゼルビア",
       "stadium": "メルカリスタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/121601/",
-      "checkedAt": "2026-12-11T00:05:46.697Z",
+      "checkedAt": "2026-12-11T14:38:45.861Z",
       "note": ""
     },
     {
@@ -2476,7 +2482,7 @@
       "away": "柏レイソル",
       "stadium": "パナソニック スタジアム 吹田",
       "url": "https://www.jleague.jp/match/j1/2026/121602/",
-      "checkedAt": "2026-12-11T00:05:47.570Z",
+      "checkedAt": "2026-12-11T14:38:47.396Z",
       "note": ""
     },
     {
@@ -2489,7 +2495,7 @@
       "away": "セレッソ大阪",
       "stadium": "フクダ電子アリーナ",
       "url": "https://www.jleague.jp/match/j1/2026/121902/",
-      "checkedAt": "2026-12-11T00:05:48.974Z",
+      "checkedAt": "2026-12-11T14:38:48.405Z",
       "note": ""
     },
     {
@@ -2502,7 +2508,7 @@
       "away": "ファジアーノ岡山",
       "stadium": "サンガスタジアム by ＫＹＯＣＥＲＡ",
       "url": "https://www.jleague.jp/match/j1/2026/121913/",
-      "checkedAt": "2026-12-11T00:05:49.891Z",
+      "checkedAt": "2026-12-11T14:38:49.275Z",
       "note": ""
     },
     {
@@ -2515,7 +2521,7 @@
       "away": "ＦＣ東京",
       "stadium": "水戸信用金庫スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/121903/",
-      "checkedAt": "2026-12-11T00:05:50.851Z",
+      "checkedAt": "2026-12-11T14:38:50.612Z",
       "note": ""
     },
     {
@@ -2528,7 +2534,7 @@
       "away": "サンフレッチェ広島",
       "stadium": "パロマ瑞穂スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/121904/",
-      "checkedAt": "2026-12-11T00:05:51.766Z",
+      "checkedAt": "2026-12-11T14:38:51.713Z",
       "note": ""
     },
     {
@@ -2541,7 +2547,7 @@
       "away": "清水エスパルス",
       "stadium": "ベスト電器スタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/121905/",
-      "checkedAt": "2026-12-11T00:05:52.722Z",
+      "checkedAt": "2026-12-11T14:38:52.537Z",
       "note": ""
     },
     {
@@ -2554,7 +2560,7 @@
       "away": "浦和レッズ",
       "stadium": "PEACE STADIUM Connected by SoftBank",
       "url": "https://www.jleague.jp/match/j1/2026/121906/",
-      "checkedAt": "2026-12-11T00:05:53.809Z",
+      "checkedAt": "2026-12-11T14:38:53.644Z",
       "note": ""
     },
     {
@@ -2567,7 +2573,7 @@
       "away": "東京ヴェルディ",
       "stadium": "ＭＵＦＧスタジアム",
       "url": "https://www.jleague.jp/match/j1/2026/121901/",
-      "checkedAt": "2026-12-11T00:05:54.700Z",
+      "checkedAt": "2026-12-11T14:38:55.298Z",
       "note": ""
     },
     {
@@ -2580,7 +2586,7 @@
       "away": "横浜Ｆ・マリノス",
       "stadium": "ノエビアスタジアム神戸",
       "url": "https://www.jleague.jp/match/j1/2026/121907/",
-      "checkedAt": "2026-12-11T00:05:55.637Z",
+      "checkedAt": "2026-12-11T14:38:56.637Z",
       "note": ""
     },
     {
@@ -2593,7 +2599,7 @@
       "away": "柏レイソル",
       "stadium": "Ｕｖａｎｃｅとどろきスタジアム　ｂｙ　Ｆｕｊｉｔｓｕ",
       "url": "https://www.jleague.jp/match/j1/2026/121908/",
-      "checkedAt": "2026-12-11T00:05:56.540Z",
+      "checkedAt": "2026-12-11T14:38:57.960Z",
       "note": ""
     },
     {
@@ -2606,7 +2612,7 @@
       "away": "ＦＣ町田ゼルビア",
       "stadium": "パナソニック スタジアム 吹田",
       "url": "https://www.jleague.jp/match/j1/2026/121909/",
-      "checkedAt": "2026-12-11T00:05:57.420Z",
+      "checkedAt": "2026-12-11T14:38:59.854Z",
       "note": ""
     },
     {
@@ -2614,117 +2620,117 @@
       "date": "2027-02-13",
       "round": 21,
       "state": "ticket",
-      "time": "未定",
+      "time": "13:00",
       "home": "鹿島アントラーズ",
       "away": "水戸ホーリーホック",
       "stadium": "メルカリスタジアム",
       "url": "https://www.jleague.jp/match/j1/2027/021301/",
-      "checkedAt": "2026-12-11T00:05:58.317Z",
-      "note": "※２／１３（土）　ｏｒ　２／１４（日）"
-    },
-    {
-      "officialId": "2027021302",
-      "date": "2027-02-13",
-      "round": 21,
-      "state": "ticket",
-      "time": "未定",
-      "home": "柏レイソル",
-      "away": "清水エスパルス",
-      "stadium": "三協フロンテア柏スタジアム",
-      "url": "https://www.jleague.jp/match/j1/2027/021302/",
-      "checkedAt": "2026-12-11T00:05:59.189Z",
-      "note": "※２／１３（土）　ｏｒ　２／１４（日）"
-    },
-    {
-      "officialId": "2027021303",
-      "date": "2027-02-13",
-      "round": 21,
-      "state": "ticket",
-      "time": "未定",
-      "home": "ＦＣ町田ゼルビア",
-      "away": "ジェフユナイテッド千葉",
-      "stadium": "町田ＧＩＯＮスタジアム",
-      "url": "https://www.jleague.jp/match/j1/2027/021303/",
-      "checkedAt": "2026-12-11T00:06:00.045Z",
-      "note": "※２／１３（土）　ｏｒ　２／１４（日）"
-    },
-    {
-      "officialId": "2027021304",
-      "date": "2027-02-13",
-      "round": 21,
-      "state": "ticket",
-      "time": "未定",
-      "home": "名古屋グランパス",
-      "away": "ＦＣ東京",
-      "stadium": "未定",
-      "url": "https://www.jleague.jp/match/j1/2027/021304/",
-      "checkedAt": "2026-12-11T00:06:01.027Z",
-      "note": "※２／１３（土）　ｏｒ　２／１４（日）"
+      "checkedAt": "2026-12-11T14:39:00.715Z",
+      "note": " "
     },
     {
       "officialId": "2027021305",
       "date": "2027-02-13",
       "round": 21,
       "state": "ticket",
-      "time": "未定",
+      "time": "13:00",
       "home": "京都サンガF.C.",
       "away": "横浜Ｆ・マリノス",
       "stadium": "サンガスタジアム by ＫＹＯＣＥＲＡ",
       "url": "https://www.jleague.jp/match/j1/2027/021305/",
-      "checkedAt": "2026-12-11T00:06:02.039Z",
-      "note": "※２／１３（土）　ｏｒ　２／１４（日）"
+      "checkedAt": "2026-12-11T14:39:01.641Z",
+      "note": " "
     },
     {
       "officialId": "2027021306",
       "date": "2027-02-13",
       "round": 21,
       "state": "ticket",
-      "time": "未定",
+      "time": "13:45",
       "home": "セレッソ大阪",
       "away": "ガンバ大阪",
       "stadium": "ヤンマースタジアム長居",
       "url": "https://www.jleague.jp/match/j1/2027/021306/",
-      "checkedAt": "2026-12-11T00:06:03.421Z",
-      "note": "※２／１３（土）　ｏｒ　２／１４（日）"
+      "checkedAt": "2026-12-11T14:39:03.034Z",
+      "note": " "
     },
     {
-      "officialId": "2027021307",
+      "officialId": "2027021304",
       "date": "2027-02-13",
       "round": 21,
       "state": "ticket",
-      "time": "未定",
-      "home": "ヴィッセル神戸",
-      "away": "川崎フロンターレ",
-      "stadium": "ノエビアスタジアム神戸",
-      "url": "https://www.jleague.jp/match/j1/2027/021307/",
-      "checkedAt": "2026-12-11T00:06:04.419Z",
-      "note": "※２／１３（土）　ｏｒ　２／１４（日）"
+      "time": "14:00",
+      "home": "名古屋グランパス",
+      "away": "ＦＣ東京",
+      "stadium": "パロマ瑞穂スタジアム",
+      "url": "https://www.jleague.jp/match/j1/2027/021304/",
+      "checkedAt": "2026-12-11T14:39:04.133Z",
+      "note": " "
     },
     {
       "officialId": "2027021308",
       "date": "2027-02-13",
       "round": 21,
       "state": "ticket",
-      "time": "未定",
+      "time": "14:00",
       "home": "サンフレッチェ広島",
       "away": "ファジアーノ岡山",
       "stadium": "エディオンピースウイング広島",
       "url": "https://www.jleague.jp/match/j1/2027/021308/",
-      "checkedAt": "2026-12-11T00:06:05.974Z",
-      "note": "※２／１３（土）　ｏｒ　２／１４（日）"
+      "checkedAt": "2026-12-11T14:39:06.050Z",
+      "note": " "
     },
     {
       "officialId": "2027021309",
       "date": "2027-02-13",
       "round": 21,
       "state": "ticket",
-      "time": "未定",
+      "time": "14:00",
       "home": "Ｖ・ファーレン長崎",
       "away": "アビスパ福岡",
       "stadium": "PEACE STADIUM Connected by SoftBank",
       "url": "https://www.jleague.jp/match/j1/2027/021309/",
-      "checkedAt": "2026-12-11T00:06:06.879Z",
-      "note": "※２／１３（土）　ｏｒ　２／１４（日）"
+      "checkedAt": "2026-12-11T14:39:06.956Z",
+      "note": " "
+    },
+    {
+      "officialId": "2027021307",
+      "date": "2027-02-13",
+      "round": 21,
+      "state": "ticket",
+      "time": "15:00",
+      "home": "ヴィッセル神戸",
+      "away": "川崎フロンターレ",
+      "stadium": "ノエビアスタジアム神戸",
+      "url": "https://www.jleague.jp/match/j1/2027/021307/",
+      "checkedAt": "2026-12-11T14:39:08.072Z",
+      "note": " "
+    },
+    {
+      "officialId": "2027021302",
+      "date": "2027-02-13",
+      "round": 21,
+      "state": "ticket",
+      "time": "16:00",
+      "home": "柏レイソル",
+      "away": "清水エスパルス",
+      "stadium": "三協フロンテア柏スタジアム",
+      "url": "https://www.jleague.jp/match/j1/2027/021302/",
+      "checkedAt": "2026-12-11T14:39:09.545Z",
+      "note": " "
+    },
+    {
+      "officialId": "2027021303",
+      "date": "2027-02-13",
+      "round": 21,
+      "state": "ticket",
+      "time": "16:00",
+      "home": "ＦＣ町田ゼルビア",
+      "away": "ジェフユナイテッド千葉",
+      "stadium": "町田ＧＩＯＮスタジアム",
+      "url": "https://www.jleague.jp/match/j1/2027/021303/",
+      "checkedAt": "2026-12-11T14:39:10.651Z",
+      "note": "※２／１３（土）　ｏｒ　２／１４（日）　※１２／１７（木）に実施予定のＡＣＬ　Ｔｗｏノックアウトステージ抽選会（ドロー）後に決定します "
     },
     {
       "officialId": "2027021401",
@@ -2736,8 +2742,86 @@
       "away": "浦和レッズ",
       "stadium": "ＭＵＦＧスタジアム",
       "url": "https://www.jleague.jp/match/j1/2027/021401/",
-      "checkedAt": "2026-12-11T00:06:07.765Z",
+      "checkedAt": "2026-12-11T14:39:11.488Z",
       "note": ""
+    },
+    {
+      "officialId": "2027022008",
+      "date": "2027-02-20",
+      "round": 22,
+      "state": "ticket",
+      "time": "12:55",
+      "home": "ファジアーノ岡山",
+      "away": "ガンバ大阪",
+      "stadium": "ＪＦＥ晴れの国スタジアム",
+      "url": "https://www.jleague.jp/match/j1/2027/022008/",
+      "checkedAt": "2026-12-11T14:39:12.385Z",
+      "note": " "
+    },
+    {
+      "officialId": "2027022004",
+      "date": "2027-02-20",
+      "round": 22,
+      "state": "ticket",
+      "time": "13:00",
+      "home": "ジェフユナイテッド千葉",
+      "away": "川崎フロンターレ",
+      "stadium": "フクダ電子アリーナ",
+      "url": "https://www.jleague.jp/match/j1/2027/022004/",
+      "checkedAt": "2026-12-11T14:39:13.475Z",
+      "note": " "
+    },
+    {
+      "officialId": "2027022006",
+      "date": "2027-02-20",
+      "round": 22,
+      "state": "ticket",
+      "time": "14:00",
+      "home": "清水エスパルス",
+      "away": "京都サンガF.C.",
+      "stadium": "ＩＡＩスタジアム日本平",
+      "url": "https://www.jleague.jp/match/j1/2027/022006/",
+      "checkedAt": "2026-12-11T14:39:14.369Z",
+      "note": " "
+    },
+    {
+      "officialId": "2027022007",
+      "date": "2027-02-20",
+      "round": 22,
+      "state": "ticket",
+      "time": "14:00",
+      "home": "セレッソ大阪",
+      "away": "ヴィッセル神戸",
+      "stadium": "YANMAR HANASAKA STADIUM",
+      "url": "https://www.jleague.jp/match/j1/2027/022007/",
+      "checkedAt": "2026-12-11T14:39:15.450Z",
+      "note": " "
+    },
+    {
+      "officialId": "2027022010",
+      "date": "2027-02-20",
+      "round": 22,
+      "state": "ticket",
+      "time": "14:00",
+      "home": "アビスパ福岡",
+      "away": "名古屋グランパス",
+      "stadium": "ベスト電器スタジアム",
+      "url": "https://www.jleague.jp/match/j1/2027/022010/",
+      "checkedAt": "2026-12-11T14:39:16.340Z",
+      "note": " "
+    },
+    {
+      "officialId": "2027022003",
+      "date": "2027-02-20",
+      "round": 22,
+      "state": "ticket",
+      "time": "14:25",
+      "home": "浦和レッズ",
+      "away": "鹿島アントラーズ",
+      "stadium": "埼玉スタジアム２００２",
+      "url": "https://www.jleague.jp/match/j1/2027/022003/",
+      "checkedAt": "2026-12-11T14:39:17.663Z",
+      "note": " "
     },
     {
       "officialId": "2027022001",
@@ -2749,125 +2833,86 @@
       "away": "Ｖ・ファーレン長崎",
       "stadium": "ＭＵＦＧスタジアム",
       "url": "https://www.jleague.jp/match/j1/2027/022001/",
-      "checkedAt": "2026-12-11T00:06:08.657Z",
+      "checkedAt": "2026-12-11T14:39:19.045Z",
       "note": ""
-    },
-    {
-      "officialId": "2027022002",
-      "date": "2027-02-20",
-      "round": 22,
-      "state": "ticket",
-      "time": "未定",
-      "home": "水戸ホーリーホック",
-      "away": "柏レイソル",
-      "stadium": "水戸信用金庫スタジアム",
-      "url": "https://www.jleague.jp/match/j1/2027/022002/",
-      "checkedAt": "2026-12-11T00:06:10.082Z",
-      "note": "※２／２０（土）　ｏｒ　２／２１（日）"
-    },
-    {
-      "officialId": "2027022003",
-      "date": "2027-02-20",
-      "round": 22,
-      "state": "ticket",
-      "time": "未定",
-      "home": "浦和レッズ",
-      "away": "鹿島アントラーズ",
-      "stadium": "埼玉スタジアム２００２",
-      "url": "https://www.jleague.jp/match/j1/2027/022003/",
-      "checkedAt": "2026-12-11T00:06:10.932Z",
-      "note": "※２／２０（土）　ｏｒ　２／２１（日）"
-    },
-    {
-      "officialId": "2027022004",
-      "date": "2027-02-20",
-      "round": 22,
-      "state": "ticket",
-      "time": "未定",
-      "home": "ジェフユナイテッド千葉",
-      "away": "川崎フロンターレ",
-      "stadium": "フクダ電子アリーナ",
-      "url": "https://www.jleague.jp/match/j1/2027/022004/",
-      "checkedAt": "2026-12-11T00:06:12.298Z",
-      "note": "※２／２０（土）　ｏｒ　２／２１（日）"
-    },
-    {
-      "officialId": "2027022005",
-      "date": "2027-02-20",
-      "round": 22,
-      "state": "ticket",
-      "time": "未定",
-      "home": "横浜Ｆ・マリノス",
-      "away": "ＦＣ町田ゼルビア",
-      "stadium": "日産スタジアム",
-      "url": "https://www.jleague.jp/match/j1/2027/022005/",
-      "checkedAt": "2026-12-11T00:06:13.166Z",
-      "note": "※２／２０（土）　ｏｒ　２／２１（日）"
-    },
-    {
-      "officialId": "2027022006",
-      "date": "2027-02-20",
-      "round": 22,
-      "state": "ticket",
-      "time": "未定",
-      "home": "清水エスパルス",
-      "away": "京都サンガF.C.",
-      "stadium": "ＩＡＩスタジアム日本平",
-      "url": "https://www.jleague.jp/match/j1/2027/022006/",
-      "checkedAt": "2026-12-11T00:06:14.018Z",
-      "note": "※２／２０（土）　ｏｒ　２／２１（日）"
-    },
-    {
-      "officialId": "2027022007",
-      "date": "2027-02-20",
-      "round": 22,
-      "state": "ticket",
-      "time": "未定",
-      "home": "セレッソ大阪",
-      "away": "ヴィッセル神戸",
-      "stadium": "YANMAR HANASAKA STADIUM",
-      "url": "https://www.jleague.jp/match/j1/2027/022007/",
-      "checkedAt": "2026-12-11T00:06:15.336Z",
-      "note": "※２／２０（土）　ｏｒ　２／２１（日）"
-    },
-    {
-      "officialId": "2027022008",
-      "date": "2027-02-20",
-      "round": 22,
-      "state": "ticket",
-      "time": "未定",
-      "home": "ファジアーノ岡山",
-      "away": "ガンバ大阪",
-      "stadium": "ＪＦＥ晴れの国スタジアム",
-      "url": "https://www.jleague.jp/match/j1/2027/022008/",
-      "checkedAt": "2026-12-11T00:06:16.212Z",
-      "note": "※２／２０（土）　ｏｒ　２／２１（日）"
     },
     {
       "officialId": "2027022009",
       "date": "2027-02-20",
       "round": 22,
       "state": "ticket",
-      "time": "未定",
+      "time": "15:00",
       "home": "サンフレッチェ広島",
       "away": "東京ヴェルディ",
       "stadium": "エディオンピースウイング広島",
       "url": "https://www.jleague.jp/match/j1/2027/022009/",
-      "checkedAt": "2026-12-11T00:06:17.040Z",
-      "note": "※２／２０（土）　ｏｒ　２／２１（日）"
+      "checkedAt": "2026-12-11T14:39:19.909Z",
+      "note": " "
     },
     {
-      "officialId": "2027022010",
-      "date": "2027-02-20",
+      "officialId": "2027022101",
+      "date": "2027-02-21",
       "round": 22,
       "state": "ticket",
-      "time": "未定",
-      "home": "アビスパ福岡",
-      "away": "名古屋グランパス",
-      "stadium": "ベスト電器スタジアム",
-      "url": "https://www.jleague.jp/match/j1/2027/022010/",
-      "checkedAt": "2026-12-11T00:06:18.164Z",
-      "note": "※２／２０（土）　ｏｒ　２／２１（日）"
+      "time": "14:00",
+      "home": "横浜Ｆ・マリノス",
+      "away": "ＦＣ町田ゼルビア",
+      "stadium": "日産スタジアム",
+      "url": "https://www.jleague.jp/match/j1/2027/022101/",
+      "checkedAt": "2026-12-11T14:39:20.845Z",
+      "note": ""
+    },
+    {
+      "officialId": "2027022102",
+      "date": "2027-02-21",
+      "round": 22,
+      "state": "ticket",
+      "time": "15:00",
+      "home": "水戸ホーリーホック",
+      "away": "柏レイソル",
+      "stadium": "水戸信用金庫スタジアム",
+      "url": "https://www.jleague.jp/match/j1/2027/022102/",
+      "checkedAt": "2026-12-11T14:39:21.712Z",
+      "note": ""
+    },
+    {
+      "officialId": "2027022401",
+      "date": "2027-02-24",
+      "round": 25,
+      "state": "ticket",
+      "time": "19:00",
+      "home": "柏レイソル",
+      "away": "京都サンガF.C.",
+      "stadium": "三協フロンテア柏スタジアム",
+      "url": "https://www.jleague.jp/match/j1/2027/022401/",
+      "checkedAt": "2026-12-11T14:39:23.053Z",
+      "note": ""
+    },
+    {
+      "officialId": "2027022402",
+      "date": "2027-02-24",
+      "round": 25,
+      "state": "ticket",
+      "time": "19:00",
+      "home": "ＦＣ町田ゼルビア",
+      "away": "鹿島アントラーズ",
+      "stadium": "町田ＧＩＯＮスタジアム",
+      "url": "https://www.jleague.jp/match/j1/2027/022402/",
+      "checkedAt": "2026-12-11T14:39:23.924Z",
+      "note": ""
+    },
+    {
+      "officialId": "2027022403",
+      "date": "2027-02-24",
+      "round": 25,
+      "state": "ticket",
+      "time": "19:00",
+      "home": "ヴィッセル神戸",
+      "away": "ガンバ大阪",
+      "stadium": "ノエビアスタジアム神戸",
+      "url": "https://www.jleague.jp/match/j1/2027/022403/",
+      "checkedAt": "2026-12-11T14:39:25.048Z",
+      "note": ""
     },
     {
       "officialId": "2027022701",
@@ -2879,125 +2924,203 @@
       "away": "ＦＣ町田ゼルビア",
       "stadium": "ＭＵＦＧスタジアム",
       "url": "https://www.jleague.jp/match/j1/2027/022701/",
-      "checkedAt": "2026-12-11T00:06:20.332Z",
+      "checkedAt": "2026-12-11T14:39:25.976Z",
       "note": ""
-    },
-    {
-      "officialId": "2027022702",
-      "date": "2027-02-27",
-      "round": 23,
-      "state": "ticket",
-      "time": "未定",
-      "home": "水戸ホーリーホック",
-      "away": "ヴィッセル神戸",
-      "stadium": "水戸信用金庫スタジアム",
-      "url": "https://www.jleague.jp/match/j1/2027/022702/",
-      "checkedAt": "2026-12-11T00:06:21.420Z",
-      "note": "※２／２７（土）　ｏｒ　２／２８（日）"
     },
     {
       "officialId": "2027022703",
       "date": "2027-02-27",
       "round": 23,
       "state": "ticket",
-      "time": "未定",
+      "time": "14:00",
       "home": "ジェフユナイテッド千葉",
       "away": "ＦＣ東京",
       "stadium": "フクダ電子アリーナ",
       "url": "https://www.jleague.jp/match/j1/2027/022703/",
-      "checkedAt": "2026-12-11T00:06:22.335Z",
-      "note": "※２／２７（土）　ｏｒ　２／２８（日）"
-    },
-    {
-      "officialId": "2027022704",
-      "date": "2027-02-27",
-      "round": 23,
-      "state": "ticket",
-      "time": "未定",
-      "home": "横浜Ｆ・マリノス",
-      "away": "セレッソ大阪",
-      "stadium": "日産スタジアム",
-      "url": "https://www.jleague.jp/match/j1/2027/022704/",
-      "checkedAt": "2026-12-11T00:06:23.753Z",
-      "note": "※２／２７（土）　ｏｒ　２／２８（日）"
+      "checkedAt": "2026-12-11T14:39:26.944Z",
+      "note": " "
     },
     {
       "officialId": "2027022705",
       "date": "2027-02-27",
       "round": 23,
       "state": "ticket",
-      "time": "未定",
+      "time": "14:30",
       "home": "清水エスパルス",
       "away": "サンフレッチェ広島",
       "stadium": "ＩＡＩスタジアム日本平",
       "url": "https://www.jleague.jp/match/j1/2027/022705/",
-      "checkedAt": "2026-12-11T00:06:24.718Z",
-      "note": "※２／２７（土）　ｏｒ　２／２８（日）"
+      "checkedAt": "2026-12-11T14:39:27.983Z",
+      "note": " "
+    },
+    {
+      "officialId": "2027022704",
+      "date": "2027-02-27",
+      "round": 23,
+      "state": "ticket",
+      "time": "15:00",
+      "home": "横浜Ｆ・マリノス",
+      "away": "セレッソ大阪",
+      "stadium": "日産スタジアム",
+      "url": "https://www.jleague.jp/match/j1/2027/022704/",
+      "checkedAt": "2026-12-11T14:39:28.832Z",
+      "note": " "
     },
     {
       "officialId": "2027022706",
       "date": "2027-02-27",
       "round": 23,
       "state": "ticket",
-      "time": "未定",
+      "time": "15:05",
       "home": "名古屋グランパス",
       "away": "浦和レッズ",
-      "stadium": "未定",
+      "stadium": "豊田スタジアム",
       "url": "https://www.jleague.jp/match/j1/2027/022706/",
-      "checkedAt": "2026-12-11T00:06:25.633Z",
-      "note": "※２／２７（土）　ｏｒ　２／２８（日）"
-    },
-    {
-      "officialId": "2027022707",
-      "date": "2027-02-27",
-      "round": 23,
-      "state": "ticket",
-      "time": "未定",
-      "home": "京都サンガF.C.",
-      "away": "東京ヴェルディ",
-      "stadium": "サンガスタジアム by ＫＹＯＣＥＲＡ",
-      "url": "https://www.jleague.jp/match/j1/2027/022707/",
-      "checkedAt": "2026-12-11T00:06:26.521Z",
-      "note": "※２／２７（土）　ｏｒ　２／２８（日）"
-    },
-    {
-      "officialId": "2027022708",
-      "date": "2027-02-27",
-      "round": 23,
-      "state": "ticket",
-      "time": "未定",
-      "home": "ガンバ大阪",
-      "away": "アビスパ福岡",
-      "stadium": "パナソニック スタジアム 吹田",
-      "url": "https://www.jleague.jp/match/j1/2027/022708/",
-      "checkedAt": "2026-12-11T00:06:27.655Z",
-      "note": "※２／２７（土）　ｏｒ　２／２８（日）"
-    },
-    {
-      "officialId": "2027022709",
-      "date": "2027-02-27",
-      "round": 23,
-      "state": "ticket",
-      "time": "未定",
-      "home": "ファジアーノ岡山",
-      "away": "鹿島アントラーズ",
-      "stadium": "ＪＦＥ晴れの国スタジアム",
-      "url": "https://www.jleague.jp/match/j1/2027/022709/",
-      "checkedAt": "2026-12-11T00:06:29.268Z",
-      "note": "※２／２７（土）　ｏｒ　２／２８（日）"
+      "checkedAt": "2026-12-11T14:39:29.704Z",
+      "note": " "
     },
     {
       "officialId": "2027022710",
       "date": "2027-02-27",
       "round": 23,
       "state": "ticket",
-      "time": "未定",
+      "time": "16:00",
       "home": "Ｖ・ファーレン長崎",
       "away": "柏レイソル",
       "stadium": "PEACE STADIUM Connected by SoftBank",
       "url": "https://www.jleague.jp/match/j1/2027/022710/",
-      "checkedAt": "2026-12-11T00:06:30.351Z",
-      "note": "※２／２７（土）　ｏｒ　２／２８（日）"
+      "checkedAt": "2026-12-11T14:39:30.529Z",
+      "note": " "
+    },
+    {
+      "officialId": "2027022803",
+      "date": "2027-02-28",
+      "round": 23,
+      "state": "ticket",
+      "time": "14:00",
+      "home": "ファジアーノ岡山",
+      "away": "鹿島アントラーズ",
+      "stadium": "ＪＦＥ晴れの国スタジアム",
+      "url": "https://www.jleague.jp/match/j1/2027/022803/",
+      "checkedAt": "2026-12-11T14:39:31.588Z",
+      "note": ""
+    },
+    {
+      "officialId": "2027022804",
+      "date": "2027-02-28",
+      "round": 23,
+      "state": "ticket",
+      "time": "15:00",
+      "home": "水戸ホーリーホック",
+      "away": "ヴィッセル神戸",
+      "stadium": "水戸信用金庫スタジアム",
+      "url": "https://www.jleague.jp/match/j1/2027/022804/",
+      "checkedAt": "2026-12-11T14:39:32.519Z",
+      "note": ""
+    },
+    {
+      "officialId": "2027022805",
+      "date": "2027-02-28",
+      "round": 23,
+      "state": "ticket",
+      "time": "15:00",
+      "home": "京都サンガF.C.",
+      "away": "東京ヴェルディ",
+      "stadium": "サンガスタジアム by ＫＹＯＣＥＲＡ",
+      "url": "https://www.jleague.jp/match/j1/2027/022805/",
+      "checkedAt": "2026-12-11T14:39:33.384Z",
+      "note": ""
+    },
+    {
+      "officialId": "2027022806",
+      "date": "2027-02-28",
+      "round": 23,
+      "state": "ticket",
+      "time": "15:00",
+      "home": "ガンバ大阪",
+      "away": "アビスパ福岡",
+      "stadium": "パナソニック スタジアム 吹田",
+      "url": "https://www.jleague.jp/match/j1/2027/022806/",
+      "checkedAt": "2026-12-11T14:39:34.274Z",
+      "note": ""
+    },
+    {
+      "officialId": "2027030501",
+      "date": "2027-03-05",
+      "round": 24,
+      "state": "ticket",
+      "time": "19:00",
+      "home": "京都サンガF.C.",
+      "away": "ＦＣ東京",
+      "stadium": "サンガスタジアム by ＫＹＯＣＥＲＡ",
+      "url": "https://www.jleague.jp/match/j1/2027/030501/",
+      "checkedAt": "2026-12-11T14:39:35.236Z",
+      "note": ""
+    },
+    {
+      "officialId": "2027030502",
+      "date": "2027-03-05",
+      "round": 24,
+      "state": "ticket",
+      "time": "19:00",
+      "home": "ガンバ大阪",
+      "away": "名古屋グランパス",
+      "stadium": "パナソニック スタジアム 吹田",
+      "url": "https://www.jleague.jp/match/j1/2027/030502/",
+      "checkedAt": "2026-12-11T14:39:36.781Z",
+      "note": ""
+    },
+    {
+      "officialId": "2027030503",
+      "date": "2027-03-05",
+      "round": 24,
+      "state": "ticket",
+      "time": "19:00",
+      "home": "ヴィッセル神戸",
+      "away": "ファジアーノ岡山",
+      "stadium": "ノエビアスタジアム神戸",
+      "url": "https://www.jleague.jp/match/j1/2027/030503/",
+      "checkedAt": "2026-12-11T14:39:37.815Z",
+      "note": ""
+    },
+    {
+      "officialId": "2027030603",
+      "date": "2027-03-06",
+      "round": 24,
+      "state": "ticket",
+      "time": "14:00",
+      "home": "ＦＣ町田ゼルビア",
+      "away": "清水エスパルス",
+      "stadium": "町田ＧＩＯＮスタジアム",
+      "url": "https://www.jleague.jp/match/j1/2027/030603/",
+      "checkedAt": "2026-12-11T14:39:38.804Z",
+      "note": "※３／６（土）　ｏｒ　３／７（日）　※１２／１７（木）に実施予定のＡＣＬ　Ｔｗｏノックアウトステージ抽選会（ドロー）後に決定します "
+    },
+    {
+      "officialId": "2027030609",
+      "date": "2027-03-06",
+      "round": 24,
+      "state": "ticket",
+      "time": "14:00",
+      "home": "アビスパ福岡",
+      "away": "柏レイソル",
+      "stadium": "ベスト電器スタジアム",
+      "url": "https://www.jleague.jp/match/j1/2027/030609/",
+      "checkedAt": "2026-12-11T14:39:39.786Z",
+      "note": " "
+    },
+    {
+      "officialId": "2027030610",
+      "date": "2027-03-06",
+      "round": 24,
+      "state": "ticket",
+      "time": "14:00",
+      "home": "Ｖ・ファーレン長崎",
+      "away": "水戸ホーリーホック",
+      "stadium": "PEACE STADIUM Connected by SoftBank",
+      "url": "https://www.jleague.jp/match/j1/2027/030610/",
+      "checkedAt": "2026-12-11T14:39:41.111Z",
+      "note": " "
     },
     {
       "officialId": "2027030601",
@@ -3009,8 +3132,34 @@
       "away": "横浜Ｆ・マリノス",
       "stadium": "ＭＵＦＧスタジアム",
       "url": "https://www.jleague.jp/match/j1/2027/030601/",
-      "checkedAt": "2026-12-11T00:06:31.286Z",
+      "checkedAt": "2026-12-11T14:39:42.520Z",
       "note": ""
+    },
+    {
+      "officialId": "2027030604",
+      "date": "2027-03-06",
+      "round": 24,
+      "state": "ticket",
+      "time": "15:00",
+      "home": "川崎フロンターレ",
+      "away": "浦和レッズ",
+      "stadium": "Ｕｖａｎｃｅとどろきスタジアム　ｂｙ　Ｆｕｊｉｔｓｕ",
+      "url": "https://www.jleague.jp/match/j1/2027/030604/",
+      "checkedAt": "2026-12-11T14:39:43.897Z",
+      "note": " "
+    },
+    {
+      "officialId": "2027030607",
+      "date": "2027-03-06",
+      "round": 24,
+      "state": "ticket",
+      "time": "16:00",
+      "home": "セレッソ大阪",
+      "away": "サンフレッチェ広島",
+      "stadium": "YANMAR HANASAKA STADIUM",
+      "url": "https://www.jleague.jp/match/j1/2027/030607/",
+      "checkedAt": "2026-12-11T14:39:44.997Z",
+      "note": " "
     },
     {
       "officialId": "2027030602",
@@ -3022,124 +3171,20 @@
       "away": "ジェフユナイテッド千葉",
       "stadium": "メルカリスタジアム",
       "url": "https://www.jleague.jp/match/j1/2027/030602/",
-      "checkedAt": "2026-12-11T00:06:32.155Z",
-      "note": "※３／６（土）　ｏｒ　３／７（日）"
-    },
-    {
-      "officialId": "2027030603",
-      "date": "2027-03-06",
-      "round": 24,
-      "state": "ticket",
-      "time": "未定",
-      "home": "ＦＣ町田ゼルビア",
-      "away": "清水エスパルス",
-      "stadium": "町田ＧＩＯＮスタジアム",
-      "url": "https://www.jleague.jp/match/j1/2027/030603/",
-      "checkedAt": "2026-12-11T00:06:33.053Z",
-      "note": "※３／６（土）　ｏｒ　３／７（日）"
-    },
-    {
-      "officialId": "2027030604",
-      "date": "2027-03-06",
-      "round": 24,
-      "state": "ticket",
-      "time": "未定",
-      "home": "川崎フロンターレ",
-      "away": "浦和レッズ",
-      "stadium": "Ｕｖａｎｃｅとどろきスタジアム　ｂｙ　Ｆｕｊｉｔｓｕ",
-      "url": "https://www.jleague.jp/match/j1/2027/030604/",
-      "checkedAt": "2026-12-11T00:06:34.143Z",
-      "note": "※３／６（土）　ｏｒ　３／７（日）"
-    },
-    {
-      "officialId": "2027030605",
-      "date": "2027-03-06",
-      "round": 24,
-      "state": "ticket",
-      "time": "未定",
-      "home": "京都サンガF.C.",
-      "away": "ＦＣ東京",
-      "stadium": "サンガスタジアム by ＫＹＯＣＥＲＡ",
-      "url": "https://www.jleague.jp/match/j1/2027/030605/",
-      "checkedAt": "2026-12-11T00:06:35.025Z",
-      "note": "※３／６（土）　ｏｒ　３／７（日）"
-    },
-    {
-      "officialId": "2027030606",
-      "date": "2027-03-06",
-      "round": 24,
-      "state": "ticket",
-      "time": "未定",
-      "home": "ガンバ大阪",
-      "away": "名古屋グランパス",
-      "stadium": "パナソニック スタジアム 吹田",
-      "url": "https://www.jleague.jp/match/j1/2027/030606/",
-      "checkedAt": "2026-12-11T00:06:35.926Z",
-      "note": "※３／６（土）　ｏｒ　３／７（日）"
-    },
-    {
-      "officialId": "2027030607",
-      "date": "2027-03-06",
-      "round": 24,
-      "state": "ticket",
-      "time": "未定",
-      "home": "セレッソ大阪",
-      "away": "サンフレッチェ広島",
-      "stadium": "YANMAR HANASAKA STADIUM",
-      "url": "https://www.jleague.jp/match/j1/2027/030607/",
-      "checkedAt": "2026-12-11T00:06:36.911Z",
-      "note": "※３／６（土）　ｏｒ　３／７（日）"
-    },
-    {
-      "officialId": "2027030608",
-      "date": "2027-03-06",
-      "round": 24,
-      "state": "ticket",
-      "time": "未定",
-      "home": "ヴィッセル神戸",
-      "away": "ファジアーノ岡山",
-      "stadium": "ノエビアスタジアム神戸",
-      "url": "https://www.jleague.jp/match/j1/2027/030608/",
-      "checkedAt": "2026-12-11T00:06:37.781Z",
-      "note": "※３／６（土）　ｏｒ　３／７（日）"
-    },
-    {
-      "officialId": "2027030609",
-      "date": "2027-03-06",
-      "round": 24,
-      "state": "ticket",
-      "time": "未定",
-      "home": "アビスパ福岡",
-      "away": "柏レイソル",
-      "stadium": "ベスト電器スタジアム",
-      "url": "https://www.jleague.jp/match/j1/2027/030609/",
-      "checkedAt": "2026-12-11T00:06:38.756Z",
-      "note": "※３／６（土）　ｏｒ　３／７（日）"
-    },
-    {
-      "officialId": "2027030610",
-      "date": "2027-03-06",
-      "round": 24,
-      "state": "ticket",
-      "time": "未定",
-      "home": "Ｖ・ファーレン長崎",
-      "away": "水戸ホーリーホック",
-      "stadium": "PEACE STADIUM Connected by SoftBank",
-      "url": "https://www.jleague.jp/match/j1/2027/030610/",
-      "checkedAt": "2026-12-11T00:06:39.653Z",
-      "note": "※３／６（土）　ｏｒ　３／７（日）"
+      "checkedAt": "2026-12-11T14:39:46.379Z",
+      "note": " ※３／５（金）　ｏｒ　３／６（土）　※ＡＣＬ　Ｅｌｉｔｅ　Ｒ１６の日程が決まり次第、確定となります"
     },
     {
       "officialId": "2027031001",
       "date": "2027-03-10",
       "round": 25,
       "state": "ticket",
-      "time": "未定",
+      "time": "19:00",
       "home": "水戸ホーリーホック",
       "away": "セレッソ大阪",
       "stadium": "水戸信用金庫スタジアム",
       "url": "https://www.jleague.jp/match/j1/2027/031001/",
-      "checkedAt": "2026-12-11T00:06:40.524Z",
+      "checkedAt": "2026-12-11T14:39:47.242Z",
       "note": ""
     },
     {
@@ -3147,12 +3192,12 @@
       "date": "2027-03-10",
       "round": 25,
       "state": "ticket",
-      "time": "未定",
+      "time": "19:00",
       "home": "浦和レッズ",
       "away": "ＦＣ東京",
       "stadium": "埼玉スタジアム２００２",
       "url": "https://www.jleague.jp/match/j1/2027/031002/",
-      "checkedAt": "2026-12-11T00:06:41.901Z",
+      "checkedAt": "2026-12-11T14:39:48.158Z",
       "note": ""
     },
     {
@@ -3160,51 +3205,25 @@
       "date": "2027-03-10",
       "round": 25,
       "state": "ticket",
-      "time": "未定",
+      "time": "19:00",
       "home": "ジェフユナイテッド千葉",
       "away": "東京ヴェルディ",
       "stadium": "フクダ電子アリーナ",
       "url": "https://www.jleague.jp/match/j1/2027/031003/",
-      "checkedAt": "2026-12-11T00:06:42.787Z",
+      "checkedAt": "2026-12-11T14:39:49.623Z",
       "note": ""
-    },
-    {
-      "officialId": "2027031004",
-      "date": "2027-03-10",
-      "round": 25,
-      "state": "ticket",
-      "time": "未定",
-      "home": "柏レイソル",
-      "away": "京都サンガF.C.",
-      "stadium": "三協フロンテア柏スタジアム",
-      "url": "https://www.jleague.jp/match/j1/2027/031004/",
-      "checkedAt": "2026-12-11T00:06:44.062Z",
-      "note": "※ＡＦＣクラブ競技会の試合日程により、２／２４（水）に開催する可能性があります"
-    },
-    {
-      "officialId": "2027031005",
-      "date": "2027-03-10",
-      "round": 25,
-      "state": "ticket",
-      "time": "未定",
-      "home": "ＦＣ町田ゼルビア",
-      "away": "鹿島アントラーズ",
-      "stadium": "町田ＧＩＯＮスタジアム",
-      "url": "https://www.jleague.jp/match/j1/2027/031005/",
-      "checkedAt": "2026-12-11T00:06:44.953Z",
-      "note": "※ＡＦＣクラブ競技会の試合日程により、２／２４（水）に開催する可能性があります"
     },
     {
       "officialId": "2027031006",
       "date": "2027-03-10",
       "round": 25,
       "state": "ticket",
-      "time": "未定",
+      "time": "19:00",
       "home": "清水エスパルス",
       "away": "川崎フロンターレ",
       "stadium": "ＩＡＩスタジアム日本平",
       "url": "https://www.jleague.jp/match/j1/2027/031006/",
-      "checkedAt": "2026-12-11T00:06:45.844Z",
+      "checkedAt": "2026-12-11T14:39:51.321Z",
       "note": ""
     },
     {
@@ -3212,38 +3231,25 @@
       "date": "2027-03-10",
       "round": 25,
       "state": "ticket",
-      "time": "未定",
+      "time": "19:00",
       "home": "名古屋グランパス",
       "away": "Ｖ・ファーレン長崎",
-      "stadium": "未定",
+      "stadium": "パロマ瑞穂スタジアム",
       "url": "https://www.jleague.jp/match/j1/2027/031007/",
-      "checkedAt": "2026-12-11T00:06:47.044Z",
+      "checkedAt": "2026-12-11T14:39:52.640Z",
       "note": ""
-    },
-    {
-      "officialId": "2027031008",
-      "date": "2027-03-10",
-      "round": 25,
-      "state": "ticket",
-      "time": "未定",
-      "home": "ヴィッセル神戸",
-      "away": "ガンバ大阪",
-      "stadium": "ノエビアスタジアム神戸",
-      "url": "https://www.jleague.jp/match/j1/2027/031008/",
-      "checkedAt": "2026-12-11T00:06:48.235Z",
-      "note": "※ＡＦＣクラブ競技会の試合日程により、２／２４（水）に開催する可能性があります"
     },
     {
       "officialId": "2027031009",
       "date": "2027-03-10",
       "round": 25,
       "state": "ticket",
-      "time": "未定",
+      "time": "19:00",
       "home": "ファジアーノ岡山",
       "away": "横浜Ｆ・マリノス",
       "stadium": "ＪＦＥ晴れの国スタジアム",
       "url": "https://www.jleague.jp/match/j1/2027/031009/",
-      "checkedAt": "2026-12-11T00:06:49.175Z",
+      "checkedAt": "2026-12-11T14:39:53.986Z",
       "note": ""
     },
     {
@@ -3251,65 +3257,39 @@
       "date": "2027-03-10",
       "round": 25,
       "state": "ticket",
-      "time": "未定",
+      "time": "19:00",
       "home": "サンフレッチェ広島",
       "away": "アビスパ福岡",
       "stadium": "エディオンピースウイング広島",
       "url": "https://www.jleague.jp/match/j1/2027/031010/",
-      "checkedAt": "2026-12-11T00:06:50.144Z",
+      "checkedAt": "2026-12-11T14:39:54.852Z",
       "note": ""
-    },
-    {
-      "officialId": "2027031301",
-      "date": "2027-03-13",
-      "round": 26,
-      "state": "ticket",
-      "time": "未定",
-      "home": "鹿島アントラーズ",
-      "away": "サンフレッチェ広島",
-      "stadium": "メルカリスタジアム",
-      "url": "https://www.jleague.jp/match/j1/2027/031301/",
-      "checkedAt": "2026-12-11T00:06:51.020Z",
-      "note": "※３／１３（土）　ｏｒ　３／１４（日）　※ＡＦＣクラブ競技会の試合日程により、　３／３（水）もしくは４／７（水）に開催する可能性があります"
-    },
-    {
-      "officialId": "2027031302",
-      "date": "2027-03-13",
-      "round": 26,
-      "state": "ticket",
-      "time": "未定",
-      "home": "柏レイソル",
-      "away": "ファジアーノ岡山",
-      "stadium": "三協フロンテア柏スタジアム",
-      "url": "https://www.jleague.jp/match/j1/2027/031302/",
-      "checkedAt": "2026-12-11T00:06:52.412Z",
-      "note": "※３／１３（土）　ｏｒ　３／１４（日）　※ＡＦＣクラブ競技会の試合日程により、３／３（水）　もしくは４／７（水）に開催する可能性があります"
-    },
-    {
-      "officialId": "2027031303",
-      "date": "2027-03-13",
-      "round": 26,
-      "state": "ticket",
-      "time": "未定",
-      "home": "ＦＣ東京",
-      "away": "セレッソ大阪",
-      "stadium": "味の素スタジアム",
-      "url": "https://www.jleague.jp/match/j1/2027/031303/",
-      "checkedAt": "2026-12-11T00:06:53.755Z",
-      "note": "※３／１３（土）　ｏｒ　３／１４（日）"
     },
     {
       "officialId": "2027031304",
       "date": "2027-03-13",
       "round": 26,
       "state": "ticket",
-      "time": "未定",
+      "time": "15:00",
       "home": "東京ヴェルディ",
       "away": "水戸ホーリーホック",
       "stadium": "味の素スタジアム",
       "url": "https://www.jleague.jp/match/j1/2027/031304/",
-      "checkedAt": "2026-12-11T00:06:54.635Z",
-      "note": "※３／１３（土）　ｏｒ　３／１４（日）"
+      "checkedAt": "2026-12-11T14:39:55.752Z",
+      "note": " "
+    },
+    {
+      "officialId": "2027031302",
+      "date": "2027-03-13",
+      "round": 26,
+      "state": "ticket",
+      "time": "16:00",
+      "home": "柏レイソル",
+      "away": "ファジアーノ岡山",
+      "stadium": "三協フロンテア柏スタジアム",
+      "url": "https://www.jleague.jp/match/j1/2027/031302/",
+      "checkedAt": "2026-12-11T14:39:57.248Z",
+      "note": "※ＡＣＬ　Ｅｌｉｔｅ出場クラブがＡＣＬ　Ｅｌｉｔｅ　Ｒ１６に進出した場合、４／７（水）１９：００に開催します "
     },
     {
       "officialId": "2027031305",
@@ -3321,21 +3301,8 @@
       "away": "名古屋グランパス",
       "stadium": "町田ＧＩＯＮスタジアム",
       "url": "https://www.jleague.jp/match/j1/2027/031305/",
-      "checkedAt": "2026-12-11T00:06:55.749Z",
-      "note": "※３／１３（土）　ｏｒ　３／１４（日）"
-    },
-    {
-      "officialId": "2027031306",
-      "date": "2027-03-13",
-      "round": 26,
-      "state": "ticket",
-      "time": "未定",
-      "home": "横浜Ｆ・マリノス",
-      "away": "アビスパ福岡",
-      "stadium": "日産スタジアム",
-      "url": "https://www.jleague.jp/match/j1/2027/031306/",
-      "checkedAt": "2026-12-11T00:06:56.602Z",
-      "note": "※３／１３（土）　ｏｒ　３／１４（日）"
+      "checkedAt": "2026-12-11T14:39:58.141Z",
+      "note": " ※３／１３（土）　ｏｒ　３／１４（日）　※１２／１７（木）に実施予定のＡＣＬ　Ｔｗｏノックアウトステージ抽選会（ドロー）後に決定します"
     },
     {
       "officialId": "2027031307",
@@ -3347,34 +3314,8 @@
       "away": "川崎フロンターレ",
       "stadium": "サンガスタジアム by ＫＹＯＣＥＲＡ",
       "url": "https://www.jleague.jp/match/j1/2027/031307/",
-      "checkedAt": "2026-12-11T00:06:57.541Z",
-      "note": "※３／１３（土）　ｏｒ　３／１４（日）　※ＡＦＣクラブ競技会の試合日程により、３／３（水）　もしくは４／７（水）に開催する可能性があります"
-    },
-    {
-      "officialId": "2027031308",
-      "date": "2027-03-13",
-      "round": 26,
-      "state": "ticket",
-      "time": "未定",
-      "home": "ガンバ大阪",
-      "away": "Ｖ・ファーレン長崎",
-      "stadium": "パナソニック スタジアム 吹田",
-      "url": "https://www.jleague.jp/match/j1/2027/031308/",
-      "checkedAt": "2026-12-11T00:06:58.423Z",
-      "note": "※３／１３（土）　ｏｒ　３／１４（日）　※ＡＦＣクラブ競技会の試合日程により、３／３（水）　もしくは４／７（水）に開催する可能性があります"
-    },
-    {
-      "officialId": "2027031309",
-      "date": "2027-03-13",
-      "round": 26,
-      "state": "ticket",
-      "time": "未定",
-      "home": "ヴィッセル神戸",
-      "away": "清水エスパルス",
-      "stadium": "ノエビアスタジアム神戸",
-      "url": "https://www.jleague.jp/match/j1/2027/031309/",
-      "checkedAt": "2026-12-11T00:06:59.521Z",
-      "note": "※３／１３（土）　ｏｒ　３／１４（日）　※ＡＦＣクラブ競技会の試合日程により、３／３（水）　もしくは４／７（水）に開催する可能性があります"
+      "checkedAt": "2026-12-11T14:39:59.467Z",
+      "note": " ※３／１３（土）　ｏｒ　３／１４（日）　※ＡＣＬ　Ｅｌｉｔｅ　Ｒ１６の日程が決まり次第、確定となります"
     },
     {
       "officialId": "2027031401",
@@ -3386,21 +3327,138 @@
       "away": "浦和レッズ",
       "stadium": "ＭＵＦＧスタジアム",
       "url": "https://www.jleague.jp/match/j1/2027/031401/",
-      "checkedAt": "2026-12-11T00:07:00.453Z",
+      "checkedAt": "2026-12-11T14:40:00.528Z",
       "note": ""
+    },
+    {
+      "officialId": "2027031402",
+      "date": "2027-03-14",
+      "round": 26,
+      "state": "ticket",
+      "time": "14:00",
+      "home": "ＦＣ東京",
+      "away": "セレッソ大阪",
+      "stadium": "味の素スタジアム",
+      "url": "https://www.jleague.jp/match/j1/2027/031402/",
+      "checkedAt": "2026-12-11T14:40:01.520Z",
+      "note": ""
+    },
+    {
+      "officialId": "2027031403",
+      "date": "2027-03-14",
+      "round": 26,
+      "state": "ticket",
+      "time": "14:00",
+      "home": "横浜Ｆ・マリノス",
+      "away": "アビスパ福岡",
+      "stadium": "日産スタジアム",
+      "url": "https://www.jleague.jp/match/j1/2027/031403/",
+      "checkedAt": "2026-12-11T14:40:02.648Z",
+      "note": ""
+    },
+    {
+      "officialId": "2027032003",
+      "date": "2027-03-20",
+      "round": 27,
+      "state": "ticket",
+      "time": "14:00",
+      "home": "川崎フロンターレ",
+      "away": "ＦＣ東京",
+      "stadium": "Ｕｖａｎｃｅとどろきスタジアム　ｂｙ　Ｆｕｊｉｔｓｕ",
+      "url": "https://www.jleague.jp/match/j1/2027/032003/",
+      "checkedAt": "2026-12-11T14:40:03.552Z",
+      "note": " "
+    },
+    {
+      "officialId": "2027032004",
+      "date": "2027-03-20",
+      "round": 27,
+      "state": "ticket",
+      "time": "14:00",
+      "home": "横浜Ｆ・マリノス",
+      "away": "浦和レッズ",
+      "stadium": "日産スタジアム",
+      "url": "https://www.jleague.jp/match/j1/2027/032004/",
+      "checkedAt": "2026-12-11T14:40:04.929Z",
+      "note": " "
+    },
+    {
+      "officialId": "2027032007",
+      "date": "2027-03-20",
+      "round": 27,
+      "state": "ticket",
+      "time": "14:00",
+      "home": "サンフレッチェ広島",
+      "away": "ガンバ大阪",
+      "stadium": "エディオンピースウイング広島",
+      "url": "https://www.jleague.jp/match/j1/2027/032007/",
+      "checkedAt": "2026-12-11T14:40:06.285Z",
+      "note": " "
+    },
+    {
+      "officialId": "2027032008",
+      "date": "2027-03-20",
+      "round": 27,
+      "state": "ticket",
+      "time": "14:30",
+      "home": "アビスパ福岡",
+      "away": "ジェフユナイテッド千葉",
+      "stadium": "ベスト電器スタジアム",
+      "url": "https://www.jleague.jp/match/j1/2027/032008/",
+      "checkedAt": "2026-12-11T14:40:07.347Z",
+      "note": " "
+    },
+    {
+      "officialId": "2027032006",
+      "date": "2027-03-20",
+      "round": 27,
+      "state": "ticket",
+      "time": "15:00",
+      "home": "セレッソ大阪",
+      "away": "京都サンガF.C.",
+      "stadium": "YANMAR HANASAKA STADIUM",
+      "url": "https://www.jleague.jp/match/j1/2027/032006/",
+      "checkedAt": "2026-12-11T14:40:08.207Z",
+      "note": " "
+    },
+    {
+      "officialId": "2027032009",
+      "date": "2027-03-20",
+      "round": 27,
+      "state": "ticket",
+      "time": "15:00",
+      "home": "Ｖ・ファーレン長崎",
+      "away": "ファジアーノ岡山",
+      "stadium": "PEACE STADIUM Connected by SoftBank",
+      "url": "https://www.jleague.jp/match/j1/2027/032009/",
+      "checkedAt": "2026-12-11T14:40:09.577Z",
+      "note": " "
     },
     {
       "officialId": "2027032001",
       "date": "2027-03-20",
       "round": 27,
       "state": "ticket",
-      "time": "未定",
+      "time": "16:00",
       "home": "柏レイソル",
       "away": "東京ヴェルディ",
       "stadium": "三協フロンテア柏スタジアム",
       "url": "https://www.jleague.jp/match/j1/2027/032001/",
-      "checkedAt": "2026-12-11T00:07:01.511Z",
-      "note": "※３／２０（土）　ｏｒ　３／２１（日・祝）"
+      "checkedAt": "2026-12-11T14:40:10.650Z",
+      "note": " ※３／２０（土）　ｏｒ　３／２１（日・祝）　※ＡＣＬ　Ｅｌｉｔｅ　Ｒ１６の日程が決まり次第、確定となります"
+    },
+    {
+      "officialId": "2027032005",
+      "date": "2027-03-20",
+      "round": 27,
+      "state": "ticket",
+      "time": "16:00",
+      "home": "名古屋グランパス",
+      "away": "ヴィッセル神戸",
+      "stadium": "パロマ瑞穂スタジアム",
+      "url": "https://www.jleague.jp/match/j1/2027/032005/",
+      "checkedAt": "2026-12-11T14:40:11.519Z",
+      "note": " "
     },
     {
       "officialId": "2027032002",
@@ -3412,99 +3470,8 @@
       "away": "水戸ホーリーホック",
       "stadium": "町田ＧＩＯＮスタジアム",
       "url": "https://www.jleague.jp/match/j1/2027/032002/",
-      "checkedAt": "2026-12-11T00:07:02.619Z",
-      "note": "※３／２０（土）　ｏｒ　３／２１（日・祝）"
-    },
-    {
-      "officialId": "2027032003",
-      "date": "2027-03-20",
-      "round": 27,
-      "state": "ticket",
-      "time": "未定",
-      "home": "川崎フロンターレ",
-      "away": "ＦＣ東京",
-      "stadium": "Ｕｖａｎｃｅとどろきスタジアム　ｂｙ　Ｆｕｊｉｔｓｕ",
-      "url": "https://www.jleague.jp/match/j1/2027/032003/",
-      "checkedAt": "2026-12-11T00:07:03.637Z",
-      "note": "※３／２０（土）　ｏｒ　３／２１（日・祝）"
-    },
-    {
-      "officialId": "2027032004",
-      "date": "2027-03-20",
-      "round": 27,
-      "state": "ticket",
-      "time": "未定",
-      "home": "横浜Ｆ・マリノス",
-      "away": "浦和レッズ",
-      "stadium": "日産スタジアム",
-      "url": "https://www.jleague.jp/match/j1/2027/032004/",
-      "checkedAt": "2026-12-11T00:07:04.519Z",
-      "note": "※３／２０（土）　ｏｒ　３／２１（日・祝）"
-    },
-    {
-      "officialId": "2027032005",
-      "date": "2027-03-20",
-      "round": 27,
-      "state": "ticket",
-      "time": "未定",
-      "home": "名古屋グランパス",
-      "away": "ヴィッセル神戸",
-      "stadium": "未定",
-      "url": "https://www.jleague.jp/match/j1/2027/032005/",
-      "checkedAt": "2026-12-11T00:07:05.604Z",
-      "note": "※３／２０（土）　ｏｒ　３／２１（日・祝）"
-    },
-    {
-      "officialId": "2027032006",
-      "date": "2027-03-20",
-      "round": 27,
-      "state": "ticket",
-      "time": "未定",
-      "home": "セレッソ大阪",
-      "away": "京都サンガF.C.",
-      "stadium": "YANMAR HANASAKA STADIUM",
-      "url": "https://www.jleague.jp/match/j1/2027/032006/",
-      "checkedAt": "2026-12-11T00:07:06.977Z",
-      "note": "※３／２０（土）　ｏｒ　３／２１（日・祝）"
-    },
-    {
-      "officialId": "2027032007",
-      "date": "2027-03-20",
-      "round": 27,
-      "state": "ticket",
-      "time": "未定",
-      "home": "サンフレッチェ広島",
-      "away": "ガンバ大阪",
-      "stadium": "エディオンピースウイング広島",
-      "url": "https://www.jleague.jp/match/j1/2027/032007/",
-      "checkedAt": "2026-12-11T00:07:07.845Z",
-      "note": "※３／２０（土）　ｏｒ　３／２１（日・祝）"
-    },
-    {
-      "officialId": "2027032008",
-      "date": "2027-03-20",
-      "round": 27,
-      "state": "ticket",
-      "time": "未定",
-      "home": "アビスパ福岡",
-      "away": "ジェフユナイテッド千葉",
-      "stadium": "ベスト電器スタジアム",
-      "url": "https://www.jleague.jp/match/j1/2027/032008/",
-      "checkedAt": "2026-12-11T00:07:08.747Z",
-      "note": "※３／２０（土）　ｏｒ　３／２１（日・祝）"
-    },
-    {
-      "officialId": "2027032009",
-      "date": "2027-03-20",
-      "round": 27,
-      "state": "ticket",
-      "time": "未定",
-      "home": "Ｖ・ファーレン長崎",
-      "away": "ファジアーノ岡山",
-      "stadium": "PEACE STADIUM Connected by SoftBank",
-      "url": "https://www.jleague.jp/match/j1/2027/032009/",
-      "checkedAt": "2026-12-11T00:07:09.726Z",
-      "note": "※３／２０（土）　ｏｒ　３／２１（日・祝）"
+      "checkedAt": "2026-12-11T14:40:12.405Z",
+      "note": " ※３／２０（土）　ｏｒ　３／２１（日・祝）　※１２／１７（木）に実施予定のＡＣＬ　Ｔｗｏノックアウトステージ抽選会（ドロー）後に決定します"
     },
     {
       "officialId": "2027032101",
@@ -3516,268 +3483,307 @@
       "away": "鹿島アントラーズ",
       "stadium": "ＭＵＦＧスタジアム",
       "url": "https://www.jleague.jp/match/j1/2027/032101/",
-      "checkedAt": "2026-12-11T00:07:10.818Z",
+      "checkedAt": "2026-12-11T14:40:13.299Z",
       "note": ""
     },
     {
-      "officialId": "2027040301",
-      "date": "2027-04-03",
+      "officialId": "2027040201",
+      "date": "2027-04-02",
       "round": 28,
       "state": "ticket",
-      "time": "未定",
-      "home": "鹿島アントラーズ",
-      "away": "横浜Ｆ・マリノス",
-      "stadium": "メルカリスタジアム",
-      "url": "https://www.jleague.jp/match/j1/2027/040301/",
-      "checkedAt": "2026-12-11T00:07:11.729Z",
-      "note": "※４／３（土）　ｏｒ　４／４（日）"
-    },
-    {
-      "officialId": "2027040302",
-      "date": "2027-04-03",
-      "round": 28,
-      "state": "ticket",
-      "time": "未定",
-      "home": "水戸ホーリーホック",
-      "away": "ジェフユナイテッド千葉",
-      "stadium": "水戸信用金庫スタジアム",
-      "url": "https://www.jleague.jp/match/j1/2027/040302/",
-      "checkedAt": "2026-12-11T00:07:12.582Z",
-      "note": "※４／３（土）　ｏｒ　４／４（日）"
+      "time": "19:00",
+      "home": "ガンバ大阪",
+      "away": "川崎フロンターレ",
+      "stadium": "パナソニック スタジアム 吹田",
+      "url": "https://www.jleague.jp/match/j1/2027/040201/",
+      "checkedAt": "2026-12-11T14:40:14.567Z",
+      "note": ""
     },
     {
       "officialId": "2027040303",
       "date": "2027-04-03",
       "round": 28,
       "state": "ticket",
-      "time": "未定",
+      "time": "14:00",
       "home": "浦和レッズ",
       "away": "清水エスパルス",
       "stadium": "埼玉スタジアム２００２",
       "url": "https://www.jleague.jp/match/j1/2027/040303/",
-      "checkedAt": "2026-12-11T00:07:13.451Z",
-      "note": "※４／３（土）　ｏｒ　４／４（日）"
+      "checkedAt": "2026-12-11T14:40:15.439Z",
+      "note": " "
     },
     {
-      "officialId": "2027040304",
+      "officialId": "2027040302",
       "date": "2027-04-03",
       "round": 28,
       "state": "ticket",
-      "time": "未定",
-      "home": "柏レイソル",
-      "away": "セレッソ大阪",
-      "stadium": "三協フロンテア柏スタジアム",
-      "url": "https://www.jleague.jp/match/j1/2027/040304/",
-      "checkedAt": "2026-12-11T00:07:14.927Z",
-      "note": "※４／３（土）　ｏｒ　４／４（日）"
-    },
-    {
-      "officialId": "2027040305",
-      "date": "2027-04-03",
-      "round": 28,
-      "state": "ticket",
-      "time": "未定",
-      "home": "ＦＣ東京",
-      "away": "アビスパ福岡",
-      "stadium": "味の素スタジアム",
-      "url": "https://www.jleague.jp/match/j1/2027/040305/",
-      "checkedAt": "2026-12-11T00:07:15.822Z",
-      "note": "※４／３（土）　ｏｒ　４／４（日）"
+      "time": "15:00",
+      "home": "水戸ホーリーホック",
+      "away": "ジェフユナイテッド千葉",
+      "stadium": "水戸信用金庫スタジアム",
+      "url": "https://www.jleague.jp/match/j1/2027/040302/",
+      "checkedAt": "2026-12-11T14:40:16.480Z",
+      "note": " "
     },
     {
       "officialId": "2027040306",
       "date": "2027-04-03",
       "round": 28,
       "state": "ticket",
-      "time": "未定",
+      "time": "15:00",
       "home": "東京ヴェルディ",
       "away": "ＦＣ町田ゼルビア",
       "stadium": "味の素スタジアム",
       "url": "https://www.jleague.jp/match/j1/2027/040306/",
-      "checkedAt": "2026-12-11T00:07:17.330Z",
-      "note": "※４／３（土）　ｏｒ　４／４（日）"
+      "checkedAt": "2026-12-11T14:40:17.371Z",
+      "note": " "
     },
     {
-      "officialId": "2027040307",
+      "officialId": "2027040304",
       "date": "2027-04-03",
       "round": 28,
       "state": "ticket",
-      "time": "未定",
-      "home": "京都サンガF.C.",
-      "away": "Ｖ・ファーレン長崎",
-      "stadium": "サンガスタジアム by ＫＹＯＣＥＲＡ",
-      "url": "https://www.jleague.jp/match/j1/2027/040307/",
-      "checkedAt": "2026-12-11T00:07:18.684Z",
-      "note": "※４／３（土）　ｏｒ　４／４（日）"
+      "time": "16:00",
+      "home": "柏レイソル",
+      "away": "セレッソ大阪",
+      "stadium": "三協フロンテア柏スタジアム",
+      "url": "https://www.jleague.jp/match/j1/2027/040304/",
+      "checkedAt": "2026-12-11T14:40:18.719Z",
+      "note": " "
     },
     {
-      "officialId": "2027040308",
-      "date": "2027-04-03",
+      "officialId": "2027040401",
+      "date": "2027-04-04",
       "round": 28,
       "state": "ticket",
-      "time": "未定",
-      "home": "ガンバ大阪",
-      "away": "川崎フロンターレ",
-      "stadium": "パナソニック スタジアム 吹田",
-      "url": "https://www.jleague.jp/match/j1/2027/040308/",
-      "checkedAt": "2026-12-11T00:07:19.572Z",
-      "note": "※４／３（土）　ｏｒ　４／４（日）"
+      "time": "14:00",
+      "home": "ＦＣ東京",
+      "away": "アビスパ福岡",
+      "stadium": "味の素スタジアム",
+      "url": "https://www.jleague.jp/match/j1/2027/040401/",
+      "checkedAt": "2026-12-11T14:40:19.579Z",
+      "note": ""
     },
     {
-      "officialId": "2027040309",
-      "date": "2027-04-03",
+      "officialId": "2027040402",
+      "date": "2027-04-04",
       "round": 28,
       "state": "ticket",
-      "time": "未定",
+      "time": "14:00",
       "home": "ヴィッセル神戸",
       "away": "サンフレッチェ広島",
       "stadium": "ノエビアスタジアム神戸",
-      "url": "https://www.jleague.jp/match/j1/2027/040309/",
-      "checkedAt": "2026-12-11T00:07:20.922Z",
-      "note": "※４／３（土）　ｏｒ　４／４（日）"
+      "url": "https://www.jleague.jp/match/j1/2027/040402/",
+      "checkedAt": "2026-12-11T14:40:20.520Z",
+      "note": ""
     },
     {
-      "officialId": "2027040310",
-      "date": "2027-04-03",
+      "officialId": "2027040403",
+      "date": "2027-04-04",
       "round": 28,
       "state": "ticket",
-      "time": "未定",
+      "time": "14:00",
       "home": "ファジアーノ岡山",
       "away": "名古屋グランパス",
       "stadium": "ＪＦＥ晴れの国スタジアム",
-      "url": "https://www.jleague.jp/match/j1/2027/040310/",
-      "checkedAt": "2026-12-11T00:07:21.848Z",
-      "note": "※４／３（土）　ｏｒ　４／４（日）"
+      "url": "https://www.jleague.jp/match/j1/2027/040403/",
+      "checkedAt": "2026-12-11T14:40:21.874Z",
+      "note": ""
+    },
+    {
+      "officialId": "2027040404",
+      "date": "2027-04-04",
+      "round": 28,
+      "state": "ticket",
+      "time": "15:00",
+      "home": "鹿島アントラーズ",
+      "away": "横浜Ｆ・マリノス",
+      "stadium": "メルカリスタジアム",
+      "url": "https://www.jleague.jp/match/j1/2027/040404/",
+      "checkedAt": "2026-12-11T14:40:22.959Z",
+      "note": ""
+    },
+    {
+      "officialId": "2027040405",
+      "date": "2027-04-04",
+      "round": 28,
+      "state": "ticket",
+      "time": "16:00",
+      "home": "京都サンガF.C.",
+      "away": "Ｖ・ファーレン長崎",
+      "stadium": "サンガスタジアム by ＫＹＯＣＥＲＡ",
+      "url": "https://www.jleague.jp/match/j1/2027/040405/",
+      "checkedAt": "2026-12-11T14:40:23.847Z",
+      "note": ""
+    },
+    {
+      "officialId": "2027040701",
+      "date": "2027-04-07",
+      "round": 26,
+      "state": "ticket",
+      "time": "19:00",
+      "home": "鹿島アントラーズ",
+      "away": "サンフレッチェ広島",
+      "stadium": "メルカリスタジアム",
+      "url": "https://www.jleague.jp/match/j1/2027/040701/",
+      "checkedAt": "2026-12-11T14:40:24.713Z",
+      "note": ""
+    },
+    {
+      "officialId": "2027040702",
+      "date": "2027-04-07",
+      "round": 26,
+      "state": "ticket",
+      "time": "19:00",
+      "home": "ガンバ大阪",
+      "away": "Ｖ・ファーレン長崎",
+      "stadium": "パナソニック スタジアム 吹田",
+      "url": "https://www.jleague.jp/match/j1/2027/040702/",
+      "checkedAt": "2026-12-11T14:40:25.594Z",
+      "note": ""
+    },
+    {
+      "officialId": "2027040703",
+      "date": "2027-04-07",
+      "round": 26,
+      "state": "ticket",
+      "time": "19:00",
+      "home": "ヴィッセル神戸",
+      "away": "清水エスパルス",
+      "stadium": "ノエビアスタジアム神戸",
+      "url": "https://www.jleague.jp/match/j1/2027/040703/",
+      "checkedAt": "2026-12-11T14:40:26.518Z",
+      "note": ""
     },
     {
       "officialId": "2027040901",
       "date": "2027-04-09",
       "round": 29,
       "state": "ticket",
-      "time": "未定",
+      "time": "19:00",
       "home": "セレッソ大阪",
       "away": "アビスパ福岡",
       "stadium": "YANMAR HANASAKA STADIUM",
       "url": "https://www.jleague.jp/match/j1/2027/040901/",
-      "checkedAt": "2026-12-11T00:07:22.940Z",
+      "checkedAt": "2026-12-11T14:40:27.841Z",
       "note": ""
-    },
-    {
-      "officialId": "2027041001",
-      "date": "2027-04-10",
-      "round": 29,
-      "state": "ticket",
-      "time": "未定",
-      "home": "浦和レッズ",
-      "away": "柏レイソル",
-      "stadium": "埼玉スタジアム２００２",
-      "url": "https://www.jleague.jp/match/j1/2027/041001/",
-      "checkedAt": "2026-12-11T00:07:23.803Z",
-      "note": "※４／１０（土）　ｏｒ　４／１１（日）"
-    },
-    {
-      "officialId": "2027041002",
-      "date": "2027-04-10",
-      "round": 29,
-      "state": "ticket",
-      "time": "未定",
-      "home": "ジェフユナイテッド千葉",
-      "away": "京都サンガF.C.",
-      "stadium": "フクダ電子アリーナ",
-      "url": "https://www.jleague.jp/match/j1/2027/041002/",
-      "checkedAt": "2026-12-11T00:07:24.869Z",
-      "note": "※４／１０（土）　ｏｒ　４／１１（日）"
-    },
-    {
-      "officialId": "2027041003",
-      "date": "2027-04-10",
-      "round": 29,
-      "state": "ticket",
-      "time": "未定",
-      "home": "ＦＣ東京",
-      "away": "ファジアーノ岡山",
-      "stadium": "味の素スタジアム",
-      "url": "https://www.jleague.jp/match/j1/2027/041003/",
-      "checkedAt": "2026-12-11T00:07:26.195Z",
-      "note": "※４／１０（土）　ｏｒ　４／１１（日）"
-    },
-    {
-      "officialId": "2027041004",
-      "date": "2027-04-10",
-      "round": 29,
-      "state": "ticket",
-      "time": "未定",
-      "home": "東京ヴェルディ",
-      "away": "ガンバ大阪",
-      "stadium": "味の素スタジアム",
-      "url": "https://www.jleague.jp/match/j1/2027/041004/",
-      "checkedAt": "2026-12-11T00:07:27.086Z",
-      "note": "※４／１０（土）　ｏｒ　４／１１（日）"
-    },
-    {
-      "officialId": "2027041005",
-      "date": "2027-04-10",
-      "round": 29,
-      "state": "ticket",
-      "time": "未定",
-      "home": "ＦＣ町田ゼルビア",
-      "away": "ヴィッセル神戸",
-      "stadium": "町田ＧＩＯＮスタジアム",
-      "url": "https://www.jleague.jp/match/j1/2027/041005/",
-      "checkedAt": "2026-12-11T00:07:28.062Z",
-      "note": "※４／１０（土）　ｏｒ　４／１１（日）"
-    },
-    {
-      "officialId": "2027041006",
-      "date": "2027-04-10",
-      "round": 29,
-      "state": "ticket",
-      "time": "未定",
-      "home": "川崎フロンターレ",
-      "away": "Ｖ・ファーレン長崎",
-      "stadium": "Ｕｖａｎｃｅとどろきスタジアム　ｂｙ　Ｆｕｊｉｔｓｕ",
-      "url": "https://www.jleague.jp/match/j1/2027/041006/",
-      "checkedAt": "2026-12-11T00:07:28.962Z",
-      "note": "※４／１０（土）　ｏｒ　４／１１（日）"
     },
     {
       "officialId": "2027041007",
       "date": "2027-04-10",
       "round": 29,
       "state": "ticket",
-      "time": "未定",
+      "time": "14:00",
       "home": "横浜Ｆ・マリノス",
       "away": "サンフレッチェ広島",
       "stadium": "日産スタジアム",
       "url": "https://www.jleague.jp/match/j1/2027/041007/",
-      "checkedAt": "2026-12-11T00:07:29.858Z",
-      "note": "※４／１０（土）　ｏｒ　４／１１（日）"
-    },
-    {
-      "officialId": "2027041008",
-      "date": "2027-04-10",
-      "round": 29,
-      "state": "ticket",
-      "time": "未定",
-      "home": "清水エスパルス",
-      "away": "水戸ホーリーホック",
-      "stadium": "ＩＡＩスタジアム日本平",
-      "url": "https://www.jleague.jp/match/j1/2027/041008/",
-      "checkedAt": "2026-12-11T00:07:30.882Z",
-      "note": "※４／１０（土）　ｏｒ　４／１１（日）"
+      "checkedAt": "2026-12-11T14:40:28.899Z",
+      "note": " "
     },
     {
       "officialId": "2027041009",
       "date": "2027-04-10",
       "round": 29,
       "state": "ticket",
-      "time": "未定",
+      "time": "14:00",
       "home": "名古屋グランパス",
       "away": "鹿島アントラーズ",
-      "stadium": "未定",
+      "stadium": "豊田スタジアム",
       "url": "https://www.jleague.jp/match/j1/2027/041009/",
-      "checkedAt": "2026-12-11T00:07:31.758Z",
-      "note": "※４／１０（土）　ｏｒ　４／１１（日）"
+      "checkedAt": "2026-12-11T14:40:30.219Z",
+      "note": " "
+    },
+    {
+      "officialId": "2027041004",
+      "date": "2027-04-10",
+      "round": 29,
+      "state": "ticket",
+      "time": "15:00",
+      "home": "東京ヴェルディ",
+      "away": "ガンバ大阪",
+      "stadium": "味の素スタジアム",
+      "url": "https://www.jleague.jp/match/j1/2027/041004/",
+      "checkedAt": "2026-12-11T14:40:31.796Z",
+      "note": " "
+    },
+    {
+      "officialId": "2027041006",
+      "date": "2027-04-10",
+      "round": 29,
+      "state": "ticket",
+      "time": "15:00",
+      "home": "川崎フロンターレ",
+      "away": "Ｖ・ファーレン長崎",
+      "stadium": "Ｕｖａｎｃｅとどろきスタジアム　ｂｙ　Ｆｕｊｉｔｓｕ",
+      "url": "https://www.jleague.jp/match/j1/2027/041006/",
+      "checkedAt": "2026-12-11T14:40:32.921Z",
+      "note": " "
+    },
+    {
+      "officialId": "2027041002",
+      "date": "2027-04-10",
+      "round": 29,
+      "state": "ticket",
+      "time": "16:00",
+      "home": "ジェフユナイテッド千葉",
+      "away": "京都サンガF.C.",
+      "stadium": "フクダ電子アリーナ",
+      "url": "https://www.jleague.jp/match/j1/2027/041002/",
+      "checkedAt": "2026-12-11T14:40:33.855Z",
+      "note": " "
+    },
+    {
+      "officialId": "2027041005",
+      "date": "2027-04-10",
+      "round": 29,
+      "state": "ticket",
+      "time": "16:00",
+      "home": "ＦＣ町田ゼルビア",
+      "away": "ヴィッセル神戸",
+      "stadium": "町田ＧＩＯＮスタジアム",
+      "url": "https://www.jleague.jp/match/j1/2027/041005/",
+      "checkedAt": "2026-12-11T14:40:34.758Z",
+      "note": " ※４／１０（土）　ｏｒ　４／１１（日）　※１２／１７（木）に実施予定のＡＣＬ　Ｔｗｏノックアウトステージ抽選会（ドロー）後に決定します"
+    },
+    {
+      "officialId": "2027041101",
+      "date": "2027-04-11",
+      "round": 29,
+      "state": "ticket",
+      "time": "14:00",
+      "home": "浦和レッズ",
+      "away": "柏レイソル",
+      "stadium": "埼玉スタジアム２００２",
+      "url": "https://www.jleague.jp/match/j1/2027/041101/",
+      "checkedAt": "2026-12-11T14:40:36.104Z",
+      "note": ""
+    },
+    {
+      "officialId": "2027041102",
+      "date": "2027-04-11",
+      "round": 29,
+      "state": "ticket",
+      "time": "14:00",
+      "home": "清水エスパルス",
+      "away": "水戸ホーリーホック",
+      "stadium": "ＩＡＩスタジアム日本平",
+      "url": "https://www.jleague.jp/match/j1/2027/041102/",
+      "checkedAt": "2026-12-11T14:40:36.993Z",
+      "note": ""
+    },
+    {
+      "officialId": "2027041103",
+      "date": "2027-04-11",
+      "round": 29,
+      "state": "ticket",
+      "time": "15:00",
+      "home": "ＦＣ東京",
+      "away": "ファジアーノ岡山",
+      "stadium": "味の素スタジアム",
+      "url": "https://www.jleague.jp/match/j1/2027/041103/",
+      "checkedAt": "2026-12-11T14:40:38.451Z",
+      "note": ""
     },
     {
       "officialId": "2027041401",
@@ -3789,7 +3795,7 @@
       "away": "ヴィッセル神戸",
       "stadium": "サンガスタジアム by ＫＹＯＣＥＲＡ",
       "url": "https://www.jleague.jp/match/j1/2027/041401/",
-      "checkedAt": "2026-12-11T00:07:33.092Z",
+      "checkedAt": "2026-12-11T14:40:39.789Z",
       "note": ""
     },
     {
@@ -3797,337 +3803,272 @@
       "date": "2027-04-16",
       "round": 30,
       "state": "ticket",
-      "time": "未定",
+      "time": "19:00",
       "home": "サンフレッチェ広島",
       "away": "ＦＣ東京",
       "stadium": "エディオンピースウイング広島",
       "url": "https://www.jleague.jp/match/j1/2027/041601/",
-      "checkedAt": "2026-12-11T00:07:33.974Z",
+      "checkedAt": "2026-12-11T14:40:41.166Z",
       "note": ""
-    },
-    {
-      "officialId": "2027041701",
-      "date": "2027-04-17",
-      "round": 30,
-      "state": "ticket",
-      "time": "未定",
-      "home": "水戸ホーリーホック",
-      "away": "京都サンガF.C.",
-      "stadium": "水戸信用金庫スタジアム",
-      "url": "https://www.jleague.jp/match/j1/2027/041701/",
-      "checkedAt": "2026-12-11T00:07:34.941Z",
-      "note": "※４／１７（土）　ｏｒ　４／１８（日）"
-    },
-    {
-      "officialId": "2027041702",
-      "date": "2027-04-17",
-      "round": 30,
-      "state": "ticket",
-      "time": "未定",
-      "home": "川崎フロンターレ",
-      "away": "東京ヴェルディ",
-      "stadium": "Ｕｖａｎｃｅとどろきスタジアム　ｂｙ　Ｆｕｊｉｔｓｕ",
-      "url": "https://www.jleague.jp/match/j1/2027/041702/",
-      "checkedAt": "2026-12-11T00:07:36.462Z",
-      "note": "※４／１７（土）　ｏｒ　４／１８（日）"
     },
     {
       "officialId": "2027041703",
       "date": "2027-04-17",
       "round": 30,
       "state": "ticket",
-      "time": "未定",
+      "time": "14:00",
       "home": "横浜Ｆ・マリノス",
       "away": "柏レイソル",
       "stadium": "日産スタジアム",
       "url": "https://www.jleague.jp/match/j1/2027/041703/",
-      "checkedAt": "2026-12-11T00:07:37.323Z",
-      "note": "※４／１７（土）　ｏｒ　４／１８（日）"
-    },
-    {
-      "officialId": "2027041704",
-      "date": "2027-04-17",
-      "round": 30,
-      "state": "ticket",
-      "time": "未定",
-      "home": "清水エスパルス",
-      "away": "名古屋グランパス",
-      "stadium": "ＩＡＩスタジアム日本平",
-      "url": "https://www.jleague.jp/match/j1/2027/041704/",
-      "checkedAt": "2026-12-11T00:07:38.242Z",
-      "note": "※４／１７（土）　ｏｒ　４／１８（日）"
-    },
-    {
-      "officialId": "2027041705",
-      "date": "2027-04-17",
-      "round": 30,
-      "state": "ticket",
-      "time": "未定",
-      "home": "ガンバ大阪",
-      "away": "ジェフユナイテッド千葉",
-      "stadium": "パナソニック スタジアム 吹田",
-      "url": "https://www.jleague.jp/match/j1/2027/041705/",
-      "checkedAt": "2026-12-11T00:07:39.200Z",
-      "note": "※４／１７（土）　ｏｒ　４／１８（日）"
-    },
-    {
-      "officialId": "2027041706",
-      "date": "2027-04-17",
-      "round": 30,
-      "state": "ticket",
-      "time": "未定",
-      "home": "セレッソ大阪",
-      "away": "鹿島アントラーズ",
-      "stadium": "YANMAR HANASAKA STADIUM",
-      "url": "https://www.jleague.jp/match/j1/2027/041706/",
-      "checkedAt": "2026-12-11T00:07:40.094Z",
-      "note": "※４／１７（土）　ｏｒ　４／１８（日）"
-    },
-    {
-      "officialId": "2027041707",
-      "date": "2027-04-17",
-      "round": 30,
-      "state": "ticket",
-      "time": "未定",
-      "home": "ファジアーノ岡山",
-      "away": "浦和レッズ",
-      "stadium": "ＪＦＥ晴れの国スタジアム",
-      "url": "https://www.jleague.jp/match/j1/2027/041707/",
-      "checkedAt": "2026-12-11T00:07:40.999Z",
-      "note": "※４／１７（土）　ｏｒ　４／１８（日）"
+      "checkedAt": "2026-12-11T14:40:42.922Z",
+      "note": " "
     },
     {
       "officialId": "2027041708",
       "date": "2027-04-17",
       "round": 30,
       "state": "ticket",
-      "time": "未定",
+      "time": "14:00",
       "home": "アビスパ福岡",
       "away": "ＦＣ町田ゼルビア",
       "stadium": "ベスト電器スタジアム",
       "url": "https://www.jleague.jp/match/j1/2027/041708/",
-      "checkedAt": "2026-12-11T00:07:41.922Z",
-      "note": "※４／１７（土）　ｏｒ　４／１８（日）"
+      "checkedAt": "2026-12-11T14:40:43.775Z",
+      "note": " "
+    },
+    {
+      "officialId": "2027041706",
+      "date": "2027-04-17",
+      "round": 30,
+      "state": "ticket",
+      "time": "15:00",
+      "home": "セレッソ大阪",
+      "away": "鹿島アントラーズ",
+      "stadium": "YANMAR HANASAKA STADIUM",
+      "url": "https://www.jleague.jp/match/j1/2027/041706/",
+      "checkedAt": "2026-12-11T14:40:44.751Z",
+      "note": " "
+    },
+    {
+      "officialId": "2027041707",
+      "date": "2027-04-17",
+      "round": 30,
+      "state": "ticket",
+      "time": "15:00",
+      "home": "ファジアーノ岡山",
+      "away": "浦和レッズ",
+      "stadium": "ＪＦＥ晴れの国スタジアム",
+      "url": "https://www.jleague.jp/match/j1/2027/041707/",
+      "checkedAt": "2026-12-11T14:40:45.585Z",
+      "note": " "
     },
     {
       "officialId": "2027041709",
       "date": "2027-04-17",
       "round": 30,
       "state": "ticket",
-      "time": "未定",
+      "time": "15:00",
       "home": "Ｖ・ファーレン長崎",
       "away": "ヴィッセル神戸",
       "stadium": "PEACE STADIUM Connected by SoftBank",
       "url": "https://www.jleague.jp/match/j1/2027/041709/",
-      "checkedAt": "2026-12-11T00:07:42.830Z",
-      "note": "※４／１７（土）　ｏｒ　４／１８（日）"
+      "checkedAt": "2026-12-11T14:40:46.497Z",
+      "note": " "
     },
     {
-      "officialId": "2027042401",
-      "date": "2027-04-24",
-      "round": 31,
+      "officialId": "2027041701",
+      "date": "2027-04-17",
+      "round": 30,
       "state": "ticket",
-      "time": "未定",
-      "home": "鹿島アントラーズ",
+      "time": "16:00",
+      "home": "水戸ホーリーホック",
       "away": "京都サンガF.C.",
-      "stadium": "メルカリスタジアム",
-      "url": "https://www.jleague.jp/match/j1/2027/042401/",
-      "checkedAt": "2026-12-11T00:07:43.744Z",
-      "note": "※４／２４（土）　ｏｒ　４／２５（日）　※ＡＣＬ　Ｅｌｉｔｅ出場クラブがＡＣＬ　Ｅｌｉｔｅ準々決勝進出の場合は４／１（木）　もしくは４／７（水）に開催する可能性があります。"
+      "stadium": "水戸信用金庫スタジアム",
+      "url": "https://www.jleague.jp/match/j1/2027/041701/",
+      "checkedAt": "2026-12-11T14:40:47.410Z",
+      "note": " "
     },
     {
-      "officialId": "2027042402",
-      "date": "2027-04-24",
-      "round": 31,
+      "officialId": "2027041702",
+      "date": "2027-04-17",
+      "round": 30,
       "state": "ticket",
-      "time": "未定",
-      "home": "浦和レッズ",
-      "away": "水戸ホーリーホック",
-      "stadium": "埼玉スタジアム２００２",
-      "url": "https://www.jleague.jp/match/j1/2027/042402/",
-      "checkedAt": "2026-12-11T00:07:44.593Z",
-      "note": "※４／２４（土）　ｏｒ　４／２５（日）"
+      "time": "17:00",
+      "home": "川崎フロンターレ",
+      "away": "東京ヴェルディ",
+      "stadium": "Ｕｖａｎｃｅとどろきスタジアム　ｂｙ　Ｆｕｊｉｔｓｕ",
+      "url": "https://www.jleague.jp/match/j1/2027/041702/",
+      "checkedAt": "2026-12-11T14:40:48.528Z",
+      "note": " "
     },
     {
-      "officialId": "2027042403",
-      "date": "2027-04-24",
-      "round": 31,
+      "officialId": "2027041801",
+      "date": "2027-04-18",
+      "round": 30,
       "state": "ticket",
-      "time": "未定",
-      "home": "柏レイソル",
-      "away": "ガンバ大阪",
-      "stadium": "三協フロンテア柏スタジアム",
-      "url": "https://www.jleague.jp/match/j1/2027/042403/",
-      "checkedAt": "2026-12-11T00:07:45.572Z",
-      "note": "※４／２４（土）　ｏｒ　４／２５（日）　※ＡＣＬ　Ｅｌｉｔｅ出場クラブがＡＣＬ　Ｅｌｉｔｅ準々決勝進出の場合は４／１（木）　もしくは４／７（水）に開催する可能性があります。"
+      "time": "14:00",
+      "home": "清水エスパルス",
+      "away": "名古屋グランパス",
+      "stadium": "ＩＡＩスタジアム日本平",
+      "url": "https://www.jleague.jp/match/j1/2027/041801/",
+      "checkedAt": "2026-12-11T14:40:49.379Z",
+      "note": ""
     },
     {
-      "officialId": "2027042404",
-      "date": "2027-04-24",
-      "round": 31,
+      "officialId": "2027041802",
+      "date": "2027-04-18",
+      "round": 30,
       "state": "ticket",
-      "time": "未定",
-      "home": "ＦＣ東京",
-      "away": "横浜Ｆ・マリノス",
-      "stadium": "味の素スタジアム",
-      "url": "https://www.jleague.jp/match/j1/2027/042404/",
-      "checkedAt": "2026-12-11T00:07:46.456Z",
-      "note": "※４／２４（土）　ｏｒ　４／２５（日）"
-    },
-    {
-      "officialId": "2027042405",
-      "date": "2027-04-24",
-      "round": 31,
-      "state": "ticket",
-      "time": "未定",
-      "home": "東京ヴェルディ",
-      "away": "清水エスパルス",
-      "stadium": "味の素スタジアム",
-      "url": "https://www.jleague.jp/match/j1/2027/042405/",
-      "checkedAt": "2026-12-11T00:07:47.746Z",
-      "note": "※４／２４（土）　ｏｒ　４／２５（日）"
-    },
-    {
-      "officialId": "2027042406",
-      "date": "2027-04-24",
-      "round": 31,
-      "state": "ticket",
-      "time": "未定",
-      "home": "名古屋グランパス",
-      "away": "川崎フロンターレ",
-      "stadium": "未定",
-      "url": "https://www.jleague.jp/match/j1/2027/042406/",
-      "checkedAt": "2026-12-11T00:07:48.621Z",
-      "note": "※４／２４（土）　ｏｒ　４／２５（日）"
-    },
-    {
-      "officialId": "2027042407",
-      "date": "2027-04-24",
-      "round": 31,
-      "state": "ticket",
-      "time": "未定",
-      "home": "ヴィッセル神戸",
-      "away": "アビスパ福岡",
-      "stadium": "ノエビアスタジアム神戸",
-      "url": "https://www.jleague.jp/match/j1/2027/042407/",
-      "checkedAt": "2026-12-11T00:07:49.485Z",
-      "note": "※４／２４（土）　ｏｒ　４／２５（日）　※ＡＣＬ　Ｅｌｉｔｅ出場クラブがＡＣＬ　Ｅｌｉｔｅ準々決勝進出の場合は４／１（木）　もしくは４／７（水）に開催する可能性があります。"
+      "time": "15:00",
+      "home": "ガンバ大阪",
+      "away": "ジェフユナイテッド千葉",
+      "stadium": "パナソニック スタジアム 吹田",
+      "url": "https://www.jleague.jp/match/j1/2027/041802/",
+      "checkedAt": "2026-12-11T14:40:51.154Z",
+      "note": ""
     },
     {
       "officialId": "2027042408",
       "date": "2027-04-24",
       "round": 31,
       "state": "ticket",
-      "time": "未定",
+      "time": "12:55",
       "home": "ファジアーノ岡山",
       "away": "セレッソ大阪",
       "stadium": "ＪＦＥ晴れの国スタジアム",
       "url": "https://www.jleague.jp/match/j1/2027/042408/",
-      "checkedAt": "2026-12-11T00:07:50.360Z",
-      "note": "※４／２４（土）　ｏｒ　４／２５（日）"
+      "checkedAt": "2026-12-11T14:40:52.567Z",
+      "note": " "
     },
     {
-      "officialId": "2027042409",
+      "officialId": "2027042402",
       "date": "2027-04-24",
       "round": 31,
       "state": "ticket",
-      "time": "未定",
-      "home": "サンフレッチェ広島",
-      "away": "ＦＣ町田ゼルビア",
-      "stadium": "エディオンピースウイング広島",
-      "url": "https://www.jleague.jp/match/j1/2027/042409/",
-      "checkedAt": "2026-12-11T00:07:51.570Z",
-      "note": "※４／２４（土）　ｏｒ　４／２５（日）"
+      "time": "14:00",
+      "home": "浦和レッズ",
+      "away": "水戸ホーリーホック",
+      "stadium": "埼玉スタジアム２００２",
+      "url": "https://www.jleague.jp/match/j1/2027/042402/",
+      "checkedAt": "2026-12-11T14:40:53.964Z",
+      "note": " "
+    },
+    {
+      "officialId": "2027042405",
+      "date": "2027-04-24",
+      "round": 31,
+      "state": "ticket",
+      "time": "14:00",
+      "home": "東京ヴェルディ",
+      "away": "清水エスパルス",
+      "stadium": "味の素スタジアム",
+      "url": "https://www.jleague.jp/match/j1/2027/042405/",
+      "checkedAt": "2026-12-11T14:40:54.867Z",
+      "note": " "
     },
     {
       "officialId": "2027042410",
       "date": "2027-04-24",
       "round": 31,
       "state": "ticket",
-      "time": "未定",
+      "time": "14:00",
       "home": "Ｖ・ファーレン長崎",
       "away": "ジェフユナイテッド千葉",
       "stadium": "PEACE STADIUM Connected by SoftBank",
       "url": "https://www.jleague.jp/match/j1/2027/042410/",
-      "checkedAt": "2026-12-11T00:07:52.472Z",
-      "note": "※４／２４（土）　ｏｒ　４／２５（日）"
+      "checkedAt": "2026-12-11T14:40:55.737Z",
+      "note": " "
     },
     {
-      "officialId": "2027042901",
-      "date": "2027-04-29",
-      "round": 32,
+      "officialId": "2027042401",
+      "date": "2027-04-24",
+      "round": 31,
       "state": "ticket",
-      "time": "未定",
+      "time": "15:00",
       "home": "鹿島アントラーズ",
-      "away": "ヴィッセル神戸",
+      "away": "京都サンガF.C.",
       "stadium": "メルカリスタジアム",
-      "url": "https://www.jleague.jp/match/j1/2027/042901/",
-      "checkedAt": "2026-12-11T00:07:53.386Z",
-      "note": "※ＡＣＬ　Ｅｌｉｔｅ出場クラブがＡＣＬ　Ｅｌｉｔｅ準々決勝進出の場合は５／１９（水）に開催する可能性があります。"
+      "url": "https://www.jleague.jp/match/j1/2027/042401/",
+      "checkedAt": "2026-12-11T14:40:56.813Z",
+      "note": " ※ＡＣＬ　Ｅｌｉｔｅ出場クラブがＡＣＬ　Ｅｌｉｔｅ準々決勝に進出した場合は４／１（木）１９：００に開催します"
     },
     {
-      "officialId": "2027042902",
-      "date": "2027-04-29",
-      "round": 32,
+      "officialId": "2027042406",
+      "date": "2027-04-24",
+      "round": 31,
       "state": "ticket",
-      "time": "未定",
-      "home": "浦和レッズ",
+      "time": "15:00",
+      "home": "名古屋グランパス",
+      "away": "川崎フロンターレ",
+      "stadium": "パロマ瑞穂スタジアム",
+      "url": "https://www.jleague.jp/match/j1/2027/042406/",
+      "checkedAt": "2026-12-11T14:40:57.698Z",
+      "note": " "
+    },
+    {
+      "officialId": "2027042407",
+      "date": "2027-04-24",
+      "round": 31,
+      "state": "ticket",
+      "time": "15:00",
+      "home": "ヴィッセル神戸",
+      "away": "アビスパ福岡",
+      "stadium": "ノエビアスタジアム神戸",
+      "url": "https://www.jleague.jp/match/j1/2027/042407/",
+      "checkedAt": "2026-12-11T14:40:58.579Z",
+      "note": " ※ＡＣＬ　Ｅｌｉｔｅ出場クラブがＡＣＬ　Ｅｌｉｔｅ準々決勝に進出した場合は４／１（木）１９：００に開催します"
+    },
+    {
+      "officialId": "2027042501",
+      "date": "2027-04-25",
+      "round": 31,
+      "state": "ticket",
+      "time": "14:00",
+      "home": "サンフレッチェ広島",
       "away": "ＦＣ町田ゼルビア",
-      "stadium": "埼玉スタジアム２００２",
-      "url": "https://www.jleague.jp/match/j1/2027/042902/",
-      "checkedAt": "2026-12-11T00:07:54.345Z",
+      "stadium": "エディオンピースウイング広島",
+      "url": "https://www.jleague.jp/match/j1/2027/042501/",
+      "checkedAt": "2026-12-11T14:41:00.352Z",
       "note": ""
     },
     {
-      "officialId": "2027042903",
-      "date": "2027-04-29",
-      "round": 32,
+      "officialId": "2027042502",
+      "date": "2027-04-25",
+      "round": 31,
       "state": "ticket",
-      "time": "未定",
-      "home": "ジェフユナイテッド千葉",
-      "away": "サンフレッチェ広島",
-      "stadium": "フクダ電子アリーナ",
-      "url": "https://www.jleague.jp/match/j1/2027/042903/",
-      "checkedAt": "2026-12-11T00:07:55.235Z",
+      "time": "15:00",
+      "home": "ＦＣ東京",
+      "away": "横浜Ｆ・マリノス",
+      "stadium": "味の素スタジアム",
+      "url": "https://www.jleague.jp/match/j1/2027/042502/",
+      "checkedAt": "2026-12-11T14:41:01.185Z",
       "note": ""
     },
     {
-      "officialId": "2027042904",
-      "date": "2027-04-29",
-      "round": 32,
+      "officialId": "2027042503",
+      "date": "2027-04-25",
+      "round": 31,
       "state": "ticket",
-      "time": "未定",
+      "time": "17:00",
       "home": "柏レイソル",
-      "away": "ＦＣ東京",
+      "away": "ガンバ大阪",
       "stadium": "三協フロンテア柏スタジアム",
-      "url": "https://www.jleague.jp/match/j1/2027/042904/",
-      "checkedAt": "2026-12-11T00:07:56.106Z",
-      "note": "※ＡＣＬ　Ｅｌｉｔｅ出場クラブがＡＣＬ　Ｅｌｉｔｅ準々決勝進出の場合は５／１９（水）に開催する可能性があります。"
-    },
-    {
-      "officialId": "2027042905",
-      "date": "2027-04-29",
-      "round": 32,
-      "state": "ticket",
-      "time": "未定",
-      "home": "川崎フロンターレ",
-      "away": "水戸ホーリーホック",
-      "stadium": "Ｕｖａｎｃｅとどろきスタジアム　ｂｙ　Ｆｕｊｉｔｓｕ",
-      "url": "https://www.jleague.jp/match/j1/2027/042905/",
-      "checkedAt": "2026-12-11T00:07:57.212Z",
-      "note": ""
+      "url": "https://www.jleague.jp/match/j1/2027/042503/",
+      "checkedAt": "2026-12-11T14:41:02.693Z",
+      "note": "※ＡＣＬ　Ｅｌｉｔｅ出場クラブがＡＣＬ　Ｅｌｉｔｅ準々決勝に進出した場合は４／１４（水）１９：００に開催します"
     },
     {
       "officialId": "2027042906",
       "date": "2027-04-29",
       "round": 32,
       "state": "ticket",
-      "time": "未定",
+      "time": "13:00",
       "home": "横浜Ｆ・マリノス",
       "away": "名古屋グランパス",
       "stadium": "日産スタジアム",
       "url": "https://www.jleague.jp/match/j1/2027/042906/",
-      "checkedAt": "2026-12-11T00:07:58.247Z",
+      "checkedAt": "2026-12-11T14:41:03.666Z",
       "note": ""
     },
     {
@@ -4135,38 +4076,25 @@
       "date": "2027-04-29",
       "round": 32,
       "state": "ticket",
-      "time": "未定",
+      "time": "13:00",
       "home": "清水エスパルス",
       "away": "ファジアーノ岡山",
       "stadium": "ＩＡＩスタジアム日本平",
       "url": "https://www.jleague.jp/match/j1/2027/042907/",
-      "checkedAt": "2026-12-11T00:07:59.370Z",
+      "checkedAt": "2026-12-11T14:41:04.560Z",
       "note": ""
     },
     {
-      "officialId": "2027042908",
+      "officialId": "2027042902",
       "date": "2027-04-29",
       "round": 32,
       "state": "ticket",
-      "time": "未定",
-      "home": "京都サンガF.C.",
-      "away": "ガンバ大阪",
-      "stadium": "サンガスタジアム by ＫＹＯＣＥＲＡ",
-      "url": "https://www.jleague.jp/match/j1/2027/042908/",
-      "checkedAt": "2026-12-11T00:08:00.454Z",
-      "note": "※ＡＣＬ　Ｅｌｉｔｅ出場クラブがＡＣＬ　Ｅｌｉｔｅ準々決勝進出の場合は５／１９（水）に開催する可能性があります。"
-    },
-    {
-      "officialId": "2027042909",
-      "date": "2027-04-29",
-      "round": 32,
-      "state": "ticket",
-      "time": "未定",
-      "home": "セレッソ大阪",
-      "away": "Ｖ・ファーレン長崎",
-      "stadium": "YANMAR HANASAKA STADIUM",
-      "url": "https://www.jleague.jp/match/j1/2027/042909/",
-      "checkedAt": "2026-12-11T00:08:01.540Z",
+      "time": "14:00",
+      "home": "浦和レッズ",
+      "away": "ＦＣ町田ゼルビア",
+      "stadium": "埼玉スタジアム２００２",
+      "url": "https://www.jleague.jp/match/j1/2027/042902/",
+      "checkedAt": "2026-12-11T14:41:05.465Z",
       "note": ""
     },
     {
@@ -4174,143 +4102,299 @@
       "date": "2027-04-29",
       "round": 32,
       "state": "ticket",
-      "time": "未定",
+      "time": "14:00",
       "home": "アビスパ福岡",
       "away": "東京ヴェルディ",
       "stadium": "ベスト電器スタジアム",
       "url": "https://www.jleague.jp/match/j1/2027/042910/",
-      "checkedAt": "2026-12-11T00:08:02.738Z",
+      "checkedAt": "2026-12-11T14:41:06.788Z",
       "note": ""
     },
     {
-      "officialId": "2027050301",
-      "date": "2027-05-03",
-      "round": 33,
+      "officialId": "2027042901",
+      "date": "2027-04-29",
+      "round": 32,
       "state": "ticket",
-      "time": "未定",
-      "home": "水戸ホーリーホック",
-      "away": "アビスパ福岡",
-      "stadium": "水戸信用金庫スタジアム",
-      "url": "https://www.jleague.jp/match/j1/2027/050301/",
-      "checkedAt": "2026-12-11T00:08:03.909Z",
-      "note": "※５／３（月・祝）　ｏｒ　５／４（火・祝）"
+      "time": "15:00",
+      "home": "鹿島アントラーズ",
+      "away": "ヴィッセル神戸",
+      "stadium": "メルカリスタジアム",
+      "url": "https://www.jleague.jp/match/j1/2027/042901/",
+      "checkedAt": "2026-12-11T14:41:07.633Z",
+      "note": " ※ＡＣＬ　Ｅｌｉｔｅ出場クラブがＡＣＬ　Ｅｌｉｔｅ準々決勝に進出した場合は５／１９（水）１９：００に開催します"
+    },
+    {
+      "officialId": "2027042909",
+      "date": "2027-04-29",
+      "round": 32,
+      "state": "ticket",
+      "time": "15:00",
+      "home": "セレッソ大阪",
+      "away": "Ｖ・ファーレン長崎",
+      "stadium": "YANMAR HANASAKA STADIUM",
+      "url": "https://www.jleague.jp/match/j1/2027/042909/",
+      "checkedAt": "2026-12-11T14:41:09.225Z",
+      "note": ""
+    },
+    {
+      "officialId": "2027042903",
+      "date": "2027-04-29",
+      "round": 32,
+      "state": "ticket",
+      "time": "16:00",
+      "home": "ジェフユナイテッド千葉",
+      "away": "サンフレッチェ広島",
+      "stadium": "フクダ電子アリーナ",
+      "url": "https://www.jleague.jp/match/j1/2027/042903/",
+      "checkedAt": "2026-12-11T14:41:10.542Z",
+      "note": ""
+    },
+    {
+      "officialId": "2027042905",
+      "date": "2027-04-29",
+      "round": 32,
+      "state": "ticket",
+      "time": "16:00",
+      "home": "川崎フロンターレ",
+      "away": "水戸ホーリーホック",
+      "stadium": "Ｕｖａｎｃｅとどろきスタジアム　ｂｙ　Ｆｕｊｉｔｓｕ",
+      "url": "https://www.jleague.jp/match/j1/2027/042905/",
+      "checkedAt": "2026-12-11T14:41:11.607Z",
+      "note": ""
+    },
+    {
+      "officialId": "2027042904",
+      "date": "2027-04-29",
+      "round": 32,
+      "state": "ticket",
+      "time": "17:00",
+      "home": "柏レイソル",
+      "away": "ＦＣ東京",
+      "stadium": "三協フロンテア柏スタジアム",
+      "url": "https://www.jleague.jp/match/j1/2027/042904/",
+      "checkedAt": "2026-12-11T14:41:12.548Z",
+      "note": " ※ＡＣＬ　Ｅｌｉｔｅ出場クラブがＡＣＬ　Ｅｌｉｔｅ準々決勝に進出した場合は５／１９（水）１９：００に開催します"
     },
     {
       "officialId": "2027050302",
       "date": "2027-05-03",
       "round": 33,
       "state": "ticket",
-      "time": "未定",
+      "time": "14:00",
       "home": "ＦＣ東京",
       "away": "清水エスパルス",
       "stadium": "味の素スタジアム",
       "url": "https://www.jleague.jp/match/j1/2027/050302/",
-      "checkedAt": "2026-12-11T00:08:04.998Z",
-      "note": "※５／３（月・祝）　ｏｒ　５／４（火・祝）"
-    },
-    {
-      "officialId": "2027050303",
-      "date": "2027-05-03",
-      "round": 33,
-      "state": "ticket",
-      "time": "未定",
-      "home": "東京ヴェルディ",
-      "away": "セレッソ大阪",
-      "stadium": "味の素スタジアム",
-      "url": "https://www.jleague.jp/match/j1/2027/050303/",
-      "checkedAt": "2026-12-11T00:08:05.871Z",
-      "note": "※５／３（月・祝）　ｏｒ　５／４（火・祝）"
-    },
-    {
-      "officialId": "2027050304",
-      "date": "2027-05-03",
-      "round": 33,
-      "state": "ticket",
-      "time": "未定",
-      "home": "ＦＣ町田ゼルビア",
-      "away": "京都サンガF.C.",
-      "stadium": "町田ＧＩＯＮスタジアム",
-      "url": "https://www.jleague.jp/match/j1/2027/050304/",
-      "checkedAt": "2026-12-11T00:08:06.802Z",
-      "note": "※５／３（月・祝）　ｏｒ　５／４（火・祝）　※ＡＣＬ　Ｅｌｉｔｅ出場クラブがＡＣＬ　Ｅｌｉｔｅ準々決勝進出の場合は５／５（水・祝）もしくは５／２６（水）に開催する可能性があります。"
+      "checkedAt": "2026-12-11T14:41:13.894Z",
+      "note": " "
     },
     {
       "officialId": "2027050305",
       "date": "2027-05-03",
       "round": 33,
       "state": "ticket",
-      "time": "未定",
+      "time": "14:00",
       "home": "名古屋グランパス",
       "away": "ジェフユナイテッド千葉",
-      "stadium": "未定",
+      "stadium": "豊田スタジアム",
       "url": "https://www.jleague.jp/match/j1/2027/050305/",
-      "checkedAt": "2026-12-11T00:08:07.769Z",
-      "note": "※５／３（月・祝）　ｏｒ　５／４（火・祝）"
+      "checkedAt": "2026-12-11T14:41:14.807Z",
+      "note": " "
     },
     {
-      "officialId": "2027050306",
+      "officialId": "2027050301",
       "date": "2027-05-03",
       "round": 33,
       "state": "ticket",
-      "time": "未定",
-      "home": "ガンバ大阪",
-      "away": "鹿島アントラーズ",
-      "stadium": "パナソニック スタジアム 吹田",
-      "url": "https://www.jleague.jp/match/j1/2027/050306/",
-      "checkedAt": "2026-12-11T00:08:08.647Z",
-      "note": "※５／３（月・祝）　ｏｒ　５／４（火・祝）　※ＡＣＬ　Ｅｌｉｔｅ出場クラブがＡＣＬ　Ｅｌｉｔｅ準々決勝進出の場合は５／５（水・祝）もしくは５／２６（水）に開催する可能性があります。"
+      "time": "15:00",
+      "home": "水戸ホーリーホック",
+      "away": "アビスパ福岡",
+      "stadium": "水戸信用金庫スタジアム",
+      "url": "https://www.jleague.jp/match/j1/2027/050301/",
+      "checkedAt": "2026-12-11T14:41:16.725Z",
+      "note": " "
     },
     {
-      "officialId": "2027050307",
-      "date": "2027-05-03",
+      "officialId": "2027050401",
+      "date": "2027-05-04",
       "round": 33,
       "state": "ticket",
-      "time": "未定",
-      "home": "ヴィッセル神戸",
-      "away": "柏レイソル",
-      "stadium": "ノエビアスタジアム神戸",
-      "url": "https://www.jleague.jp/match/j1/2027/050307/",
-      "checkedAt": "2026-12-11T00:08:09.512Z",
-      "note": "※５／３（月・祝）　ｏｒ　５／４（火・祝）　※ＡＣＬ　Ｅｌｉｔｅ出場クラブがＡＣＬ　Ｅｌｉｔｅ準々決勝進出の場合は５／５（水・祝）もしくは５／２６（水）に開催する可能性があります。"
-    },
-    {
-      "officialId": "2027050308",
-      "date": "2027-05-03",
-      "round": 33,
-      "state": "ticket",
-      "time": "未定",
-      "home": "ファジアーノ岡山",
-      "away": "川崎フロンターレ",
-      "stadium": "ＪＦＥ晴れの国スタジアム",
-      "url": "https://www.jleague.jp/match/j1/2027/050308/",
-      "checkedAt": "2026-12-11T00:08:10.865Z",
-      "note": "※５／３（月・祝）　ｏｒ　５／４（火・祝）"
-    },
-    {
-      "officialId": "2027050309",
-      "date": "2027-05-03",
-      "round": 33,
-      "state": "ticket",
-      "time": "未定",
-      "home": "サンフレッチェ広島",
-      "away": "浦和レッズ",
-      "stadium": "エディオンピースウイング広島",
-      "url": "https://www.jleague.jp/match/j1/2027/050309/",
-      "checkedAt": "2026-12-11T00:08:11.749Z",
-      "note": "※５／３（月・祝）　ｏｒ　５／４（火・祝）"
-    },
-    {
-      "officialId": "2027050310",
-      "date": "2027-05-03",
-      "round": 33,
-      "state": "ticket",
-      "time": "未定",
+      "time": "13:00",
       "home": "Ｖ・ファーレン長崎",
       "away": "横浜Ｆ・マリノス",
       "stadium": "PEACE STADIUM Connected by SoftBank",
-      "url": "https://www.jleague.jp/match/j1/2027/050310/",
-      "checkedAt": "2026-12-11T00:08:13.075Z",
-      "note": "※５／３（月・祝）　ｏｒ　５／４（火・祝）"
+      "url": "https://www.jleague.jp/match/j1/2027/050401/",
+      "checkedAt": "2026-12-11T14:41:17.734Z",
+      "note": ""
+    },
+    {
+      "officialId": "2027050402",
+      "date": "2027-05-04",
+      "round": 33,
+      "state": "ticket",
+      "time": "13:55",
+      "home": "ファジアーノ岡山",
+      "away": "川崎フロンターレ",
+      "stadium": "ＪＦＥ晴れの国スタジアム",
+      "url": "https://www.jleague.jp/match/j1/2027/050402/",
+      "checkedAt": "2026-12-11T14:41:18.613Z",
+      "note": ""
+    },
+    {
+      "officialId": "2027050403",
+      "date": "2027-05-04",
+      "round": 33,
+      "state": "ticket",
+      "time": "14:00",
+      "home": "サンフレッチェ広島",
+      "away": "浦和レッズ",
+      "stadium": "エディオンピースウイング広島",
+      "url": "https://www.jleague.jp/match/j1/2027/050403/",
+      "checkedAt": "2026-12-11T14:41:19.476Z",
+      "note": ""
+    },
+    {
+      "officialId": "2027050404",
+      "date": "2027-05-04",
+      "round": 33,
+      "state": "ticket",
+      "time": "15:00",
+      "home": "東京ヴェルディ",
+      "away": "セレッソ大阪",
+      "stadium": "味の素スタジアム",
+      "url": "https://www.jleague.jp/match/j1/2027/050404/",
+      "checkedAt": "2026-12-11T14:41:20.555Z",
+      "note": ""
+    },
+    {
+      "officialId": "2027050405",
+      "date": "2027-05-04",
+      "round": 33,
+      "state": "ticket",
+      "time": "15:00",
+      "home": "ヴィッセル神戸",
+      "away": "柏レイソル",
+      "stadium": "ノエビアスタジアム神戸",
+      "url": "https://www.jleague.jp/match/j1/2027/050405/",
+      "checkedAt": "2026-12-11T14:41:21.445Z",
+      "note": "※ＡＣＬ　Ｅｌｉｔｅ出場クラブがＡＣＬ　Ｅｌｉｔｅ準々決勝に進出した場合は５／２６（水）１９：００に開催します"
+    },
+    {
+      "officialId": "2027050502",
+      "date": "2027-05-05",
+      "round": 33,
+      "state": "ticket",
+      "time": "15:00",
+      "home": "ガンバ大阪",
+      "away": "鹿島アントラーズ",
+      "stadium": "パナソニック スタジアム 吹田",
+      "url": "https://www.jleague.jp/match/j1/2027/050502/",
+      "checkedAt": "2026-12-11T14:41:22.310Z",
+      "note": "※ルヴァンカップ決勝進出クラブの試合は５／２６（水）１９：００に開催します"
+    },
+    {
+      "officialId": "2027050909",
+      "date": "2027-05-09",
+      "round": 34,
+      "state": "ticket",
+      "time": "13:00",
+      "home": "サンフレッチェ広島",
+      "away": "Ｖ・ファーレン長崎",
+      "stadium": "エディオンピースウイング広島",
+      "url": "https://www.jleague.jp/match/j1/2027/050909/",
+      "checkedAt": "2026-12-11T14:41:23.184Z",
+      "note": ""
+    },
+    {
+      "officialId": "2027050906",
+      "date": "2027-05-09",
+      "round": 34,
+      "state": "ticket",
+      "time": "14:00",
+      "home": "ＦＣ東京",
+      "away": "東京ヴェルディ",
+      "stadium": "味の素スタジアム",
+      "url": "https://www.jleague.jp/match/j1/2027/050906/",
+      "checkedAt": "2026-12-11T14:41:24.504Z",
+      "note": " "
+    },
+    {
+      "officialId": "2027050907",
+      "date": "2027-05-09",
+      "round": 34,
+      "state": "ticket",
+      "time": "14:00",
+      "home": "横浜Ｆ・マリノス",
+      "away": "ガンバ大阪",
+      "stadium": "日産スタジアム",
+      "url": "https://www.jleague.jp/match/j1/2027/050907/",
+      "checkedAt": "2026-12-11T14:41:25.407Z",
+      "note": " "
+    },
+    {
+      "officialId": "2027050910",
+      "date": "2027-05-09",
+      "round": 34,
+      "state": "ticket",
+      "time": "14:00",
+      "home": "アビスパ福岡",
+      "away": "京都サンガF.C.",
+      "stadium": "ベスト電器スタジアム",
+      "url": "https://www.jleague.jp/match/j1/2027/050910/",
+      "checkedAt": "2026-12-11T14:41:26.281Z",
+      "note": " "
+    },
+    {
+      "officialId": "2027050902",
+      "date": "2027-05-09",
+      "round": 34,
+      "state": "ticket",
+      "time": "15:00",
+      "home": "水戸ホーリーホック",
+      "away": "ファジアーノ岡山",
+      "stadium": "水戸信用金庫スタジアム",
+      "url": "https://www.jleague.jp/match/j1/2027/050902/",
+      "checkedAt": "2026-12-11T14:41:27.162Z",
+      "note": " "
+    },
+    {
+      "officialId": "2027050903",
+      "date": "2027-05-09",
+      "round": 34,
+      "state": "ticket",
+      "time": "15:00",
+      "home": "浦和レッズ",
+      "away": "ヴィッセル神戸",
+      "stadium": "埼玉スタジアム２００２",
+      "url": "https://www.jleague.jp/match/j1/2027/050903/",
+      "checkedAt": "2026-12-11T14:41:28.826Z",
+      "note": " ※ルヴァンカップ決勝進出クラブの試合は５／１２（水）に開催します"
+    },
+    {
+      "officialId": "2027050908",
+      "date": "2027-05-09",
+      "round": 34,
+      "state": "ticket",
+      "time": "15:00",
+      "home": "セレッソ大阪",
+      "away": "名古屋グランパス",
+      "stadium": "YANMAR HANASAKA STADIUM",
+      "url": "https://www.jleague.jp/match/j1/2027/050908/",
+      "checkedAt": "2026-12-11T14:41:30.173Z",
+      "note": " "
+    },
+    {
+      "officialId": "2027050904",
+      "date": "2027-05-09",
+      "round": 34,
+      "state": "ticket",
+      "time": "16:00",
+      "home": "ジェフユナイテッド千葉",
+      "away": "清水エスパルス",
+      "stadium": "フクダ電子アリーナ",
+      "url": "https://www.jleague.jp/match/j1/2027/050904/",
+      "checkedAt": "2026-12-11T14:41:30.990Z",
+      "note": " "
     },
     {
       "officialId": "2027050901",
@@ -4322,164 +4406,73 @@
       "away": "川崎フロンターレ",
       "stadium": "メルカリスタジアム",
       "url": "https://www.jleague.jp/match/j1/2027/050901/",
-      "checkedAt": "2026-12-11T00:08:14.083Z",
-      "note": "※ルヴァンカップ決勝進出クラブの試合は４／２１（水）、５／１２（水）、５／１９（水）、　６／２（水）のいずれかに開催する可能性があります。"
-    },
-    {
-      "officialId": "2027050902",
-      "date": "2027-05-09",
-      "round": 34,
-      "state": "ticket",
-      "time": "未定",
-      "home": "水戸ホーリーホック",
-      "away": "ファジアーノ岡山",
-      "stadium": "水戸信用金庫スタジアム",
-      "url": "https://www.jleague.jp/match/j1/2027/050902/",
-      "checkedAt": "2026-12-11T00:08:14.983Z",
-      "note": "※ルヴァンカップ決勝進出クラブの試合は４／２１（水）、５／１２（水）、５／１９（水）、　６／２（水）のいずれかに開催する可能性があります。"
-    },
-    {
-      "officialId": "2027050903",
-      "date": "2027-05-09",
-      "round": 34,
-      "state": "ticket",
-      "time": "未定",
-      "home": "浦和レッズ",
-      "away": "ヴィッセル神戸",
-      "stadium": "埼玉スタジアム２００２",
-      "url": "https://www.jleague.jp/match/j1/2027/050903/",
-      "checkedAt": "2026-12-11T00:08:16.026Z",
-      "note": "※ルヴァンカップ決勝進出クラブの試合は４／２１（水）、５／１２（水）、５／１９（水）、　６／２（水）のいずれかに開催する可能性があります。"
-    },
-    {
-      "officialId": "2027050904",
-      "date": "2027-05-09",
-      "round": 34,
-      "state": "ticket",
-      "time": "未定",
-      "home": "ジェフユナイテッド千葉",
-      "away": "清水エスパルス",
-      "stadium": "フクダ電子アリーナ",
-      "url": "https://www.jleague.jp/match/j1/2027/050904/",
-      "checkedAt": "2026-12-11T00:08:16.903Z",
-      "note": "※ルヴァンカップ決勝進出クラブの試合は４／２１（水）、５／１２（水）、５／１９（水）、　６／２（水）のいずれかに開催する可能性があります。"
-    },
-    {
-      "officialId": "2027050905",
-      "date": "2027-05-09",
-      "round": 34,
-      "state": "ticket",
-      "time": "未定",
-      "home": "柏レイソル",
-      "away": "ＦＣ町田ゼルビア",
-      "stadium": "三協フロンテア柏スタジアム",
-      "url": "https://www.jleague.jp/match/j1/2027/050905/",
-      "checkedAt": "2026-12-11T00:08:18.148Z",
-      "note": "※ルヴァンカップ決勝進出クラブの試合は４／２１（水）、５／１２（水）、５／１９（水）、　６／２（水）のいずれかに開催する可能性があります。"
-    },
-    {
-      "officialId": "2027050906",
-      "date": "2027-05-09",
-      "round": 34,
-      "state": "ticket",
-      "time": "未定",
-      "home": "ＦＣ東京",
-      "away": "東京ヴェルディ",
-      "stadium": "味の素スタジアム",
-      "url": "https://www.jleague.jp/match/j1/2027/050906/",
-      "checkedAt": "2026-12-11T00:08:19.192Z",
-      "note": "※ルヴァンカップ決勝進出クラブの試合は４／２１（水）、５／１２（水）、５／１９（水）、　６／２（水）のいずれかに開催する可能性があります。"
-    },
-    {
-      "officialId": "2027050907",
-      "date": "2027-05-09",
-      "round": 34,
-      "state": "ticket",
-      "time": "未定",
-      "home": "横浜Ｆ・マリノス",
-      "away": "ガンバ大阪",
-      "stadium": "日産スタジアム",
-      "url": "https://www.jleague.jp/match/j1/2027/050907/",
-      "checkedAt": "2026-12-11T00:08:20.277Z",
-      "note": "※ルヴァンカップ決勝進出クラブの試合は４／２１（水）、５／１２（水）、５／１９（水）、　６／２（水）のいずれかに開催する可能性があります。"
-    },
-    {
-      "officialId": "2027050908",
-      "date": "2027-05-09",
-      "round": 34,
-      "state": "ticket",
-      "time": "未定",
-      "home": "セレッソ大阪",
-      "away": "名古屋グランパス",
-      "stadium": "YANMAR HANASAKA STADIUM",
-      "url": "https://www.jleague.jp/match/j1/2027/050908/",
-      "checkedAt": "2026-12-11T00:08:21.171Z",
-      "note": "※ルヴァンカップ決勝進出クラブの試合は４／２１（水）、５／１２（水）、５／１９（水）、　６／２（水）のいずれかに開催する可能性があります。"
-    },
-    {
-      "officialId": "2027050909",
-      "date": "2027-05-09",
-      "round": 34,
-      "state": "ticket",
-      "time": "未定",
-      "home": "サンフレッチェ広島",
-      "away": "Ｖ・ファーレン長崎",
-      "stadium": "エディオンピースウイング広島",
-      "url": "https://www.jleague.jp/match/j1/2027/050909/",
-      "checkedAt": "2026-12-11T00:08:22.839Z",
-      "note": "※ルヴァンカップ決勝進出クラブの試合は４／２１（水）、５／１２（水）、５／１９（水）、　６／２（水）のいずれかに開催する可能性があります。"
-    },
-    {
-      "officialId": "2027050910",
-      "date": "2027-05-09",
-      "round": 34,
-      "state": "ticket",
-      "time": "未定",
-      "home": "アビスパ福岡",
-      "away": "京都サンガF.C.",
-      "stadium": "ベスト電器スタジアム",
-      "url": "https://www.jleague.jp/match/j1/2027/050910/",
-      "checkedAt": "2026-12-11T00:08:23.733Z",
-      "note": "※ルヴァンカップ決勝進出クラブの試合は４／２１（水）、５／１２（水）、５／１９（水）、　６／２（水）のいずれかに開催する可能性があります。"
-    },
-    {
-      "officialId": "2027051501",
-      "date": "2027-05-15",
-      "round": 35,
-      "state": "ticket",
-      "time": "未定",
-      "home": "浦和レッズ",
-      "away": "アビスパ福岡",
-      "stadium": "埼玉スタジアム２００２",
-      "url": "https://www.jleague.jp/match/j1/2027/051501/",
-      "checkedAt": "2026-12-11T00:08:24.617Z",
-      "note": "※５／１５（土）　ｏｒ　５／１６（日）"
+      "checkedAt": "2026-12-11T14:41:32.525Z",
+      "note": " ※ルヴァンカップ決勝進出クラブの試合は５／１２（水）１９：００に開催します"
     },
     {
       "officialId": "2027051502",
       "date": "2027-05-15",
       "round": 35,
       "state": "ticket",
-      "time": "未定",
+      "time": "14:00",
       "home": "ＦＣ町田ゼルビア",
       "away": "ＦＣ東京",
-      "stadium": "未定",
+      "stadium": "町田ＧＩＯＮスタジアム",
       "url": "https://www.jleague.jp/match/j1/2027/051502/",
-      "checkedAt": "2026-12-11T00:08:25.981Z",
-      "note": "※５／１５（土）　ｏｒ　５／１６（日）　※ＡＣＬ　Ｔｗｏ出場クラブがＡＣＬ　Ｔｗｏ決勝進出の場合は５／２６（水）に開催する可能性があります。"
+      "checkedAt": "2026-12-11T14:41:33.394Z",
+      "note": " ※ＡＣＬ　Ｔｗｏ出場クラブがＡＣＬ　Ｔｗｏ決勝に進出した場合は５／２６（水）１９：００に開催します"
     },
     {
-      "officialId": "2027051503",
+      "officialId": "2027051505",
       "date": "2027-05-15",
       "round": 35,
       "state": "ticket",
-      "time": "未定",
-      "home": "川崎フロンターレ",
-      "away": "横浜Ｆ・マリノス",
-      "stadium": "Ｕｖａｎｃｅとどろきスタジアム　ｂｙ　Ｆｕｊｉｔｓｕ",
-      "url": "https://www.jleague.jp/match/j1/2027/051503/",
-      "checkedAt": "2026-12-11T00:08:26.853Z",
-      "note": "※５／１５（土）　ｏｒ　５／１６（日）"
+      "time": "14:00",
+      "home": "名古屋グランパス",
+      "away": "柏レイソル",
+      "stadium": "豊田スタジアム",
+      "url": "https://www.jleague.jp/match/j1/2027/051505/",
+      "checkedAt": "2026-12-11T14:41:34.271Z",
+      "note": " "
+    },
+    {
+      "officialId": "2027051508",
+      "date": "2027-05-15",
+      "round": 35,
+      "state": "ticket",
+      "time": "15:00",
+      "home": "ヴィッセル神戸",
+      "away": "東京ヴェルディ",
+      "stadium": "ノエビアスタジアム神戸",
+      "url": "https://www.jleague.jp/match/j1/2027/051508/",
+      "checkedAt": "2026-12-11T14:41:35.663Z",
+      "note": " "
+    },
+    {
+      "officialId": "2027051510",
+      "date": "2027-05-15",
+      "round": 35,
+      "state": "ticket",
+      "time": "15:00",
+      "home": "Ｖ・ファーレン長崎",
+      "away": "鹿島アントラーズ",
+      "stadium": "PEACE STADIUM Connected by SoftBank",
+      "url": "https://www.jleague.jp/match/j1/2027/051510/",
+      "checkedAt": "2026-12-11T14:41:36.537Z",
+      "note": " "
+    },
+    {
+      "officialId": "2027051507",
+      "date": "2027-05-15",
+      "round": 35,
+      "state": "ticket",
+      "time": "16:00",
+      "home": "ガンバ大阪",
+      "away": "水戸ホーリーホック",
+      "stadium": "パナソニック スタジアム 吹田",
+      "url": "https://www.jleague.jp/match/j1/2027/051507/",
+      "checkedAt": "2026-12-11T14:41:37.442Z",
+      "note": " "
     },
     {
       "officialId": "2027051504",
@@ -4491,21 +4484,8 @@
       "away": "セレッソ大阪",
       "stadium": "ＩＡＩスタジアム日本平",
       "url": "https://www.jleague.jp/match/j1/2027/051504/",
-      "checkedAt": "2026-12-11T00:08:28.422Z",
-      "note": "※５／１５（土）　ｏｒ　５／１６（日）"
-    },
-    {
-      "officialId": "2027051505",
-      "date": "2027-05-15",
-      "round": 35,
-      "state": "ticket",
-      "time": "未定",
-      "home": "名古屋グランパス",
-      "away": "柏レイソル",
-      "stadium": "未定",
-      "url": "https://www.jleague.jp/match/j1/2027/051505/",
-      "checkedAt": "2026-12-11T00:08:29.494Z",
-      "note": "※５／１５（土）　ｏｒ　５／１６（日）"
+      "checkedAt": "2026-12-11T14:41:38.517Z",
+      "note": " "
     },
     {
       "officialId": "2027051506",
@@ -4517,60 +4497,60 @@
       "away": "サンフレッチェ広島",
       "stadium": "サンガスタジアム by ＫＹＯＣＥＲＡ",
       "url": "https://www.jleague.jp/match/j1/2027/051506/",
-      "checkedAt": "2026-12-11T00:08:31.144Z",
-      "note": "※５／１５（土）　ｏｒ　５／１６（日）"
+      "checkedAt": "2026-12-11T14:41:39.842Z",
+      "note": " ※５／１５（土）　ｏｒ　５／１６（日）　※ルヴァンカップ準決勝終了後に決定します"
     },
     {
-      "officialId": "2027051507",
-      "date": "2027-05-15",
+      "officialId": "2027051601",
+      "date": "2027-05-16",
       "round": 35,
       "state": "ticket",
-      "time": "未定",
-      "home": "ガンバ大阪",
-      "away": "水戸ホーリーホック",
-      "stadium": "パナソニック スタジアム 吹田",
-      "url": "https://www.jleague.jp/match/j1/2027/051507/",
-      "checkedAt": "2026-12-11T00:08:32.224Z",
-      "note": "※５／１５（土）　ｏｒ　５／１６（日）　※ＡＣＬ　Ｔｗｏ出場クラブがＡＣＬ　Ｔｗｏ決勝進出の場合は５／２６（水）に開催する可能性があります。"
-    },
-    {
-      "officialId": "2027051508",
-      "date": "2027-05-15",
-      "round": 35,
-      "state": "ticket",
-      "time": "未定",
-      "home": "ヴィッセル神戸",
-      "away": "東京ヴェルディ",
-      "stadium": "ノエビアスタジアム神戸",
-      "url": "https://www.jleague.jp/match/j1/2027/051508/",
-      "checkedAt": "2026-12-11T00:08:33.110Z",
-      "note": "※５／１５（土）　ｏｒ　５／１６（日）"
-    },
-    {
-      "officialId": "2027051509",
-      "date": "2027-05-15",
-      "round": 35,
-      "state": "ticket",
-      "time": "未定",
+      "time": "14:00",
       "home": "ファジアーノ岡山",
       "away": "ジェフユナイテッド千葉",
       "stadium": "ＪＦＥ晴れの国スタジアム",
-      "url": "https://www.jleague.jp/match/j1/2027/051509/",
-      "checkedAt": "2026-12-11T00:08:33.992Z",
-      "note": "※５／１５（土）　ｏｒ　５／１６（日）"
+      "url": "https://www.jleague.jp/match/j1/2027/051601/",
+      "checkedAt": "2026-12-11T14:41:40.789Z",
+      "note": ""
     },
     {
-      "officialId": "2027051510",
-      "date": "2027-05-15",
+      "officialId": "2027051602",
+      "date": "2027-05-16",
       "round": 35,
       "state": "ticket",
-      "time": "未定",
-      "home": "Ｖ・ファーレン長崎",
-      "away": "鹿島アントラーズ",
-      "stadium": "PEACE STADIUM Connected by SoftBank",
-      "url": "https://www.jleague.jp/match/j1/2027/051510/",
-      "checkedAt": "2026-12-11T00:08:35.037Z",
-      "note": "※５／１５（土）　ｏｒ　５／１６（日）"
+      "time": "16:00",
+      "home": "浦和レッズ",
+      "away": "アビスパ福岡",
+      "stadium": "埼玉スタジアム２００２",
+      "url": "https://www.jleague.jp/match/j1/2027/051602/",
+      "checkedAt": "2026-12-11T14:41:41.674Z",
+      "note": ""
+    },
+    {
+      "officialId": "2027051603",
+      "date": "2027-05-16",
+      "round": 35,
+      "state": "ticket",
+      "time": "17:00",
+      "home": "川崎フロンターレ",
+      "away": "横浜Ｆ・マリノス",
+      "stadium": "Ｕｖａｎｃｅとどろきスタジアム　ｂｙ　Ｆｕｊｉｔｓｕ",
+      "url": "https://www.jleague.jp/match/j1/2027/051603/",
+      "checkedAt": "2026-12-11T14:41:42.592Z",
+      "note": ""
+    },
+    {
+      "officialId": "2027052205",
+      "date": "2027-05-22",
+      "round": 36,
+      "state": "ticket",
+      "time": "14:00",
+      "home": "東京ヴェルディ",
+      "away": "Ｖ・ファーレン長崎",
+      "stadium": "味の素スタジアム",
+      "url": "https://www.jleague.jp/match/j1/2027/052205/",
+      "checkedAt": "2026-12-11T14:41:43.542Z",
+      "note": " "
     },
     {
       "officialId": "2027052210",
@@ -4582,177 +4562,164 @@
       "away": "鹿島アントラーズ",
       "stadium": "ＭＵＦＧスタジアム",
       "url": "https://www.jleague.jp/match/j1/2027/052210/",
-      "checkedAt": "2026-12-11T00:08:35.914Z",
-      "note": ""
+      "checkedAt": "2026-12-11T14:41:44.432Z",
+      "note": " "
     },
     {
       "officialId": "2027052201",
       "date": "2027-05-22",
       "round": 36,
       "state": "ticket",
-      "time": "未定",
+      "time": "15:00",
       "home": "水戸ホーリーホック",
       "away": "名古屋グランパス",
       "stadium": "水戸信用金庫スタジアム",
       "url": "https://www.jleague.jp/match/j1/2027/052201/",
-      "checkedAt": "2026-12-11T00:08:36.813Z",
-      "note": "※５／２２（土）　ｏｒ　５／２３（日）"
+      "checkedAt": "2026-12-11T14:41:45.319Z",
+      "note": " "
     },
     {
       "officialId": "2027052202",
       "date": "2027-05-22",
       "round": 36,
       "state": "ticket",
-      "time": "未定",
+      "time": "16:00",
       "home": "浦和レッズ",
       "away": "京都サンガF.C.",
       "stadium": "埼玉スタジアム２００２",
       "url": "https://www.jleague.jp/match/j1/2027/052202/",
-      "checkedAt": "2026-12-11T00:08:37.900Z",
-      "note": "※５／２２（土）　ｏｒ　５／２３（日）"
-    },
-    {
-      "officialId": "2027052203",
-      "date": "2027-05-22",
-      "round": 36,
-      "state": "ticket",
-      "time": "未定",
-      "home": "ジェフユナイテッド千葉",
-      "away": "ヴィッセル神戸",
-      "stadium": "フクダ電子アリーナ",
-      "url": "https://www.jleague.jp/match/j1/2027/052203/",
-      "checkedAt": "2026-12-11T00:08:38.989Z",
-      "note": "※５／２２（土）　ｏｒ　５／２３（日）"
-    },
-    {
-      "officialId": "2027052204",
-      "date": "2027-05-22",
-      "round": 36,
-      "state": "ticket",
-      "time": "未定",
-      "home": "ＦＣ東京",
-      "away": "ガンバ大阪",
-      "stadium": "味の素スタジアム",
-      "url": "https://www.jleague.jp/match/j1/2027/052204/",
-      "checkedAt": "2026-12-11T00:08:39.873Z",
-      "note": "※５／２２（土）　ｏｒ　５／２３（日）"
-    },
-    {
-      "officialId": "2027052205",
-      "date": "2027-05-22",
-      "round": 36,
-      "state": "ticket",
-      "time": "未定",
-      "home": "東京ヴェルディ",
-      "away": "Ｖ・ファーレン長崎",
-      "stadium": "味の素スタジアム",
-      "url": "https://www.jleague.jp/match/j1/2027/052205/",
-      "checkedAt": "2026-12-11T00:08:40.960Z",
-      "note": "※５／２２（土）　ｏｒ　５／２３（日）"
-    },
-    {
-      "officialId": "2027052206",
-      "date": "2027-05-22",
-      "round": 36,
-      "state": "ticket",
-      "time": "未定",
-      "home": "川崎フロンターレ",
-      "away": "セレッソ大阪",
-      "stadium": "Ｕｖａｎｃｅとどろきスタジアム　ｂｙ　Ｆｕｊｉｔｓｕ",
-      "url": "https://www.jleague.jp/match/j1/2027/052206/",
-      "checkedAt": "2026-12-11T00:08:42.310Z",
-      "note": "※５／２２（土）　ｏｒ　５／２３（日）"
+      "checkedAt": "2026-12-11T14:41:46.149Z",
+      "note": " "
     },
     {
       "officialId": "2027052207",
       "date": "2027-05-22",
       "round": 36,
       "state": "ticket",
-      "time": "未定",
+      "time": "16:00",
       "home": "横浜Ｆ・マリノス",
       "away": "清水エスパルス",
       "stadium": "日産スタジアム",
       "url": "https://www.jleague.jp/match/j1/2027/052207/",
-      "checkedAt": "2026-12-11T00:08:43.253Z",
-      "note": "※５／２２（土）　ｏｒ　５／２３（日）"
+      "checkedAt": "2026-12-11T14:41:47.686Z",
+      "note": " "
     },
     {
-      "officialId": "2027052208",
-      "date": "2027-05-22",
+      "officialId": "2027052325",
+      "date": "2027-05-23",
       "round": 36,
       "state": "ticket",
-      "time": "未定",
+      "time": "14:00",
       "home": "ファジアーノ岡山",
       "away": "ＦＣ町田ゼルビア",
       "stadium": "ＪＦＥ晴れの国スタジアム",
-      "url": "https://www.jleague.jp/match/j1/2027/052208/",
-      "checkedAt": "2026-12-11T00:08:44.086Z",
-      "note": "※５／２２（土）　ｏｒ　５／２３（日）"
+      "url": "https://www.jleague.jp/match/j1/2027/052325/",
+      "checkedAt": "2026-12-11T14:41:49.172Z",
+      "note": "※１４：００　ｏｒ　１６：００"
     },
     {
-      "officialId": "2027052209",
-      "date": "2027-05-22",
+      "officialId": "2027052321",
+      "date": "2027-05-23",
       "round": 36,
       "state": "ticket",
-      "time": "未定",
+      "time": "14:00",
       "home": "サンフレッチェ広島",
       "away": "柏レイソル",
       "stadium": "エディオンピースウイング広島",
-      "url": "https://www.jleague.jp/match/j1/2027/052209/",
-      "checkedAt": "2026-12-11T00:08:44.967Z",
-      "note": "※５／２２（土）　ｏｒ　５／２３（日）"
+      "url": "https://www.jleague.jp/match/j1/2027/052321/",
+      "checkedAt": "2026-12-11T14:41:50.521Z",
+      "note": "※１４：００　ｏｒ　１６：００"
     },
     {
-      "officialId": "2027052901",
-      "date": "2027-05-29",
-      "round": 37,
+      "officialId": "2027052322",
+      "date": "2027-05-23",
+      "round": 36,
       "state": "ticket",
-      "time": "未定",
-      "home": "柏レイソル",
-      "away": "鹿島アントラーズ",
-      "stadium": "三協フロンテア柏スタジアム",
-      "url": "https://www.jleague.jp/match/j1/2027/052901/",
-      "checkedAt": "2026-12-11T00:08:45.866Z",
-      "note": "※５／２９（土）　ｏｒ　５／３０（日）"
-    },
-    {
-      "officialId": "2027052902",
-      "date": "2027-05-29",
-      "round": 37,
-      "state": "ticket",
-      "time": "未定",
-      "home": "ＦＣ東京",
+      "time": "16:00",
+      "home": "ジェフユナイテッド千葉",
       "away": "ヴィッセル神戸",
+      "stadium": "フクダ電子アリーナ",
+      "url": "https://www.jleague.jp/match/j1/2027/052322/",
+      "checkedAt": "2026-12-11T14:41:51.865Z",
+      "note": ""
+    },
+    {
+      "officialId": "2027052324",
+      "date": "2027-05-23",
+      "round": 36,
+      "state": "ticket",
+      "time": "16:00",
+      "home": "ＦＣ東京",
+      "away": "ガンバ大阪",
       "stadium": "味の素スタジアム",
-      "url": "https://www.jleague.jp/match/j1/2027/052902/",
-      "checkedAt": "2026-12-11T00:08:46.740Z",
-      "note": "※５／２９（土）　ｏｒ　５／３０（日）"
+      "url": "https://www.jleague.jp/match/j1/2027/052324/",
+      "checkedAt": "2026-12-11T14:41:52.732Z",
+      "note": ""
+    },
+    {
+      "officialId": "2027052323",
+      "date": "2027-05-23",
+      "round": 36,
+      "state": "ticket",
+      "time": "17:00",
+      "home": "川崎フロンターレ",
+      "away": "セレッソ大阪",
+      "stadium": "Ｕｖａｎｃｅとどろきスタジアム　ｂｙ　Ｆｕｊｉｔｓｕ",
+      "url": "https://www.jleague.jp/match/j1/2027/052323/",
+      "checkedAt": "2026-12-11T14:41:53.613Z",
+      "note": ""
     },
     {
       "officialId": "2027052903",
       "date": "2027-05-29",
       "round": 37,
       "state": "ticket",
-      "time": "未定",
+      "time": "14:00",
       "home": "東京ヴェルディ",
       "away": "ファジアーノ岡山",
       "stadium": "味の素スタジアム",
       "url": "https://www.jleague.jp/match/j1/2027/052903/",
-      "checkedAt": "2026-12-11T00:08:47.837Z",
-      "note": "※５／２９（土）　ｏｒ　５／３０（日）"
+      "checkedAt": "2026-12-11T14:41:54.959Z",
+      "note": " "
+    },
+    {
+      "officialId": "2027052907",
+      "date": "2027-05-29",
+      "round": 37,
+      "state": "ticket",
+      "time": "15:00",
+      "home": "セレッソ大阪",
+      "away": "浦和レッズ",
+      "stadium": "YANMAR HANASAKA STADIUM",
+      "url": "https://www.jleague.jp/match/j1/2027/052907/",
+      "checkedAt": "2026-12-11T14:41:55.816Z",
+      "note": " "
+    },
+    {
+      "officialId": "2027052909",
+      "date": "2027-05-29",
+      "round": 37,
+      "state": "ticket",
+      "time": "16:00",
+      "home": "アビスパ福岡",
+      "away": "川崎フロンターレ",
+      "stadium": "ベスト電器スタジアム",
+      "url": "https://www.jleague.jp/match/j1/2027/052909/",
+      "checkedAt": "2026-12-11T14:41:56.699Z",
+      "note": " "
     },
     {
       "officialId": "2027052904",
       "date": "2027-05-29",
       "round": 37,
       "state": "ticket",
-      "time": "未定",
+      "time": "18:00",
       "home": "横浜Ｆ・マリノス",
       "away": "ジェフユナイテッド千葉",
       "stadium": "日産スタジアム",
       "url": "https://www.jleague.jp/match/j1/2027/052904/",
-      "checkedAt": "2026-12-11T00:08:48.707Z",
-      "note": "※５／２９（土）　ｏｒ　５／３０（日）"
+      "checkedAt": "2026-12-11T14:41:57.560Z",
+      "note": " "
     },
     {
       "officialId": "2027052905",
@@ -4764,85 +4731,85 @@
       "away": "名古屋グランパス",
       "stadium": "サンガスタジアム by ＫＹＯＣＥＲＡ",
       "url": "https://www.jleague.jp/match/j1/2027/052905/",
-      "checkedAt": "2026-12-11T00:08:49.579Z",
-      "note": "※５／２９（土）　ｏｒ　５／３０（日）"
+      "checkedAt": "2026-12-11T14:41:58.438Z",
+      "note": " ※５／２９（土）　ｏｒ　５／３０（日）　※ＡＣＬ　Ｅｌｉｔｅ　Ｒ１６終了後、ルヴァンカップ準決勝終了後、ＡＣＬ　Ｔｗｏ準決勝終了後のいずれかに決定します"
     },
     {
-      "officialId": "2027052906",
-      "date": "2027-05-29",
+      "officialId": "2027053001",
+      "date": "2027-05-30",
       "round": 37,
       "state": "ticket",
-      "time": "未定",
-      "home": "ガンバ大阪",
-      "away": "清水エスパルス",
-      "stadium": "パナソニック スタジアム 吹田",
-      "url": "https://www.jleague.jp/match/j1/2027/052906/",
-      "checkedAt": "2026-12-11T00:08:50.905Z",
-      "note": "※５／２９（土）　ｏｒ　５／３０（日）"
+      "time": "14:00",
+      "home": "ＦＣ東京",
+      "away": "ヴィッセル神戸",
+      "stadium": "味の素スタジアム",
+      "url": "https://www.jleague.jp/match/j1/2027/053001/",
+      "checkedAt": "2026-12-11T14:41:59.811Z",
+      "note": ""
     },
     {
-      "officialId": "2027052907",
-      "date": "2027-05-29",
+      "officialId": "2027053002",
+      "date": "2027-05-30",
       "round": 37,
       "state": "ticket",
-      "time": "未定",
-      "home": "セレッソ大阪",
-      "away": "浦和レッズ",
-      "stadium": "YANMAR HANASAKA STADIUM",
-      "url": "https://www.jleague.jp/match/j1/2027/052907/",
-      "checkedAt": "2026-12-11T00:08:51.757Z",
-      "note": "※５／２９（土）　ｏｒ　５／３０（日）"
-    },
-    {
-      "officialId": "2027052908",
-      "date": "2027-05-29",
-      "round": 37,
-      "state": "ticket",
-      "time": "未定",
+      "time": "14:00",
       "home": "サンフレッチェ広島",
       "away": "水戸ホーリーホック",
       "stadium": "エディオンピースウイング広島",
-      "url": "https://www.jleague.jp/match/j1/2027/052908/",
-      "checkedAt": "2026-12-11T00:08:53.291Z",
-      "note": "※５／２９（土）　ｏｒ　５／３０（日）"
+      "url": "https://www.jleague.jp/match/j1/2027/053002/",
+      "checkedAt": "2026-12-11T14:42:01.219Z",
+      "note": ""
     },
     {
-      "officialId": "2027052909",
-      "date": "2027-05-29",
+      "officialId": "2027053003",
+      "date": "2027-05-30",
       "round": 37,
       "state": "ticket",
-      "time": "未定",
-      "home": "アビスパ福岡",
-      "away": "川崎フロンターレ",
-      "stadium": "ベスト電器スタジアム",
-      "url": "https://www.jleague.jp/match/j1/2027/052909/",
-      "checkedAt": "2026-12-11T00:08:54.176Z",
-      "note": "※５／２９（土）　ｏｒ　５／３０（日）"
-    },
-    {
-      "officialId": "2027052910",
-      "date": "2027-05-29",
-      "round": 37,
-      "state": "ticket",
-      "time": "未定",
+      "time": "14:00",
       "home": "Ｖ・ファーレン長崎",
       "away": "ＦＣ町田ゼルビア",
       "stadium": "PEACE STADIUM Connected by SoftBank",
-      "url": "https://www.jleague.jp/match/j1/2027/052910/",
-      "checkedAt": "2026-12-11T00:08:55.255Z",
-      "note": "※５／２９（土）　ｏｒ　５／３０（日）"
+      "url": "https://www.jleague.jp/match/j1/2027/053003/",
+      "checkedAt": "2026-12-11T14:42:03.017Z",
+      "note": ""
+    },
+    {
+      "officialId": "2027053004",
+      "date": "2027-05-30",
+      "round": 37,
+      "state": "ticket",
+      "time": "15:00",
+      "home": "ガンバ大阪",
+      "away": "清水エスパルス",
+      "stadium": "パナソニック スタジアム 吹田",
+      "url": "https://www.jleague.jp/match/j1/2027/053004/",
+      "checkedAt": "2026-12-11T14:42:03.918Z",
+      "note": ""
+    },
+    {
+      "officialId": "2027053005",
+      "date": "2027-05-30",
+      "round": 37,
+      "state": "ticket",
+      "time": "未定",
+      "home": "柏レイソル",
+      "away": "鹿島アントラーズ",
+      "stadium": "三協フロンテア柏スタジアム",
+      "url": "https://www.jleague.jp/match/j1/2027/053005/",
+      "checkedAt": "2026-12-11T14:42:04.828Z",
+      "note": ""
     },
     {
       "officialId": "2027060601",
       "date": "2027-06-06",
       "round": 38,
       "state": "ticket",
-      "time": "未定",
+      "time": "14:00",
       "home": "鹿島アントラーズ",
       "away": "ＦＣ東京",
       "stadium": "メルカリスタジアム",
       "url": "https://www.jleague.jp/match/j1/2027/060601/",
-      "checkedAt": "2026-12-11T00:08:56.153Z",
+      "checkedAt": "2026-12-11T14:42:05.744Z",
       "note": ""
     },
     {
@@ -4850,12 +4817,12 @@
       "date": "2027-06-06",
       "round": 38,
       "state": "ticket",
-      "time": "未定",
+      "time": "14:00",
       "home": "水戸ホーリーホック",
       "away": "横浜Ｆ・マリノス",
       "stadium": "水戸信用金庫スタジアム",
       "url": "https://www.jleague.jp/match/j1/2027/060602/",
-      "checkedAt": "2026-12-11T00:08:57.232Z",
+      "checkedAt": "2026-12-11T14:42:06.632Z",
       "note": ""
     },
     {
@@ -4863,12 +4830,12 @@
       "date": "2027-06-06",
       "round": 38,
       "state": "ticket",
-      "time": "未定",
+      "time": "14:00",
       "home": "浦和レッズ",
       "away": "ガンバ大阪",
       "stadium": "埼玉スタジアム２００２",
       "url": "https://www.jleague.jp/match/j1/2027/060603/",
-      "checkedAt": "2026-12-11T00:08:58.096Z",
+      "checkedAt": "2026-12-11T14:42:07.512Z",
       "note": ""
     },
     {
@@ -4876,12 +4843,12 @@
       "date": "2027-06-06",
       "round": 38,
       "state": "ticket",
-      "time": "未定",
+      "time": "14:00",
       "home": "ジェフユナイテッド千葉",
       "away": "柏レイソル",
       "stadium": "フクダ電子アリーナ",
       "url": "https://www.jleague.jp/match/j1/2027/060604/",
-      "checkedAt": "2026-12-11T00:08:58.932Z",
+      "checkedAt": "2026-12-11T14:42:08.364Z",
       "note": ""
     },
     {
@@ -4889,12 +4856,12 @@
       "date": "2027-06-06",
       "round": 38,
       "state": "ticket",
-      "time": "未定",
+      "time": "14:00",
       "home": "ＦＣ町田ゼルビア",
       "away": "セレッソ大阪",
       "stadium": "町田ＧＩＯＮスタジアム",
       "url": "https://www.jleague.jp/match/j1/2027/060605/",
-      "checkedAt": "2026-12-11T00:08:59.806Z",
+      "checkedAt": "2026-12-11T14:42:09.251Z",
       "note": ""
     },
     {
@@ -4902,12 +4869,12 @@
       "date": "2027-06-06",
       "round": 38,
       "state": "ticket",
-      "time": "未定",
+      "time": "14:00",
       "home": "川崎フロンターレ",
       "away": "サンフレッチェ広島",
       "stadium": "Ｕｖａｎｃｅとどろきスタジアム　ｂｙ　Ｆｕｊｉｔｓｕ",
       "url": "https://www.jleague.jp/match/j1/2027/060606/",
-      "checkedAt": "2026-12-11T00:09:00.689Z",
+      "checkedAt": "2026-12-11T14:42:10.147Z",
       "note": ""
     },
     {
@@ -4915,12 +4882,12 @@
       "date": "2027-06-06",
       "round": 38,
       "state": "ticket",
-      "time": "未定",
+      "time": "14:00",
       "home": "清水エスパルス",
       "away": "Ｖ・ファーレン長崎",
       "stadium": "ＩＡＩスタジアム日本平",
       "url": "https://www.jleague.jp/match/j1/2027/060607/",
-      "checkedAt": "2026-12-11T00:09:02.778Z",
+      "checkedAt": "2026-12-11T14:42:11.041Z",
       "note": ""
     },
     {
@@ -4928,12 +4895,12 @@
       "date": "2027-06-06",
       "round": 38,
       "state": "ticket",
-      "time": "未定",
+      "time": "14:00",
       "home": "名古屋グランパス",
       "away": "東京ヴェルディ",
-      "stadium": "未定",
+      "stadium": "パロマ瑞穂スタジアム",
       "url": "https://www.jleague.jp/match/j1/2027/060608/",
-      "checkedAt": "2026-12-11T00:09:04.006Z",
+      "checkedAt": "2026-12-11T14:42:11.946Z",
       "note": ""
     },
     {
@@ -4941,12 +4908,12 @@
       "date": "2027-06-06",
       "round": 38,
       "state": "ticket",
-      "time": "未定",
+      "time": "14:00",
       "home": "ヴィッセル神戸",
       "away": "京都サンガF.C.",
       "stadium": "ノエビアスタジアム神戸",
       "url": "https://www.jleague.jp/match/j1/2027/060609/",
-      "checkedAt": "2026-12-11T00:09:04.904Z",
+      "checkedAt": "2026-12-11T14:42:12.864Z",
       "note": ""
     },
     {
@@ -4954,13 +4921,55 @@
       "date": "2027-06-06",
       "round": 38,
       "state": "ticket",
-      "time": "未定",
+      "time": "14:00",
       "home": "ファジアーノ岡山",
       "away": "アビスパ福岡",
       "stadium": "ＪＦＥ晴れの国スタジアム",
       "url": "https://www.jleague.jp/match/j1/2027/060610/",
-      "checkedAt": "2026-12-11T00:09:05.801Z",
+      "checkedAt": "2026-12-11T14:42:13.708Z",
       "note": ""
+    },
+    {
+      "round": 32,
+      "home": "京都サンガF.C.",
+      "away": "ガンバ大阪",
+      "officialId": null,
+      "date": null,
+      "dateText": "未定",
+      "state": "date_tbd",
+      "time": "未定",
+      "stadium": "サンガＳ",
+      "url": "https://data.j-league.or.jp/SFMS01/search?competition_years=2026&competition_ids=725",
+      "checkedAt": "2026-12-11T14:38:34.099Z",
+      "note": "※ＡＣＬ　Ｅｌｉｔｅ　Ｒ１６終了後、ルヴァンカップ準決勝終了後、ＡＣＬ　Ｔｗｏ準決勝終了後のいずれかに決定します"
+    },
+    {
+      "round": 33,
+      "home": "ＦＣ町田ゼルビア",
+      "away": "京都サンガF.C.",
+      "officialId": null,
+      "date": null,
+      "dateText": "未定",
+      "state": "date_tbd",
+      "time": "未定",
+      "stadium": "Ｇスタ",
+      "url": "https://data.j-league.or.jp/SFMS01/search?competition_years=2026&competition_ids=725",
+      "checkedAt": "2026-12-11T14:38:34.099Z",
+      "note": "※ＡＣＬ　Ｅｌｉｔｅ　Ｒ１６終了後、ルヴァンカップ準決勝終了後、ＡＣＬ　Ｔｗｏ準決勝終了後のいずれかに決定します"
+    },
+    {
+      "round": 34,
+      "home": "柏レイソル",
+      "away": "ＦＣ町田ゼルビア",
+      "officialId": null,
+      "date": null,
+      "dateText": "未定",
+      "state": "date_tbd",
+      "time": "未定",
+      "stadium": "三協Ｆ柏",
+      "url": "https://data.j-league.or.jp/SFMS01/search?competition_years=2026&competition_ids=725",
+      "checkedAt": "2026-12-11T14:38:34.099Z",
+      "note": "※ＡＣＬ　Ｅｌｉｔｅ　Ｒ１６終了後、ルヴァンカップ準決勝終了後、ＡＣＬ　Ｔｗｏ準決勝終了後のいずれかに決定します"
     }
   ]
 }
