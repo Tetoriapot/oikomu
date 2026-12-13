@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "lastSuccessAt": "2026-12-11T14:42:13.708Z",
+  "lastSuccessAt": "2026-12-13T00:06:46.169Z",
   "latestAttempt": {
-    "startedAt": "2026-12-12T07:41:59.601Z",
-    "finishedAt": "2026-12-12T07:42:01.138Z",
-    "status": "failed"
+    "startedAt": "2026-12-13T00:03:24.209Z",
+    "finishedAt": "2026-12-13T00:06:46.287Z",
+    "status": "success"
   },
   "snapshots": [
     {
@@ -390,6 +390,14 @@
       "path": "data/history/j1-20261211T144213708Z.json.gz",
       "matchCount": 380,
       "sha256": "b2bd5516d6000f649bdc7ae35584f9568b1001a81a273ba0cee7c38edf4102b9"
+    },
+    {
+      "id": "2026-12-13T00:06:46.169Z",
+      "checkedAt": "2026-12-13T00:06:46.169Z",
+      "dateJst": "2026-12-13",
+      "path": "data/history/j1-20261213T000646169Z.json.gz",
+      "matchCount": 380,
+      "sha256": "7126b3e01003d80163ac0a33471c45cbd7656cb5b4663ed24b8278b2281530d2"
     }
   ]
 }
