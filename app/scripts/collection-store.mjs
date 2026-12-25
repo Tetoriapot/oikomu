@@ -62,6 +62,7 @@ export async function saveSnapshot(root, raw, dataset, { startedAt = null, write
   const existing = old.snapshots.find(item => item.id === snapshot.id);
   if (existing && existing.sha256 !== snapshot.sha256) throw new Error('同じ取得日時の履歴と内容が一致しません。既存の履歴は保持します。');
   const next = validateCollection({ ...old, lastSuccessAt: raw.updatedAt, latestAttempt: startedAt ? { startedAt, finishedAt: new Date().toISOString(), status: 'success' } : old.latestAttempt, snapshots: existing ? old.snapshots : [...old.snapshots, snapshot] });
+  await fs.mkdir(path.dirname(path.join(root, targets.source)), { recursive: true });
   await fs.mkdir(path.join(root, 'history'), { recursive: true });
   const archive = path.join(root, 'history', basename);
   try { await fs.writeFile(archive, compressed, { flag: 'wx' }); }

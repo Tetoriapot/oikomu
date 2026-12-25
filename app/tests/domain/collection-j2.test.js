@@ -28,6 +28,15 @@ afterEach(async () => {
 });
 
 describe('separate J1 and J2 collection histories', () => {
+  it('creates the source and history directories on first collection', async () => {
+    const root = await prepare();
+    const fresh = await fs.mkdtemp(path.join(root, 'fresh-'));
+    const manifest = await saveSnapshot(fresh, j2Raw, j2, { league: 'j2' });
+    expect(JSON.parse(await fs.readFile(path.join(fresh, 'sources/j2-2026-27.json'), 'utf8'))).toEqual(j2Raw);
+    expect(await readCollection(fresh, 'j2')).toEqual(manifest);
+    expect(await fs.readdir(path.join(fresh, 'history'))).toEqual([path.basename(manifest.snapshots[0].path)]);
+  });
+
   it('archives both leagues at the same timestamp without overwriting J1 history', async () => {
     const root = await prepare();
     const first = await saveSnapshot(root, raw, j1);
