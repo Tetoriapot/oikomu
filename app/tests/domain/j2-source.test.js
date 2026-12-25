@@ -45,7 +45,10 @@ describe('J2 official source import', () => {
 
   it.each([
     [{ state: 'new-state' }, 'state', '"new-state"', '組み合わせ'],
-    [{ isCanceled: false, cancelText: undefined }, 'state', '"live"', '対応していません'],
+    [{ isCanceled: false, cancelText: undefined }, 'scheduleRemark', JSON.stringify(interrupted.scheduleRemark), '中止の注記'],
+    [{ isCanceled: false, cancelText: '', scheduleRemark: '', state: 'new-state' }, 'state', '"new-state"', '対応していません'],
+    [{ isCanceled: false, cancelText: '', scheduleRemark: '', time: '未定' }, 'time', '"未定"', '開始時刻'],
+    [{ isCanceled: false, cancelText: '', scheduleRemark: '', stadiumFullName: '未定' }, 'stadiumFullName', '"未定"', '会場'],
     [{ isCanceled: 'true' }, 'isCanceled', '"true"', '真偽値'],
     [{ cancelText: '試合中断' }, 'cancelText', '"試合中断"', '試合中止'],
     [{ isCanceled: false }, 'cancelText', '"試合中止"', 'フラグ'],

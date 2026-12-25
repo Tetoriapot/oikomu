@@ -6,6 +6,7 @@ import { MatchCard } from './MatchCard';
 import { Icon } from './Icon';
 import { coverageText, emptyText, isDemo } from '../domain/dataStatus';
 import { FavoriteButton } from './FavoriteButton';
+import { isScheduledOrLive } from '../domain/windows';
 
 export function StationCard({ result, outside = false, hasDateCandidates = false }: { result: StationResult; outside?: boolean; hasDateCandidates?: boolean }) {
   const { data, route } = useApp();
@@ -15,7 +16,7 @@ export function StationCard({ result, outside = false, hasDateCandidates = false
     {!result.matches.length && <p className="notice-text">{outside ? `${isDemo(data) ? 'デモ' : ''}収録範囲外です（${coverageText(data)}）。` : hasDateCandidates ? 'この日が開催候補の試合があります。候補日と条件を確認してください。' : result.notices.length ? '変更のお知らせがあります。' : emptyText(data)}</p>}
     {!result.matches.length && result.notices.map((n, i) => <p className="small" key={i}><a href={routeUrl(`/matches/${n.match.id}`, route)}>変更のお知らせを見る →</a></p>)}
     {!isDemo(data) && <div className="access-summary">{data.accessLinks.filter(l => l.stationId === result.station.id && result.matches.some(m => m.stadiumId === l.stadiumId)).map(l => <p className="small muted" key={l.stadiumId}>{l.accessMode === 'bus' ? 'バス利用' : '徒歩アクセス'} · {l.accessNote}</p>)}</div>}
-    {!isDemo(data) && result.matches.some(m => m.status === 'scheduled') && !result.windows.length && <p className="small muted">移動時間が未収録、またはバス利用のため、参考時間帯は計算していません。</p>}
+    {!isDemo(data) && result.matches.some(isScheduledOrLive) && !result.windows.length && <p className="small muted">移動時間が未収録、またはバス利用のため、参考時間帯は計算していません。</p>}
     <TimeWindows windows={result.windows} date={route.date} />
     <div className="card-footer"><span className="small muted">{result.notices.length && !result.matches.length ? '変更案内のみ' : '日本時間（JST）'}</span><a href={routeUrl(`/stations/${result.station.id}`, route)}>駅の詳細を見る <Icon name="arrow" /></a></div>
   </article>;

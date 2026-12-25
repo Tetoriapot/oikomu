@@ -12,6 +12,35 @@ const access = j2.accessLinks.find(link => link.stadiumId === match.stadiumId &&
 const station = j2.stations.find(item => item.id === access.stationId)!;
 const search = `/search?date=${match.matchDate}&place=station:${station.id}&view=list`;
 
+test('an empty search does not claim that J2 is outside coverage', async ({ page }) => {
+  for (const mode of ['', '?data=j2', '?data=j1']) {
+    await page.goto('/' + mode + '#/search?date=2026-12-26&place=all&view=list');
+    const message = page.getByRole('region', { name: '選択日の詳細' }).locator('.empty-state p');
+    await expect(message).toContainText('J3・カップ戦は収録していません');
+    await expect(message).not.toContainText('J2');
+  }
+});
+
+test('a live J2 fixture shows its state at collection, kickoff and walking windows', async ({ page }) => {
+  const data = structuredClone(j2);
+  data.matches.find(m => m.id === match.id)!.status = 'live';
+  validateDataset(data);
+  await page.route('**/data/j2.json*', route => route.fulfill({ contentType: 'text/javascript', body: 'export default ' + JSON.stringify(data) }));
+  await page.setViewportSize({ width: 360, height: 950 });
+  await page.goto(`/?data=j2#${search}`);
+  const card = page.locator('.station-card');
+  await expect(page.locator('.result-count')).toContainText('開催試合');
+  await expect(card).toContainText(`取得時点で試合中（${match.kickoffLocalTime} 開始）`);
+  await expect(card.locator('.window-value.departure')).toBeVisible();
+  await page.getByRole('link', { name: '月間', exact: true }).click();
+  await expect(card).toContainText('取得時点で試合中');
+  await card.locator(`a[href*="/matches/${match.id}?"]`).click();
+  await expect(page.locator('.match-overview dd').last()).toHaveText('取得時点で試合中');
+  await expect(page.locator('.match-forecast')).toHaveCount(0);
+  await expect(page.locator('.window-value.departure').first()).toBeVisible();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+});
+
 test('J1 and J2 are combined by default and league links preserve date and view', async ({ page }) => {
   await page.goto(`/#/search?date=${match.matchDate}&place=all&view=calendar`);
   await expect(page.locator('.real-banner')).toContainText('J1・J2公式日程');

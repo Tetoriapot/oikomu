@@ -34,6 +34,12 @@ function effectiveState(row, league) {
     throw matchFieldError(league, row, 'state', state, '中止表示と試合状態の組み合わせに対応していません。');
   }
   if (cancelText !== undefined && cancelText !== '') throw matchFieldError(league, row, 'cancelText', cancelText, '中止表示と中止フラグが一致しません。');
+  if (state === 'live') {
+    if (row.scheduleRemark?.includes('中止')) throw matchFieldError(league, row, 'scheduleRemark', row.scheduleRemark, '中止の注記と試合状態が一致しません。');
+    if (!validTime(row.time)) throw matchFieldError(league, row, 'time', row.time, '試合中の開始時刻を確認できません。');
+    if (row.stadium === '未定') throw matchFieldError(league, row, 'stadiumFullName', row.stadium, '試合中の会場を確認できません。');
+    return state;
+  }
   if (!['game-over', 'ticket', 'cancelled', 'postponed'].includes(state)) {
     throw matchFieldError(league, row, 'state', state, 'この試合状態には対応していません。');
   }
@@ -60,10 +66,11 @@ export function parseSchedule(html, league = 'j1') {
       if (typeof row.time !== 'string' || !(validTime(row.time) || row.time === '未定')) fail('time', row.time, '開始時刻を読み取れません。時刻か「未定」を確認してください。');
       if (!new RegExp(`^/match/${league}/\\d{4}/\\d{6}$`).test(m.detailHref)) fail('detailHref', m.detailHref, '公式試合URLが不正です。');
       for (const key of ['isCanceled', 'cancelText']) if (Object.hasOwn(m, key)) row[key] = m[key];
-      if (effectiveState(row, league) === 'cancelled' && m.scheduleRemark !== undefined) {
-        if (typeof m.scheduleRemark !== 'string') fail('scheduleRemark', m.scheduleRemark, '中止の注記を読み取れません。');
+      if ((row.state === 'live' || row.state === 'cancelled' || row.isCanceled === true) && m.scheduleRemark !== undefined) {
+        if (typeof m.scheduleRemark !== 'string') fail('scheduleRemark', m.scheduleRemark, '試合の注記を読み取れません。');
         row.scheduleRemark = m.scheduleRemark;
       }
+      effectiveState(row, league);
       const old = rows.get(row.officialId);
       if (old && JSON.stringify(old) !== JSON.stringify(row)) fail('id', row.officialId, '公式日程内に矛盾する重複があります。');
       rows.set(row.officialId, row);
@@ -124,10 +131,12 @@ export function buildDataset(raw, access, previous, validate, league = 'j1') {
     const dates = noteDates(row.note, raw.season);
     const sourceId = `src-${id}`;
     sources.push({ id: sourceId, title: `Jリーグ公式 第${row.round}節 ${row.home} vs ${row.away}`, url: row.url, checkedOn: jstDate(row.checkedAt), purpose: 'match_schedule' });
-    const status = state === 'game-over' ? 'completed' : state === 'cancelled' ? 'cancelled' : state === 'postponed' ? 'postponed' : undated || dates.candidateDates.length ? 'date_tbd' : !stadium ? 'venue_tbd' : row.time === '未定' ? 'time_tbd' : 'scheduled';
-    const note = status === 'cancelled' && row.scheduleRemark ? [...new Set([row.scheduleRemark, row.note].filter(Boolean))].join('\n') : row.note;
+    const status = state === 'game-over' ? 'completed'
+      : ['live', 'cancelled', 'postponed'].includes(state) ? state
+      : undated || dates.candidateDates.length ? 'date_tbd' : !stadium ? 'venue_tbd' : row.time === '未定' ? 'time_tbd' : 'scheduled';
+    const note = (status === 'cancelled' || status === 'live') && row.scheduleRemark ? [...new Set([row.scheduleRemark, row.note].filter(Boolean))].join('\n') : row.note;
     const match = { id, competitionName: `${raw.season.replace('-', '/')} 明治安田${league.toUpperCase()}リーグ`, homeTeamId: home.id, awayTeamId: away.id,
-      matchDate: row.date, kickoffLocalTime: ['scheduled', 'completed'].includes(status) ? row.time : null,
+      matchDate: row.date, kickoffLocalTime: ['scheduled', 'live', 'completed'].includes(status) ? row.time : null,
       stadiumId: stadium?.id ?? null, status, history: [], isDemo: false, sourceId, note,
       round: row.round, checkedAt: row.checkedAt, ...dates };
     const old = previous?.matches.find(m => m.id === id);

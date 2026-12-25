@@ -122,9 +122,9 @@ export function validateDataset(input: unknown): DemoDataset {
     }
     const date = match.matchDate;
     assert(date === null ? !demo && match.status === 'date_tbd' : typeof date === 'string' && validDate(date) && date >= data.meta.rangeStart && date <= data.meta.rangeEnd, '試合の日付が不正です。');
-    assert(['scheduled', 'time_tbd', 'venue_tbd', 'postponed', 'cancelled', ...(!demo ? ['date_tbd', 'completed'] : [])].includes(match.status), '試合の状態が不正です。');
+    assert(['scheduled', 'time_tbd', 'venue_tbd', 'postponed', 'cancelled', ...(!demo ? ['date_tbd', 'live', 'completed'] : [])].includes(match.status), '試合の状態が不正です。');
     assert(match.status === 'venue_tbd' ? match.stadiumId === null : match.status === 'date_tbd' ? match.stadiumId === null || has(data.stadiums, match.stadiumId) : has(data.stadiums, match.stadiumId), '会場と状態が一致しません。');
-    assert(['scheduled', 'completed'].includes(match.status) ? typeof match.kickoffLocalTime === 'string' && validTime(match.kickoffLocalTime) : match.kickoffLocalTime === null, '時刻と状態が一致しません。');
+    assert(['scheduled', 'live', 'completed'].includes(match.status) ? typeof match.kickoffLocalTime === 'string' && validTime(match.kickoffLocalTime) : match.kickoffLocalTime === null, '時刻と状態が一致しません。');
     if (match.stadiumId && date !== null) assert(data.coverage.some(c => c.stadiumId === match.stadiumId && c.startDate <= date && date <= c.endDate), '試合が収録範囲外です。');
     assert(Array.isArray(match.history), '変更履歴が不正です。');
     let previous = '';

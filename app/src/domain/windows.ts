@@ -1,8 +1,9 @@
 import type { AccessLink, DemoRules, Match, TimeWindow } from './types';
 import { addDays, dayStart, toJst } from './dates';
 
+export const isScheduledOrLive = (match: Match) => match.status === 'scheduled' || match.status === 'live';
 export function calculationReason(match: Match, link?: AccessLink): string | null {
-  if (match.status !== 'scheduled') return match.status;
+  if (!isScheduledOrLive(match)) return match.status;
   if (!match.stadiumId || !match.kickoffLocalTime || !link || link.stadiumId !== match.stadiumId) return 'missing_access';
   if (!match.isDemo && (link.accessMode !== 'walk' || link.walkMinutes == null)) return 'missing_walk_minutes';
   return null;

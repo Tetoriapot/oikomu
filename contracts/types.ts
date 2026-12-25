@@ -2,7 +2,7 @@
 export type DateKey = string; // 実在する YYYY-MM-DD を実行時に検証
 export type LocalTime = string; // HH:mm、00:00〜23:59
 export type DatasetMode = 'demo' | 'j1' | 'j2' | 'jleague';
-export type MatchStatus = 'scheduled' | 'time_tbd' | 'venue_tbd' | 'postponed' | 'cancelled' | 'date_tbd' | 'completed';
+export type MatchStatus = 'scheduled' | 'time_tbd' | 'venue_tbd' | 'postponed' | 'cancelled' | 'date_tbd' | 'live' | 'completed';
 export interface Region { id: string; name: string; aliases: string[]; }
 export interface Station { id: string; name: string; kana: string; regionId: string; aliases: string[]; sortOrder: number; }
 export interface Stadium { id: string; name: string; regionId: string; aliases: string[]; accessSourceId: string; accessUrl: string; }
