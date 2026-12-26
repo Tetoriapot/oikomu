@@ -1,23 +1,23 @@
 {
   "season": "2026-27",
-  "updatedAt": "2026-12-25T17:48:22.741Z",
+  "updatedAt": "2026-12-26T16:26:06.942Z",
   "scheduleSources": [
     {
       "url": "https://www.jleague.jp/j2/match/search-list/?category=j2&period=custom&startdate=2026-08-01&enddate=2026-12-31",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
-      "sha256": "79da9769d9e803bb2fdd6c67b044cc2293299b60305818842174d625d7be03f8",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
+      "sha256": "9461e803871a7f36d0d262ed24cb8222ce13435d3a34b86389367aceac0d9cb3",
       "count": 219
     },
     {
       "url": "https://www.jleague.jp/j2/match/search-list/?category=j2&period=custom&startdate=2027-01-01&enddate=2027-03-31",
-      "checkedAt": "2026-12-25T17:45:40.820Z",
-      "sha256": "ca7213da5c74326c762992b09caf02817c5f0fb69e7a7e2ba6ed43b9d9f1f704",
+      "checkedAt": "2026-12-26T16:23:23.794Z",
+      "sha256": "c7fd1c5984bf81fef9ba292f85853a7b9e149a2d98c2ae4aeb6231d6ccb54ce1",
       "count": 71
     },
     {
       "url": "https://www.jleague.jp/j2/match/search-list/?category=j2&period=custom&startdate=2027-04-01&enddate=2027-06-30",
-      "checkedAt": "2026-12-25T17:45:41.807Z",
-      "sha256": "092ae464658af1bcf8a2d11433127c9e4ca764d192a5e63e08c4afd928aa23d5",
+      "checkedAt": "2026-12-26T16:23:24.758Z",
+      "sha256": "af38c09938f4b24efc96d82df88b92c5a760f8520aa93c3f7e4fc0915bd5d9b6",
       "count": 90
     }
   ],
@@ -32,7 +32,7 @@
       "away": "徳島ヴォルティス",
       "stadium": "大和ハウス プレミストドーム",
       "url": "https://www.jleague.jp/match/j2/2026/080807/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -45,7 +45,7 @@
       "away": "カターレ富山",
       "stadium": "プライフーズスタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/080808/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -58,7 +58,7 @@
       "away": "ベガルタ仙台",
       "stadium": "藤枝総合運動公園サッカー場",
       "url": "https://www.jleague.jp/match/j2/2026/080809/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -71,7 +71,7 @@
       "away": "アルビレックス新潟",
       "stadium": "ＮＡＣＫ５スタジアム大宮",
       "url": "https://www.jleague.jp/match/j2/2026/080810/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -84,7 +84,7 @@
       "away": "ブラウブリッツ秋田",
       "stadium": "ヤマハスタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/080811/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -97,7 +97,7 @@
       "away": "湘南ベルマーレ",
       "stadium": "クラサスドーム大分",
       "url": "https://www.jleague.jp/match/j2/2026/080812/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -110,7 +110,7 @@
       "away": "横浜ＦＣ",
       "stadium": "いちご宮崎新富サッカー場",
       "url": "https://www.jleague.jp/match/j2/2026/080813/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -123,7 +123,7 @@
       "away": "ヴァンフォーレ甲府",
       "stadium": "駅前不動産スタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/080814/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -136,7 +136,7 @@
       "away": "ＦＣ今治",
       "stadium": "ハワイアンズスタジアムいわき",
       "url": "https://www.jleague.jp/match/j2/2026/080903/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -149,7 +149,7 @@
       "away": "栃木シティ",
       "stadium": "ＮＤソフトスタジアム山形",
       "url": "https://www.jleague.jp/match/j2/2026/080904/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -162,7 +162,7 @@
       "away": "カターレ富山",
       "stadium": "ソユースタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/081510/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -175,7 +175,7 @@
       "away": "ヴァンラーレ八戸",
       "stadium": "ＣＩＴＹ　ＦＯＯＴＢＡＬＬ　ＳＴＡＴＩＯＮ",
       "url": "https://www.jleague.jp/match/j2/2026/081511/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -188,7 +188,7 @@
       "away": "いわきＦＣ",
       "stadium": "藤枝総合運動公園サッカー場",
       "url": "https://www.jleague.jp/match/j2/2026/081512/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -201,7 +201,7 @@
       "away": "大分トリニータ",
       "stadium": "ユアテックスタジアム仙台",
       "url": "https://www.jleague.jp/match/j2/2026/081513/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -214,7 +214,7 @@
       "away": "モンテディオ山形",
       "stadium": "レモンガススタジアム平塚",
       "url": "https://www.jleague.jp/match/j2/2026/081514/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -227,7 +227,7 @@
       "away": "テゲバジャーロ宮崎",
       "stadium": "ＪＩＴ　リサイクルインク　スタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/081515/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -240,7 +240,7 @@
       "away": "北海道コンサドーレ札幌",
       "stadium": "デンカビッグスワンスタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/081516/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -253,7 +253,7 @@
       "away": "ＲＢ大宮アルディージャ",
       "stadium": "アシックス里山スタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/081517/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -266,7 +266,7 @@
       "away": "ジュビロ磐田",
       "stadium": "ＭＵＦＧスタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/081601/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -279,7 +279,7 @@
       "away": "サガン鳥栖",
       "stadium": "鳴門・大塚スポーツパーク ポカリスエットスタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/081602/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -292,7 +292,7 @@
       "away": "ＲＢ大宮アルディージャ",
       "stadium": "大和ハウス プレミストドーム",
       "url": "https://www.jleague.jp/match/j2/2026/082208/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -305,7 +305,7 @@
       "away": "ベガルタ仙台",
       "stadium": "プライフーズスタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/082209/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -318,7 +318,7 @@
       "away": "ヴァンフォーレ甲府",
       "stadium": "ソユースタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/082210/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -331,7 +331,7 @@
       "away": "ＦＣ今治",
       "stadium": "富山県総合運動公園陸上競技場",
       "url": "https://www.jleague.jp/match/j2/2026/082211/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -344,7 +344,7 @@
       "away": "横浜ＦＣ",
       "stadium": "ＮＤソフトスタジアム山形",
       "url": "https://www.jleague.jp/match/j2/2026/082212/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -357,7 +357,7 @@
       "away": "藤枝ＭＹＦＣ",
       "stadium": "デンカビッグスワンスタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/082213/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -370,7 +370,7 @@
       "away": "徳島ヴォルティス",
       "stadium": "ヤマハスタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/082214/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -383,7 +383,7 @@
       "away": "栃木シティ",
       "stadium": "駅前不動産スタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/082215/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -396,7 +396,7 @@
       "away": "いわきＦＣ",
       "stadium": "クラサスドーム大分",
       "url": "https://www.jleague.jp/match/j2/2026/082216/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -409,7 +409,7 @@
       "away": "湘南ベルマーレ",
       "stadium": "いちご宮崎新富サッカー場",
       "url": "https://www.jleague.jp/match/j2/2026/082217/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -422,7 +422,7 @@
       "away": "アルビレックス新潟",
       "stadium": "ハワイアンズスタジアムいわき",
       "url": "https://www.jleague.jp/match/j2/2026/082911/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -435,7 +435,7 @@
       "away": "ジュビロ磐田",
       "stadium": "ＣＩＴＹ　ＦＯＯＴＢＡＬＬ　ＳＴＡＴＩＯＮ",
       "url": "https://www.jleague.jp/match/j2/2026/082912/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -448,7 +448,7 @@
       "away": "ブラウブリッツ秋田",
       "stadium": "プライフーズスタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/082913/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -461,7 +461,7 @@
       "away": "藤枝ＭＹＦＣ",
       "stadium": "富山県総合運動公園陸上競技場",
       "url": "https://www.jleague.jp/match/j2/2026/082914/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -474,7 +474,7 @@
       "away": "テゲバジャーロ宮崎",
       "stadium": "ユアテックスタジアム仙台",
       "url": "https://www.jleague.jp/match/j2/2026/082915/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -487,7 +487,7 @@
       "away": "湘南ベルマーレ",
       "stadium": "ＮＡＣＫ５スタジアム大宮",
       "url": "https://www.jleague.jp/match/j2/2026/082916/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -500,7 +500,7 @@
       "away": "サガン鳥栖",
       "stadium": "ニッパツ三ツ沢球技場",
       "url": "https://www.jleague.jp/match/j2/2026/082917/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -513,7 +513,7 @@
       "away": "北海道コンサドーレ札幌",
       "stadium": "ＪＩＴ　リサイクルインク　スタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/082918/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -526,7 +526,7 @@
       "away": "大分トリニータ",
       "stadium": "鳴門・大塚スポーツパーク ポカリスエットスタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/082919/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -539,7 +539,7 @@
       "away": "モンテディオ山形",
       "stadium": "アシックス里山スタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/082920/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -552,7 +552,7 @@
       "away": "ヴァンラーレ八戸",
       "stadium": "藤枝総合運動公園サッカー場",
       "url": "https://www.jleague.jp/match/j2/2026/090502/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -565,7 +565,7 @@
       "away": "ヴァンフォーレ甲府",
       "stadium": "ＮＤソフトスタジアム山形",
       "url": "https://www.jleague.jp/match/j2/2026/090503/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -578,7 +578,7 @@
       "away": "ベガルタ仙台",
       "stadium": "レモンガススタジアム平塚",
       "url": "https://www.jleague.jp/match/j2/2026/090504/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -591,7 +591,7 @@
       "away": "いわきＦＣ",
       "stadium": "鳴門・大塚スポーツパーク ポカリスエットスタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/090505/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -604,7 +604,7 @@
       "away": "テゲバジャーロ宮崎",
       "stadium": "駅前不動産スタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/090506/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -617,7 +617,7 @@
       "away": "栃木シティ",
       "stadium": "札幌厚別公園競技場",
       "url": "https://www.jleague.jp/match/j2/2026/090611/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -630,7 +630,7 @@
       "away": "ＲＢ大宮アルディージャ",
       "stadium": "ソユースタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/090612/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -643,7 +643,7 @@
       "away": "アルビレックス新潟",
       "stadium": "ニッパツ三ツ沢球技場",
       "url": "https://www.jleague.jp/match/j2/2026/090613/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -656,7 +656,7 @@
       "away": "カターレ富山",
       "stadium": "ヤマハスタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/090614/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -669,7 +669,7 @@
       "away": "ＦＣ今治",
       "stadium": "クラサスドーム大分",
       "url": "https://www.jleague.jp/match/j2/2026/090615/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -682,7 +682,7 @@
       "away": "徳島ヴォルティス",
       "stadium": "ソユースタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/091209/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -695,7 +695,7 @@
       "away": "横浜ＦＣ",
       "stadium": "ハワイアンズスタジアムいわき",
       "url": "https://www.jleague.jp/match/j2/2026/091210/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -708,7 +708,7 @@
       "away": "湘南ベルマーレ",
       "stadium": "プライフーズスタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/091211/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -721,7 +721,7 @@
       "away": "栃木シティ",
       "stadium": "富山県総合運動公園陸上競技場",
       "url": "https://www.jleague.jp/match/j2/2026/091212/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -734,7 +734,7 @@
       "away": "大分トリニータ",
       "stadium": "ＮＡＣＫ５スタジアム大宮",
       "url": "https://www.jleague.jp/match/j2/2026/091213/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -747,7 +747,7 @@
       "away": "ジュビロ磐田",
       "stadium": "ＪＩＴ　リサイクルインク　スタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/091214/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -760,7 +760,7 @@
       "away": "サガン鳥栖",
       "stadium": "アシックス里山スタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/091215/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -773,7 +773,7 @@
       "away": "藤枝ＭＹＦＣ",
       "stadium": "いちご宮崎新富サッカー場",
       "url": "https://www.jleague.jp/match/j2/2026/091216/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -786,7 +786,7 @@
       "away": "北海道コンサドーレ札幌",
       "stadium": "ユアテックスタジアム仙台",
       "url": "https://www.jleague.jp/match/j2/2026/091304/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -799,7 +799,7 @@
       "away": "モンテディオ山形",
       "stadium": "デンカビッグスワンスタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/091305/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -812,7 +812,7 @@
       "away": "テゲバジャーロ宮崎",
       "stadium": "プライフーズスタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/091801/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -825,7 +825,7 @@
       "away": "大分トリニータ",
       "stadium": "大和ハウス プレミストドーム",
       "url": "https://www.jleague.jp/match/j2/2026/091910/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -838,7 +838,7 @@
       "away": "ＲＢ大宮アルディージャ",
       "stadium": "藤枝総合運動公園サッカー場",
       "url": "https://www.jleague.jp/match/j2/2026/091911/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -851,7 +851,7 @@
       "away": "カターレ富山",
       "stadium": "ＮＤソフトスタジアム山形",
       "url": "https://www.jleague.jp/match/j2/2026/091912/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -864,7 +864,7 @@
       "away": "ＦＣ今治",
       "stadium": "ニッパツ三ツ沢球技場",
       "url": "https://www.jleague.jp/match/j2/2026/091913/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -877,7 +877,7 @@
       "away": "ブラウブリッツ秋田",
       "stadium": "レモンガススタジアム平塚",
       "url": "https://www.jleague.jp/match/j2/2026/091914/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -890,7 +890,7 @@
       "away": "徳島ヴォルティス",
       "stadium": "ＪＩＴ　リサイクルインク　スタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/091915/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -903,7 +903,7 @@
       "away": "ジュビロ磐田",
       "stadium": "デンカビッグスワンスタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/091916/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -916,7 +916,7 @@
       "away": "いわきＦＣ",
       "stadium": "駅前不動産スタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/091917/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -929,7 +929,7 @@
       "away": "ベガルタ仙台",
       "stadium": "ＣＩＴＹ　ＦＯＯＴＢＡＬＬ　ＳＴＡＴＩＯＮ",
       "url": "https://www.jleague.jp/match/j2/2026/092003/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -942,7 +942,7 @@
       "away": "アルビレックス新潟",
       "stadium": "ソユースタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/092607/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -955,7 +955,7 @@
       "away": "サガン鳥栖",
       "stadium": "ＮＤソフトスタジアム山形",
       "url": "https://www.jleague.jp/match/j2/2026/092608/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -968,7 +968,7 @@
       "away": "ベガルタ仙台",
       "stadium": "ハワイアンズスタジアムいわき",
       "url": "https://www.jleague.jp/match/j2/2026/092609/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -981,7 +981,7 @@
       "away": "ヴァンフォーレ甲府",
       "stadium": "ＮＡＣＫ５スタジアム大宮",
       "url": "https://www.jleague.jp/match/j2/2026/092610/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -994,7 +994,7 @@
       "away": "横浜ＦＣ",
       "stadium": "富山県総合運動公園陸上競技場",
       "url": "https://www.jleague.jp/match/j2/2026/092611/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1007,7 +1007,7 @@
       "away": "ヴァンラーレ八戸",
       "stadium": "ヤマハスタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/092612/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1020,7 +1020,7 @@
       "away": "栃木シティ",
       "stadium": "鳴門・大塚スポーツパーク ポカリスエットスタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/092613/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1033,7 +1033,7 @@
       "away": "湘南ベルマーレ",
       "stadium": "アシックス里山スタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/092614/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1046,7 +1046,7 @@
       "away": "藤枝ＭＹＦＣ",
       "stadium": "クラサスドーム大分",
       "url": "https://www.jleague.jp/match/j2/2026/092615/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1059,7 +1059,7 @@
       "away": "北海道コンサドーレ札幌",
       "stadium": "いちご宮崎新富サッカー場",
       "url": "https://www.jleague.jp/match/j2/2026/092616/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1072,7 +1072,7 @@
       "away": "徳島ヴォルティス",
       "stadium": "デンカビッグスワンスタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/100309/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1085,7 +1085,7 @@
       "away": "湘南ベルマーレ",
       "stadium": "藤枝総合運動公園サッカー場",
       "url": "https://www.jleague.jp/match/j2/2026/100310/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1098,7 +1098,7 @@
       "away": "カターレ富山",
       "stadium": "ＪＩＴ　リサイクルインク　スタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/100311/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1111,7 +1111,7 @@
       "away": "ＦＣ今治",
       "stadium": "ＣＩＴＹ　ＦＯＯＴＢＡＬＬ　ＳＴＡＴＩＯＮ",
       "url": "https://www.jleague.jp/match/j2/2026/100312/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1124,7 +1124,7 @@
       "away": "モンテディオ山形",
       "stadium": "クラサスドーム大分",
       "url": "https://www.jleague.jp/match/j2/2026/100313/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1137,7 +1137,7 @@
       "away": "いわきＦＣ",
       "stadium": "函館どつくスポーツガーデン",
       "url": "https://www.jleague.jp/match/j2/2026/100402/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1150,7 +1150,7 @@
       "away": "横浜ＦＣ",
       "stadium": "プライフーズスタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/100403/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1163,7 +1163,7 @@
       "away": "サガン鳥栖",
       "stadium": "ソユースタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/100404/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1176,7 +1176,7 @@
       "away": "ジュビロ磐田",
       "stadium": "ユアテックスタジアム仙台",
       "url": "https://www.jleague.jp/match/j2/2026/100405/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1189,7 +1189,7 @@
       "away": "ＲＢ大宮アルディージャ",
       "stadium": "いちご宮崎新富サッカー場",
       "url": "https://www.jleague.jp/match/j2/2026/100406/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1202,7 +1202,7 @@
       "away": "ヴァンラーレ八戸",
       "stadium": "ＮＡＣＫ５スタジアム大宮",
       "url": "https://www.jleague.jp/match/j2/2026/101013/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1215,7 +1215,7 @@
       "away": "大分トリニータ",
       "stadium": "ニッパツ三ツ沢球技場",
       "url": "https://www.jleague.jp/match/j2/2026/101014/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1228,7 +1228,7 @@
       "away": "ＦＣ今治",
       "stadium": "鳴門・大塚スポーツパーク ポカリスエットスタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/101015/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1241,7 +1241,7 @@
       "away": "藤枝ＭＹＦＣ",
       "stadium": "駅前不動産スタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/101016/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1254,7 +1254,7 @@
       "away": "栃木シティ",
       "stadium": "ＪＩＴ　リサイクルインク　スタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/101017/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1267,7 +1267,7 @@
       "away": "北海道コンサドーレ札幌",
       "stadium": "ヤマハスタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/101018/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1280,7 +1280,7 @@
       "away": "ベガルタ仙台",
       "stadium": "ＮＤソフトスタジアム山形",
       "url": "https://www.jleague.jp/match/j2/2026/101105/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1293,7 +1293,7 @@
       "away": "テゲバジャーロ宮崎",
       "stadium": "富山県総合運動公園陸上競技場",
       "url": "https://www.jleague.jp/match/j2/2026/101106/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1306,7 +1306,7 @@
       "away": "ブラウブリッツ秋田",
       "stadium": "ハワイアンズスタジアムいわき",
       "url": "https://www.jleague.jp/match/j2/2026/101107/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1319,7 +1319,7 @@
       "away": "アルビレックス新潟",
       "stadium": "レモンガススタジアム平塚",
       "url": "https://www.jleague.jp/match/j2/2026/101108/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1332,7 +1332,7 @@
       "away": "ブラウブリッツ秋田",
       "stadium": "大和ハウス プレミストドーム",
       "url": "https://www.jleague.jp/match/j2/2026/101717/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1345,7 +1345,7 @@
       "away": "徳島ヴォルティス",
       "stadium": "ユアテックスタジアム仙台",
       "url": "https://www.jleague.jp/match/j2/2026/101718/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1358,7 +1358,7 @@
       "away": "横浜ＦＣ",
       "stadium": "ＣＩＴＹ　ＦＯＯＴＢＡＬＬ　ＳＴＡＴＩＯＮ",
       "url": "https://www.jleague.jp/match/j2/2026/101719/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1371,7 +1371,7 @@
       "away": "モンテディオ山形",
       "stadium": "藤枝総合運動公園サッカー場",
       "url": "https://www.jleague.jp/match/j2/2026/101720/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1384,7 +1384,7 @@
       "away": "ヴァンラーレ八戸",
       "stadium": "アシックス里山スタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/101721/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1397,7 +1397,7 @@
       "away": "ＲＢ大宮アルディージャ",
       "stadium": "駅前不動産スタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/101722/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1410,7 +1410,7 @@
       "away": "アルビレックス新潟",
       "stadium": "クラサスドーム大分",
       "url": "https://www.jleague.jp/match/j2/2026/101723/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1423,7 +1423,7 @@
       "away": "湘南ベルマーレ",
       "stadium": "富山県総合運動公園陸上競技場",
       "url": "https://www.jleague.jp/match/j2/2026/101724/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1436,7 +1436,7 @@
       "away": "ジュビロ磐田",
       "stadium": "いちご宮崎新富サッカー場",
       "url": "https://www.jleague.jp/match/j2/2026/101725/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1449,7 +1449,7 @@
       "away": "ヴァンフォーレ甲府",
       "stadium": "ハワイアンズスタジアムいわき",
       "url": "https://www.jleague.jp/match/j2/2026/101802/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1462,7 +1462,7 @@
       "away": "北海道コンサドーレ札幌",
       "stadium": "ＮＤソフトスタジアム山形",
       "url": "https://www.jleague.jp/match/j2/2026/102117/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1475,7 +1475,7 @@
       "away": "ＦＣ今治",
       "stadium": "ユアテックスタジアム仙台",
       "url": "https://www.jleague.jp/match/j2/2026/102118/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1488,7 +1488,7 @@
       "away": "藤枝ＭＹＦＣ",
       "stadium": "ＣＩＴＹ　ＦＯＯＴＢＡＬＬ　ＳＴＡＴＩＯＮ",
       "url": "https://www.jleague.jp/match/j2/2026/102119/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1501,7 +1501,7 @@
       "away": "カターレ富山",
       "stadium": "ＮＡＣＫ５スタジアム大宮",
       "url": "https://www.jleague.jp/match/j2/2026/102120/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1514,7 +1514,7 @@
       "away": "いわきＦＣ",
       "stadium": "レモンガススタジアム平塚",
       "url": "https://www.jleague.jp/match/j2/2026/102121/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1527,7 +1527,7 @@
       "away": "横浜ＦＣ",
       "stadium": "ＪＩＴ　リサイクルインク　スタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/102122/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1540,7 +1540,7 @@
       "away": "サガン鳥栖",
       "stadium": "デンカビッグスワンスタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/102123/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1553,7 +1553,7 @@
       "away": "大分トリニータ",
       "stadium": "ヤマハスタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/102124/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1566,7 +1566,7 @@
       "away": "ヴァンラーレ八戸",
       "stadium": "鳴門・大塚スポーツパーク ポカリスエットスタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/102125/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1579,7 +1579,7 @@
       "away": "ブラウブリッツ秋田",
       "stadium": "いちご宮崎新富サッカー場",
       "url": "https://www.jleague.jp/match/j2/2026/102126/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1592,7 +1592,7 @@
       "away": "横浜ＦＣ",
       "stadium": "ＮＡＣＫ５スタジアム大宮",
       "url": "https://www.jleague.jp/match/j2/2026/102411/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1605,7 +1605,7 @@
       "away": "徳島ヴォルティス",
       "stadium": "藤枝総合運動公園サッカー場",
       "url": "https://www.jleague.jp/match/j2/2026/102412/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1618,7 +1618,7 @@
       "away": "ＦＣ今治",
       "stadium": "ソユースタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/102507/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1631,7 +1631,7 @@
       "away": "テゲバジャーロ宮崎",
       "stadium": "ＮＤソフトスタジアム山形",
       "url": "https://www.jleague.jp/match/j2/2026/102508/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1644,7 +1644,7 @@
       "away": "ベガルタ仙台",
       "stadium": "デンカビッグスワンスタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/102509/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1657,7 +1657,7 @@
       "away": "北海道コンサドーレ札幌",
       "stadium": "富山県総合運動公園陸上競技場",
       "url": "https://www.jleague.jp/match/j2/2026/102510/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1670,7 +1670,7 @@
       "away": "ヴァンラーレ八戸",
       "stadium": "駅前不動産スタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/102511/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1683,7 +1683,7 @@
       "away": "ヴァンフォーレ甲府",
       "stadium": "クラサスドーム大分",
       "url": "https://www.jleague.jp/match/j2/2026/102512/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1696,7 +1696,7 @@
       "away": "ジュビロ磐田",
       "stadium": "ハワイアンズスタジアムいわき",
       "url": "https://www.jleague.jp/match/j2/2026/102513/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1709,7 +1709,7 @@
       "away": "栃木シティ",
       "stadium": "レモンガススタジアム平塚",
       "url": "https://www.jleague.jp/match/j2/2026/102514/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1722,7 +1722,7 @@
       "away": "湘南ベルマーレ",
       "stadium": "札幌厚別公園競技場",
       "url": "https://www.jleague.jp/match/j2/2026/103114/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1735,7 +1735,7 @@
       "away": "モンテディオ山形",
       "stadium": "プライフーズスタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/103115/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1748,7 +1748,7 @@
       "away": "ＲＢ大宮アルディージャ",
       "stadium": "ユアテックスタジアム仙台",
       "url": "https://www.jleague.jp/match/j2/2026/103116/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1761,7 +1761,7 @@
       "away": "いわきＦＣ",
       "stadium": "ＣＩＴＹ　ＦＯＯＴＢＡＬＬ　ＳＴＡＴＩＯＮ",
       "url": "https://www.jleague.jp/match/j2/2026/103118/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1774,7 +1774,7 @@
       "away": "カターレ富山",
       "stadium": "デンカビッグスワンスタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/103119/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1787,7 +1787,7 @@
       "away": "サガン鳥栖",
       "stadium": "ヤマハスタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/103120/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1800,7 +1800,7 @@
       "away": "横浜ＦＣ",
       "stadium": "鳴門・大塚スポーツパーク ポカリスエットスタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/103121/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1813,7 +1813,7 @@
       "away": "大分トリニータ",
       "stadium": "いちご宮崎新富サッカー場",
       "url": "https://www.jleague.jp/match/j2/2026/103122/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1826,7 +1826,7 @@
       "away": "ヴァンフォーレ甲府",
       "stadium": "アシックス里山スタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/103123/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1839,7 +1839,7 @@
       "away": "藤枝ＭＹＦＣ",
       "stadium": "ソユースタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/103117/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1852,7 +1852,7 @@
       "away": "ベガルタ仙台",
       "stadium": "富山県総合運動公園陸上競技場",
       "url": "https://www.jleague.jp/match/j2/2026/110307/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1865,7 +1865,7 @@
       "away": "徳島ヴォルティス",
       "stadium": "ＮＤソフトスタジアム山形",
       "url": "https://www.jleague.jp/match/j2/2026/110308/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1878,7 +1878,7 @@
       "away": "いわきＦＣ",
       "stadium": "ＮＡＣＫ５スタジアム大宮",
       "url": "https://www.jleague.jp/match/j2/2026/110309/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1891,7 +1891,7 @@
       "away": "ブラウブリッツ秋田",
       "stadium": "ニッパツ三ツ沢球技場",
       "url": "https://www.jleague.jp/match/j2/2026/110310/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1904,7 +1904,7 @@
       "away": "サガン鳥栖",
       "stadium": "レモンガススタジアム平塚",
       "url": "https://www.jleague.jp/match/j2/2026/110311/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1917,7 +1917,7 @@
       "away": "アルビレックス新潟",
       "stadium": "ＪＩＴ　リサイクルインク　スタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/110312/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1930,7 +1930,7 @@
       "away": "ジュビロ磐田",
       "stadium": "藤枝総合運動公園サッカー場",
       "url": "https://www.jleague.jp/match/j2/2026/110313/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1943,7 +1943,7 @@
       "away": "ヴァンラーレ八戸",
       "stadium": "クラサスドーム大分",
       "url": "https://www.jleague.jp/match/j2/2026/110314/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1956,7 +1956,7 @@
       "away": "栃木シティ",
       "stadium": "いちご宮崎新富サッカー場",
       "url": "https://www.jleague.jp/match/j2/2026/110315/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1969,7 +1969,7 @@
       "away": "北海道コンサドーレ札幌",
       "stadium": "アシックス里山スタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/110316/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1982,7 +1982,7 @@
       "away": "大分トリニータ",
       "stadium": "ソユースタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/110712/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -1995,7 +1995,7 @@
       "away": "モンテディオ山形",
       "stadium": "ハワイアンズスタジアムいわき",
       "url": "https://www.jleague.jp/match/j2/2026/110713/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2008,7 +2008,7 @@
       "away": "藤枝ＭＹＦＣ",
       "stadium": "ニッパツ三ツ沢球技場",
       "url": "https://www.jleague.jp/match/j2/2026/110714/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2021,7 +2021,7 @@
       "away": "ＦＣ今治",
       "stadium": "デンカビッグスワンスタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/110715/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2034,7 +2034,7 @@
       "away": "テゲバジャーロ宮崎",
       "stadium": "鳴門・大塚スポーツパーク ポカリスエットスタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/110716/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2047,7 +2047,7 @@
       "away": "カターレ富山",
       "stadium": "駅前不動産スタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/110717/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2060,7 +2060,7 @@
       "away": "北海道コンサドーレ札幌",
       "stadium": "プライフーズスタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/110806/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2073,7 +2073,7 @@
       "away": "ＲＢ大宮アルディージャ",
       "stadium": "ＣＩＴＹ　ＦＯＯＴＢＡＬＬ　ＳＴＡＴＩＯＮ",
       "url": "https://www.jleague.jp/match/j2/2026/110807/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2086,7 +2086,7 @@
       "away": "湘南ベルマーレ",
       "stadium": "ヤマハスタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/110808/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2099,7 +2099,7 @@
       "away": "ヴァンフォーレ甲府",
       "stadium": "ユアテックスタジアム仙台",
       "url": "https://www.jleague.jp/match/j2/2026/110809/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2112,7 +2112,7 @@
       "away": "モンテディオ山形",
       "stadium": "ＮＡＣＫ５スタジアム大宮",
       "url": "https://www.jleague.jp/match/j2/2026/111401/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2125,7 +2125,7 @@
       "away": "横浜ＦＣ",
       "stadium": "レモンガススタジアム平塚",
       "url": "https://www.jleague.jp/match/j2/2026/111402/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2138,7 +2138,7 @@
       "away": "テゲバジャーロ宮崎",
       "stadium": "デンカビッグスワンスタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/111403/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2151,7 +2151,7 @@
       "away": "ヴァンフォーレ甲府",
       "stadium": "藤枝総合運動公園サッカー場",
       "url": "https://www.jleague.jp/match/j2/2026/111404/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2164,7 +2164,7 @@
       "away": "栃木シティ",
       "stadium": "クラサスドーム大分",
       "url": "https://www.jleague.jp/match/j2/2026/111405/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2177,7 +2177,7 @@
       "away": "サガン鳥栖",
       "stadium": "札幌厚別公園競技場",
       "url": "https://www.jleague.jp/match/j2/2026/111505/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2190,7 +2190,7 @@
       "away": "いわきＦＣ",
       "stadium": "プライフーズスタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/111506/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2203,7 +2203,7 @@
       "away": "ブラウブリッツ秋田",
       "stadium": "ユアテックスタジアム仙台",
       "url": "https://www.jleague.jp/match/j2/2026/111507/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2216,7 +2216,7 @@
       "away": "徳島ヴォルティス",
       "stadium": "富山県総合運動公園陸上競技場",
       "url": "https://www.jleague.jp/match/j2/2026/111508/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2229,7 +2229,7 @@
       "away": "ジュビロ磐田",
       "stadium": "アシックス里山スタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/111509/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2242,7 +2242,7 @@
       "away": "モンテディオ山形",
       "stadium": "ソユースタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/112110/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2255,7 +2255,7 @@
       "away": "アルビレックス新潟",
       "stadium": "ＣＩＴＹ　ＦＯＯＴＢＡＬＬ　ＳＴＡＴＩＯＮ",
       "url": "https://www.jleague.jp/match/j2/2026/112111/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2268,7 +2268,7 @@
       "away": "北海道コンサドーレ札幌",
       "stadium": "ニッパツ三ツ沢球技場",
       "url": "https://www.jleague.jp/match/j2/2026/112112/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2281,7 +2281,7 @@
       "away": "ヴァンラーレ八戸",
       "stadium": "ＪＩＴ　リサイクルインク　スタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/112113/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2294,7 +2294,7 @@
       "away": "大分トリニータ",
       "stadium": "富山県総合運動公園陸上競技場",
       "url": "https://www.jleague.jp/match/j2/2026/112114/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2307,7 +2307,7 @@
       "away": "ＲＢ大宮アルディージャ",
       "stadium": "ヤマハスタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/112115/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2320,7 +2320,7 @@
       "away": "ＦＣ今治",
       "stadium": "藤枝総合運動公園サッカー場",
       "url": "https://www.jleague.jp/match/j2/2026/112116/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2333,7 +2333,7 @@
       "away": "ベガルタ仙台",
       "stadium": "駅前不動産スタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/112117/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2346,7 +2346,7 @@
       "away": "いわきＦＣ",
       "stadium": "いちご宮崎新富サッカー場",
       "url": "https://www.jleague.jp/match/j2/2026/112118/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2359,7 +2359,7 @@
       "away": "湘南ベルマーレ",
       "stadium": "鳴門・大塚スポーツパーク ポカリスエットスタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/112202/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2372,7 +2372,7 @@
       "away": "アルビレックス新潟",
       "stadium": "プライフーズスタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/112508/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2385,7 +2385,7 @@
       "away": "テゲバジャーロ宮崎",
       "stadium": "アシックス里山スタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/112509/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2398,7 +2398,7 @@
       "away": "藤枝ＭＹＦＣ",
       "stadium": "大和ハウス プレミストドーム",
       "url": "https://www.jleague.jp/match/j2/2026/112510/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2411,7 +2411,7 @@
       "away": "ジュビロ磐田",
       "stadium": "ＮＤソフトスタジアム山形",
       "url": "https://www.jleague.jp/match/j2/2026/112511/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2424,7 +2424,7 @@
       "away": "カターレ富山",
       "stadium": "ハワイアンズスタジアムいわき",
       "url": "https://www.jleague.jp/match/j2/2026/112512/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2437,7 +2437,7 @@
       "away": "ブラウブリッツ秋田",
       "stadium": "ＣＩＴＹ　ＦＯＯＴＢＡＬＬ　ＳＴＡＴＩＯＮ",
       "url": "https://www.jleague.jp/match/j2/2026/112513/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2450,7 +2450,7 @@
       "away": "徳島ヴォルティス",
       "stadium": "ＮＡＣＫ５スタジアム大宮",
       "url": "https://www.jleague.jp/match/j2/2026/112514/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2463,7 +2463,7 @@
       "away": "ベガルタ仙台",
       "stadium": "ニッパツ三ツ沢球技場",
       "url": "https://www.jleague.jp/match/j2/2026/112515/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2476,7 +2476,7 @@
       "away": "ヴァンフォーレ甲府",
       "stadium": "レモンガススタジアム平塚",
       "url": "https://www.jleague.jp/match/j2/2026/112516/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2489,7 +2489,7 @@
       "away": "大分トリニータ",
       "stadium": "駅前不動産スタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/112517/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2502,7 +2502,7 @@
       "away": "ＦＣ今治",
       "stadium": "ＮＡＣＫ５スタジアム大宮",
       "url": "https://www.jleague.jp/match/j2/2026/112809/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2515,7 +2515,7 @@
       "away": "藤枝ＭＹＦＣ",
       "stadium": "プライフーズスタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/112905/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2528,7 +2528,7 @@
       "away": "モンテディオ山形",
       "stadium": "ユアテックスタジアム仙台",
       "url": "https://www.jleague.jp/match/j2/2026/112906/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2541,7 +2541,7 @@
       "away": "横浜ＦＣ",
       "stadium": "ソユースタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/112907/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2554,7 +2554,7 @@
       "away": "カターレ富山",
       "stadium": "レモンガススタジアム平塚",
       "url": "https://www.jleague.jp/match/j2/2026/112908/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2567,7 +2567,7 @@
       "away": "ヴァンフォーレ甲府",
       "stadium": "デンカビッグスワンスタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/112909/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2580,7 +2580,7 @@
       "away": "栃木シティ",
       "stadium": "ヤマハスタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/112910/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2593,7 +2593,7 @@
       "away": "徳島ヴォルティス",
       "stadium": "クラサスドーム大分",
       "url": "https://www.jleague.jp/match/j2/2026/112911/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2606,7 +2606,7 @@
       "away": "サガン鳥栖",
       "stadium": "KUROKIRI STADIUM",
       "url": "https://www.jleague.jp/match/j2/2026/112912/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2619,7 +2619,7 @@
       "away": "北海道コンサドーレ札幌",
       "stadium": "ハワイアンズスタジアムいわき",
       "url": "https://www.jleague.jp/match/j2/2026/112913/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2632,7 +2632,7 @@
       "away": "アルビレックス新潟",
       "stadium": "大和ハウス プレミストドーム",
       "url": "https://www.jleague.jp/match/j2/2026/120508/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2645,7 +2645,7 @@
       "away": "テゲバジャーロ宮崎",
       "stadium": "ＣＩＴＹ　ＦＯＯＴＢＡＬＬ　ＳＴＡＴＩＯＮ",
       "url": "https://www.jleague.jp/match/j2/2026/120509/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2658,7 +2658,7 @@
       "away": "ヴァンラーレ八戸",
       "stadium": "ニッパツ三ツ沢球技場",
       "url": "https://www.jleague.jp/match/j2/2026/120510/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2671,7 +2671,7 @@
       "away": "サガン鳥栖",
       "stadium": "ＪＩＴ　リサイクルインク　スタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/120511/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2684,7 +2684,7 @@
       "away": "ブラウブリッツ秋田",
       "stadium": "藤枝総合運動公園サッカー場",
       "url": "https://www.jleague.jp/match/j2/2026/120512/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2697,7 +2697,7 @@
       "away": "ジュビロ磐田",
       "stadium": "鳴門・大塚スポーツパーク ポカリスエットスタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/120513/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2710,7 +2710,7 @@
       "away": "いわきＦＣ",
       "stadium": "ＮＤソフトスタジアム山形",
       "url": "https://www.jleague.jp/match/j2/2026/120605/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2723,7 +2723,7 @@
       "away": "湘南ベルマーレ",
       "stadium": "ユアテックスタジアム仙台",
       "url": "https://www.jleague.jp/match/j2/2026/120606/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2736,7 +2736,7 @@
       "away": "ＲＢ大宮アルディージャ",
       "stadium": "富山県総合運動公園陸上競技場",
       "url": "https://www.jleague.jp/match/j2/2026/120607/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2749,7 +2749,7 @@
       "away": "ブラウブリッツ秋田",
       "stadium": "ＪＩＴ　リサイクルインク　スタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/121204/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2762,7 +2762,7 @@
       "away": "カターレ富山",
       "stadium": "大和ハウス プレミストドーム",
       "url": "https://www.jleague.jp/match/j2/2026/121205/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2775,7 +2775,7 @@
       "away": "ベガルタ仙台",
       "stadium": "ＮＡＣＫ５スタジアム大宮",
       "url": "https://www.jleague.jp/match/j2/2026/121206/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2788,7 +2788,7 @@
       "away": "栃木シティ",
       "stadium": "藤枝総合運動公園サッカー場",
       "url": "https://www.jleague.jp/match/j2/2026/121207/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2801,7 +2801,7 @@
       "away": "横浜ＦＣ",
       "stadium": "駅前不動産スタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/121208/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2814,7 +2814,7 @@
       "away": "テゲバジャーロ宮崎",
       "stadium": "クラサスドーム大分",
       "url": "https://www.jleague.jp/match/j2/2026/121209/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2827,7 +2827,7 @@
       "away": "徳島ヴォルティス",
       "stadium": "ハワイアンズスタジアムいわき",
       "url": "https://www.jleague.jp/match/j2/2026/121210/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2840,7 +2840,7 @@
       "away": "ヴァンラーレ八戸",
       "stadium": "ＮＤソフトスタジアム山形",
       "url": "https://www.jleague.jp/match/j2/2026/121309/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2853,7 +2853,7 @@
       "away": "ＦＣ今治",
       "stadium": "レモンガススタジアム平塚",
       "url": "https://www.jleague.jp/match/j2/2026/121310/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2866,7 +2866,7 @@
       "away": "アルビレックス新潟",
       "stadium": "ヤマハスタジアム",
       "url": "https://www.jleague.jp/match/j2/2026/121311/",
-      "checkedAt": "2026-12-25T17:45:39.543Z",
+      "checkedAt": "2026-12-26T16:23:22.734Z",
       "note": ""
     },
     {
@@ -2879,7 +2879,7 @@
       "away": "大分トリニータ",
       "stadium": "アシックス里山スタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/021402/",
-      "checkedAt": "2026-12-25T17:45:42.675Z",
+      "checkedAt": "2026-12-26T16:23:25.638Z",
       "note": ""
     },
     {
@@ -2892,7 +2892,7 @@
       "away": "北海道コンサドーレ札幌",
       "stadium": "ＣＩＴＹ　ＦＯＯＴＢＡＬＬ　ＳＴＡＴＩＯＮ",
       "url": "https://www.jleague.jp/match/j2/2027/022012/",
-      "checkedAt": "2026-12-25T17:45:43.849Z",
+      "checkedAt": "2026-12-26T16:23:26.502Z",
       "note": " "
     },
     {
@@ -2905,7 +2905,7 @@
       "away": "ＲＢ大宮アルディージャ",
       "stadium": "ニッパツ三ツ沢球技場",
       "url": "https://www.jleague.jp/match/j2/2027/022013/",
-      "checkedAt": "2026-12-25T17:45:44.785Z",
+      "checkedAt": "2026-12-26T16:23:27.352Z",
       "note": " "
     },
     {
@@ -2918,7 +2918,7 @@
       "away": "ヴァンラーレ八戸",
       "stadium": "レモンガススタジアム平塚",
       "url": "https://www.jleague.jp/match/j2/2027/022014/",
-      "checkedAt": "2026-12-25T17:45:45.757Z",
+      "checkedAt": "2026-12-26T16:23:28.209Z",
       "note": " "
     },
     {
@@ -2931,7 +2931,7 @@
       "away": "ヴァンフォーレ甲府",
       "stadium": "ヤマハスタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/022015/",
-      "checkedAt": "2026-12-25T17:45:46.908Z",
+      "checkedAt": "2026-12-26T16:23:29.107Z",
       "note": " "
     },
     {
@@ -2944,7 +2944,7 @@
       "away": "アルビレックス新潟",
       "stadium": "駅前不動産スタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/022018/",
-      "checkedAt": "2026-12-25T17:45:48.262Z",
+      "checkedAt": "2026-12-26T16:23:30.002Z",
       "note": " "
     },
     {
@@ -2957,7 +2957,7 @@
       "away": "藤枝ＭＹＦＣ",
       "stadium": "ハワイアンズスタジアムいわき",
       "url": "https://www.jleague.jp/match/j2/2027/022103/",
-      "checkedAt": "2026-12-25T17:45:49.601Z",
+      "checkedAt": "2026-12-26T16:23:31.183Z",
       "note": ""
     },
     {
@@ -2970,7 +2970,7 @@
       "away": "カターレ富山",
       "stadium": "鳴門・大塚スポーツパーク ポカリスエットスタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/022104/",
-      "checkedAt": "2026-12-25T17:45:50.572Z",
+      "checkedAt": "2026-12-26T16:23:32.573Z",
       "note": ""
     },
     {
@@ -2983,7 +2983,7 @@
       "away": "モンテディオ山形",
       "stadium": "いちご宮崎新富サッカー場",
       "url": "https://www.jleague.jp/match/j2/2027/022105/",
-      "checkedAt": "2026-12-25T17:45:51.397Z",
+      "checkedAt": "2026-12-26T16:23:33.929Z",
       "note": ""
     },
     {
@@ -2996,7 +2996,7 @@
       "away": "ブラウブリッツ秋田",
       "stadium": "アシックス里山スタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/022106/",
-      "checkedAt": "2026-12-25T17:45:52.294Z",
+      "checkedAt": "2026-12-26T16:23:35.332Z",
       "note": ""
     },
     {
@@ -3009,7 +3009,7 @@
       "away": "ベガルタ仙台",
       "stadium": "クラサスドーム大分",
       "url": "https://www.jleague.jp/match/j2/2027/022107/",
-      "checkedAt": "2026-12-25T17:45:53.140Z",
+      "checkedAt": "2026-12-26T16:23:36.322Z",
       "note": ""
     },
     {
@@ -3022,7 +3022,7 @@
       "away": "ヴァンラーレ八戸",
       "stadium": "大和ハウス プレミストドーム",
       "url": "https://www.jleague.jp/match/j2/2027/022711/",
-      "checkedAt": "2026-12-25T17:45:54.006Z",
+      "checkedAt": "2026-12-26T16:23:37.850Z",
       "note": "※２／２７（土）　ｏｒ　２／２８（日）"
     },
     {
@@ -3035,7 +3035,7 @@
       "away": "ジュビロ磐田",
       "stadium": "ＮＡＣＫ５スタジアム大宮",
       "url": "https://www.jleague.jp/match/j2/2027/022714/",
-      "checkedAt": "2026-12-25T17:45:55.414Z",
+      "checkedAt": "2026-12-26T16:23:38.736Z",
       "note": "※２／２７（土）　ｏｒ　２／２８（日）"
     },
     {
@@ -3048,7 +3048,7 @@
       "away": "モンテディオ山形",
       "stadium": "ニッパツ三ツ沢球技場",
       "url": "https://www.jleague.jp/match/j2/2027/022715/",
-      "checkedAt": "2026-12-25T17:45:56.386Z",
+      "checkedAt": "2026-12-26T16:23:39.577Z",
       "note": "※２／２７（土）　ｏｒ　２／２８（日）"
     },
     {
@@ -3061,7 +3061,7 @@
       "away": "湘南ベルマーレ",
       "stadium": "ＪＩＴ　リサイクルインク　スタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/022716/",
-      "checkedAt": "2026-12-25T17:45:57.385Z",
+      "checkedAt": "2026-12-26T16:23:40.441Z",
       "note": "※２／２７（土）　ｏｒ　２／２８（日）"
     },
     {
@@ -3074,7 +3074,7 @@
       "away": "大分トリニータ",
       "stadium": "藤枝総合運動公園サッカー場",
       "url": "https://www.jleague.jp/match/j2/2027/022717/",
-      "checkedAt": "2026-12-25T17:45:58.218Z",
+      "checkedAt": "2026-12-26T16:23:41.319Z",
       "note": "※２／２７（土）　ｏｒ　２／２８（日）"
     },
     {
@@ -3087,7 +3087,7 @@
       "away": "アルビレックス新潟",
       "stadium": "いちご宮崎新富サッカー場",
       "url": "https://www.jleague.jp/match/j2/2027/022807/",
-      "checkedAt": "2026-12-25T17:45:59.550Z",
+      "checkedAt": "2026-12-26T16:23:42.211Z",
       "note": ""
     },
     {
@@ -3100,7 +3100,7 @@
       "away": "いわきＦＣ",
       "stadium": "ユアテックスタジアム仙台",
       "url": "https://www.jleague.jp/match/j2/2027/022808/",
-      "checkedAt": "2026-12-25T17:46:00.985Z",
+      "checkedAt": "2026-12-26T16:23:43.074Z",
       "note": ""
     },
     {
@@ -3113,7 +3113,7 @@
       "away": "サガン鳥栖",
       "stadium": "ＣＩＴＹ　ＦＯＯＴＢＡＬＬ　ＳＴＡＴＩＯＮ",
       "url": "https://www.jleague.jp/match/j2/2027/022809/",
-      "checkedAt": "2026-12-25T17:46:02.348Z",
+      "checkedAt": "2026-12-26T16:23:43.914Z",
       "note": ""
     },
     {
@@ -3126,7 +3126,7 @@
       "away": "ブラウブリッツ秋田",
       "stadium": "鳴門・大塚スポーツパーク ポカリスエットスタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/022810/",
-      "checkedAt": "2026-12-25T17:46:03.202Z",
+      "checkedAt": "2026-12-26T16:23:45.136Z",
       "note": ""
     },
     {
@@ -3139,7 +3139,7 @@
       "away": "カターレ富山",
       "stadium": "アシックス里山スタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/022811/",
-      "checkedAt": "2026-12-25T17:46:04.037Z",
+      "checkedAt": "2026-12-26T16:23:46.429Z",
       "note": ""
     },
     {
@@ -3152,7 +3152,7 @@
       "away": "北海道コンサドーレ札幌",
       "stadium": "ＮＡＣＫ５スタジアム大宮",
       "url": "https://www.jleague.jp/match/j2/2027/030614/",
-      "checkedAt": "2026-12-25T17:46:04.951Z",
+      "checkedAt": "2026-12-26T16:23:47.251Z",
       "note": " "
     },
     {
@@ -3165,7 +3165,7 @@
       "away": "徳島ヴォルティス",
       "stadium": "レモンガススタジアム平塚",
       "url": "https://www.jleague.jp/match/j2/2027/030615/",
-      "checkedAt": "2026-12-25T17:46:05.763Z",
+      "checkedAt": "2026-12-26T16:23:48.100Z",
       "note": " "
     },
     {
@@ -3178,7 +3178,7 @@
       "away": "栃木シティ",
       "stadium": "デンカビッグスワンスタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/030617/",
-      "checkedAt": "2026-12-25T17:46:07.161Z",
+      "checkedAt": "2026-12-26T16:23:49.832Z",
       "note": " "
     },
     {
@@ -3191,7 +3191,7 @@
       "away": "モンテディオ山形",
       "stadium": "駅前不動産スタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/030620/",
-      "checkedAt": "2026-12-25T17:46:08.003Z",
+      "checkedAt": "2026-12-26T16:23:50.865Z",
       "note": " "
     },
     {
@@ -3204,7 +3204,7 @@
       "away": "藤枝ＭＹＦＣ",
       "stadium": "ヤマハスタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/030619/",
-      "checkedAt": "2026-12-25T17:46:08.856Z",
+      "checkedAt": "2026-12-26T16:23:51.703Z",
       "note": " "
     },
     {
@@ -3217,7 +3217,7 @@
       "away": "ＦＣ今治",
       "stadium": "プライフーズスタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/030707/",
-      "checkedAt": "2026-12-25T17:46:09.700Z",
+      "checkedAt": "2026-12-26T16:23:52.576Z",
       "note": ""
     },
     {
@@ -3230,7 +3230,7 @@
       "away": "大分トリニータ",
       "stadium": "ＪＩＴ　リサイクルインク　スタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/030708/",
-      "checkedAt": "2026-12-25T17:46:10.557Z",
+      "checkedAt": "2026-12-26T16:23:53.933Z",
       "note": ""
     },
     {
@@ -3243,7 +3243,7 @@
       "away": "横浜ＦＣ",
       "stadium": "ユアテックスタジアム仙台",
       "url": "https://www.jleague.jp/match/j2/2027/030709/",
-      "checkedAt": "2026-12-25T17:46:11.418Z",
+      "checkedAt": "2026-12-26T16:23:54.911Z",
       "note": ""
     },
     {
@@ -3256,7 +3256,7 @@
       "away": "ブラウブリッツ秋田",
       "stadium": "富山県総合運動公園陸上競技場",
       "url": "https://www.jleague.jp/match/j2/2027/030710/",
-      "checkedAt": "2026-12-25T17:46:12.416Z",
+      "checkedAt": "2026-12-26T16:23:55.768Z",
       "note": ""
     },
     {
@@ -3269,7 +3269,7 @@
       "away": "テゲバジャーロ宮崎",
       "stadium": "ハワイアンズスタジアムいわき",
       "url": "https://www.jleague.jp/match/j2/2027/030711/",
-      "checkedAt": "2026-12-25T17:46:13.309Z",
+      "checkedAt": "2026-12-26T16:23:56.643Z",
       "note": ""
     },
     {
@@ -3282,7 +3282,7 @@
       "away": "ジュビロ磐田",
       "stadium": "クラサスドーム大分",
       "url": "https://www.jleague.jp/match/j2/2027/031318/",
-      "checkedAt": "2026-12-25T17:46:14.519Z",
+      "checkedAt": "2026-12-26T16:23:57.506Z",
       "note": " "
     },
     {
@@ -3295,7 +3295,7 @@
       "away": "ヴァンラーレ八戸",
       "stadium": "ユアテックスタジアム仙台",
       "url": "https://www.jleague.jp/match/j2/2027/031311/",
-      "checkedAt": "2026-12-25T17:46:15.851Z",
+      "checkedAt": "2026-12-26T16:23:58.480Z",
       "note": " "
     },
     {
@@ -3308,7 +3308,7 @@
       "away": "いわきＦＣ",
       "stadium": "ソユースタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/031312/",
-      "checkedAt": "2026-12-25T17:46:16.729Z",
+      "checkedAt": "2026-12-26T16:23:59.307Z",
       "note": " "
     },
     {
@@ -3321,7 +3321,7 @@
       "away": "アルビレックス新潟",
       "stadium": "ＮＤソフトスタジアム山形",
       "url": "https://www.jleague.jp/match/j2/2027/031313/",
-      "checkedAt": "2026-12-25T17:46:18.076Z",
+      "checkedAt": "2026-12-26T16:24:00.232Z",
       "note": " "
     },
     {
@@ -3334,7 +3334,7 @@
       "away": "徳島ヴォルティス",
       "stadium": "ＣＩＴＹ　ＦＯＯＴＢＡＬＬ　ＳＴＡＴＩＯＮ",
       "url": "https://www.jleague.jp/match/j2/2027/031314/",
-      "checkedAt": "2026-12-25T17:46:18.912Z",
+      "checkedAt": "2026-12-26T16:24:01.099Z",
       "note": " "
     },
     {
@@ -3347,7 +3347,7 @@
       "away": "ＲＢ大宮アルディージャ",
       "stadium": "レモンガススタジアム平塚",
       "url": "https://www.jleague.jp/match/j2/2027/031315/",
-      "checkedAt": "2026-12-25T17:46:19.758Z",
+      "checkedAt": "2026-12-26T16:24:03.125Z",
       "note": " "
     },
     {
@@ -3360,7 +3360,7 @@
       "away": "カターレ富山",
       "stadium": "藤枝総合運動公園サッカー場",
       "url": "https://www.jleague.jp/match/j2/2027/031316/",
-      "checkedAt": "2026-12-25T17:46:21.851Z",
+      "checkedAt": "2026-12-26T16:24:04.001Z",
       "note": " "
     },
     {
@@ -3373,7 +3373,7 @@
       "away": "ＦＣ今治",
       "stadium": "駅前不動産スタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/031317/",
-      "checkedAt": "2026-12-25T17:46:22.719Z",
+      "checkedAt": "2026-12-26T16:24:05.002Z",
       "note": " "
     },
     {
@@ -3386,7 +3386,7 @@
       "away": "ヴァンフォーレ甲府",
       "stadium": "いちご宮崎新富サッカー場",
       "url": "https://www.jleague.jp/match/j2/2027/031319/",
-      "checkedAt": "2026-12-25T17:46:23.678Z",
+      "checkedAt": "2026-12-26T16:24:05.855Z",
       "note": " "
     },
     {
@@ -3399,7 +3399,7 @@
       "away": "横浜ＦＣ",
       "stadium": "大和ハウス プレミストドーム",
       "url": "https://www.jleague.jp/match/j2/2027/031404/",
-      "checkedAt": "2026-12-25T17:46:24.504Z",
+      "checkedAt": "2026-12-26T16:24:06.728Z",
       "note": ""
     },
     {
@@ -3412,7 +3412,7 @@
       "away": "栃木シティ",
       "stadium": "プライフーズスタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/031701/",
-      "checkedAt": "2026-12-25T17:46:25.346Z",
+      "checkedAt": "2026-12-26T16:24:07.581Z",
       "note": ""
     },
     {
@@ -3425,7 +3425,7 @@
       "away": "ベガルタ仙台",
       "stadium": "アシックス里山スタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/031709/",
-      "checkedAt": "2026-12-25T17:46:26.196Z",
+      "checkedAt": "2026-12-26T16:24:08.495Z",
       "note": ""
     },
     {
@@ -3438,7 +3438,7 @@
       "away": "ジュビロ磐田",
       "stadium": "ソユースタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/031702/",
-      "checkedAt": "2026-12-25T17:46:27.051Z",
+      "checkedAt": "2026-12-26T16:24:09.829Z",
       "note": ""
     },
     {
@@ -3451,7 +3451,7 @@
       "away": "テゲバジャーロ宮崎",
       "stadium": "ニッパツ三ツ沢球技場",
       "url": "https://www.jleague.jp/match/j2/2027/031703/",
-      "checkedAt": "2026-12-25T17:46:28.315Z",
+      "checkedAt": "2026-12-26T16:24:11.012Z",
       "note": ""
     },
     {
@@ -3464,7 +3464,7 @@
       "away": "モンテディオ山形",
       "stadium": "ＪＩＴ　リサイクルインク　スタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/031704/",
-      "checkedAt": "2026-12-25T17:46:29.161Z",
+      "checkedAt": "2026-12-26T16:24:11.914Z",
       "note": ""
     },
     {
@@ -3477,7 +3477,7 @@
       "away": "湘南ベルマーレ",
       "stadium": "デンカビッグスワンスタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/031705/",
-      "checkedAt": "2026-12-25T17:46:30.023Z",
+      "checkedAt": "2026-12-26T16:24:12.799Z",
       "note": ""
     },
     {
@@ -3490,7 +3490,7 @@
       "away": "いわきＦＣ",
       "stadium": "富山県総合運動公園陸上競技場",
       "url": "https://www.jleague.jp/match/j2/2027/031706/",
-      "checkedAt": "2026-12-25T17:46:30.869Z",
+      "checkedAt": "2026-12-26T16:24:13.681Z",
       "note": ""
     },
     {
@@ -3503,7 +3503,7 @@
       "away": "サガン鳥栖",
       "stadium": "藤枝総合運動公園サッカー場",
       "url": "https://www.jleague.jp/match/j2/2027/031707/",
-      "checkedAt": "2026-12-25T17:46:32.258Z",
+      "checkedAt": "2026-12-26T16:24:15.021Z",
       "note": ""
     },
     {
@@ -3516,7 +3516,7 @@
       "away": "ＲＢ大宮アルディージャ",
       "stadium": "鳴門・大塚スポーツパーク ポカリスエットスタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/031708/",
-      "checkedAt": "2026-12-25T17:46:33.089Z",
+      "checkedAt": "2026-12-26T16:24:15.872Z",
       "note": ""
     },
     {
@@ -3529,7 +3529,7 @@
       "away": "北海道コンサドーレ札幌",
       "stadium": "クラサスドーム大分",
       "url": "https://www.jleague.jp/match/j2/2027/031710/",
-      "checkedAt": "2026-12-25T17:46:33.951Z",
+      "checkedAt": "2026-12-26T16:24:16.722Z",
       "note": ""
     },
     {
@@ -3542,7 +3542,7 @@
       "away": "モンテディオ山形",
       "stadium": "大和ハウス プレミストドーム",
       "url": "https://www.jleague.jp/match/j2/2027/032010/",
-      "checkedAt": "2026-12-25T17:46:34.806Z",
+      "checkedAt": "2026-12-26T16:24:17.613Z",
       "note": " "
     },
     {
@@ -3555,7 +3555,7 @@
       "away": "ヴァンフォーレ甲府",
       "stadium": "プライフーズスタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/032102/",
-      "checkedAt": "2026-12-25T17:46:35.697Z",
+      "checkedAt": "2026-12-26T16:24:18.442Z",
       "note": ""
     },
     {
@@ -3568,7 +3568,7 @@
       "away": "藤枝ＭＹＦＣ",
       "stadium": "ユアテックスタジアム仙台",
       "url": "https://www.jleague.jp/match/j2/2027/032103/",
-      "checkedAt": "2026-12-25T17:46:36.531Z",
+      "checkedAt": "2026-12-26T16:24:19.302Z",
       "note": ""
     },
     {
@@ -3581,7 +3581,7 @@
       "away": "ブラウブリッツ秋田",
       "stadium": "ＮＡＣＫ５スタジアム大宮",
       "url": "https://www.jleague.jp/match/j2/2027/032104/",
-      "checkedAt": "2026-12-25T17:46:37.387Z",
+      "checkedAt": "2026-12-26T16:24:20.172Z",
       "note": ""
     },
     {
@@ -3594,7 +3594,7 @@
       "away": "湘南ベルマーレ",
       "stadium": "ニッパツ三ツ沢球技場",
       "url": "https://www.jleague.jp/match/j2/2027/032105/",
-      "checkedAt": "2026-12-25T17:46:38.262Z",
+      "checkedAt": "2026-12-26T16:24:21.033Z",
       "note": ""
     },
     {
@@ -3607,7 +3607,7 @@
       "away": "サガン鳥栖",
       "stadium": "富山県総合運動公園陸上競技場",
       "url": "https://www.jleague.jp/match/j2/2027/032106/",
-      "checkedAt": "2026-12-25T17:46:39.646Z",
+      "checkedAt": "2026-12-26T16:24:21.875Z",
       "note": ""
     },
     {
@@ -3620,7 +3620,7 @@
       "away": "テゲバジャーロ宮崎",
       "stadium": "ヤマハスタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/032107/",
-      "checkedAt": "2026-12-25T17:46:40.538Z",
+      "checkedAt": "2026-12-26T16:24:22.790Z",
       "note": ""
     },
     {
@@ -3633,7 +3633,7 @@
       "away": "アルビレックス新潟",
       "stadium": "鳴門・大塚スポーツパーク ポカリスエットスタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/032108/",
-      "checkedAt": "2026-12-25T17:46:41.842Z",
+      "checkedAt": "2026-12-26T16:24:23.698Z",
       "note": ""
     },
     {
@@ -3646,7 +3646,7 @@
       "away": "栃木シティ",
       "stadium": "アシックス里山スタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/032109/",
-      "checkedAt": "2026-12-25T17:46:42.685Z",
+      "checkedAt": "2026-12-26T16:24:24.855Z",
       "note": ""
     },
     {
@@ -3659,7 +3659,7 @@
       "away": "大分トリニータ",
       "stadium": "ハワイアンズスタジアムいわき",
       "url": "https://www.jleague.jp/match/j2/2027/032110/",
-      "checkedAt": "2026-12-25T17:46:44.098Z",
+      "checkedAt": "2026-12-26T16:24:25.713Z",
       "note": ""
     },
     {
@@ -3672,7 +3672,7 @@
       "away": "カターレ富山",
       "stadium": "ＣＩＴＹ　ＦＯＯＴＢＡＬＬ　ＳＴＡＴＩＯＮ",
       "url": "https://www.jleague.jp/match/j2/2027/032727/",
-      "checkedAt": "2026-12-25T17:46:44.985Z",
+      "checkedAt": "2026-12-26T16:24:26.622Z",
       "note": ""
     },
     {
@@ -3685,7 +3685,7 @@
       "away": "北海道コンサドーレ札幌",
       "stadium": "レモンガススタジアム平塚",
       "url": "https://www.jleague.jp/match/j2/2027/032705/",
-      "checkedAt": "2026-12-25T17:46:46.194Z",
+      "checkedAt": "2026-12-26T16:24:28.036Z",
       "note": " "
     },
     {
@@ -3698,7 +3698,7 @@
       "away": "いわきＦＣ",
       "stadium": "デンカビッグスワンスタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/032707/",
-      "checkedAt": "2026-12-25T17:46:47.072Z",
+      "checkedAt": "2026-12-26T16:24:29.513Z",
       "note": " "
     },
     {
@@ -3711,7 +3711,7 @@
       "away": "横浜ＦＣ",
       "stadium": "藤枝総合運動公園サッカー場",
       "url": "https://www.jleague.jp/match/j2/2027/032708/",
-      "checkedAt": "2026-12-25T17:46:47.930Z",
+      "checkedAt": "2026-12-26T16:24:30.445Z",
       "note": " "
     },
     {
@@ -3724,7 +3724,7 @@
       "away": "ジュビロ磐田",
       "stadium": "駅前不動産スタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/032709/",
-      "checkedAt": "2026-12-25T17:46:48.903Z",
+      "checkedAt": "2026-12-26T16:24:31.336Z",
       "note": " "
     },
     {
@@ -3737,7 +3737,7 @@
       "away": "大分トリニータ",
       "stadium": "プライフーズスタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/032803/",
-      "checkedAt": "2026-12-25T17:46:49.874Z",
+      "checkedAt": "2026-12-26T16:24:32.707Z",
       "note": ""
     },
     {
@@ -3750,7 +3750,7 @@
       "away": "ベガルタ仙台",
       "stadium": "ソユースタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/032804/",
-      "checkedAt": "2026-12-25T17:46:50.734Z",
+      "checkedAt": "2026-12-26T16:24:33.704Z",
       "note": ""
     },
     {
@@ -3763,7 +3763,7 @@
       "away": "ＦＣ今治",
       "stadium": "ＮＤソフトスタジアム山形",
       "url": "https://www.jleague.jp/match/j2/2027/032805/",
-      "checkedAt": "2026-12-25T17:46:51.924Z",
+      "checkedAt": "2026-12-26T16:24:35.161Z",
       "note": ""
     },
     {
@@ -3776,7 +3776,7 @@
       "away": "ＲＢ大宮アルディージャ",
       "stadium": "ＪＩＴ　リサイクルインク　スタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/032807/",
-      "checkedAt": "2026-12-25T17:46:53.262Z",
+      "checkedAt": "2026-12-26T16:24:36.352Z",
       "note": ""
     },
     {
@@ -3789,7 +3789,7 @@
       "away": "徳島ヴォルティス",
       "stadium": "いちご宮崎新富サッカー場",
       "url": "https://www.jleague.jp/match/j2/2027/032808/",
-      "checkedAt": "2026-12-25T17:46:54.121Z",
+      "checkedAt": "2026-12-26T16:24:37.171Z",
       "note": ""
     },
     {
@@ -3802,7 +3802,7 @@
       "away": "ヴァンフォーレ甲府",
       "stadium": "大和ハウス プレミストドーム",
       "url": "https://www.jleague.jp/match/j2/2027/040311/",
-      "checkedAt": "2026-12-25T17:46:55.497Z",
+      "checkedAt": "2026-12-26T16:24:38.016Z",
       "note": " "
     },
     {
@@ -3815,7 +3815,7 @@
       "away": "栃木シティ",
       "stadium": "ユアテックスタジアム仙台",
       "url": "https://www.jleague.jp/match/j2/2027/040312/",
-      "checkedAt": "2026-12-25T17:46:56.683Z",
+      "checkedAt": "2026-12-26T16:24:38.886Z",
       "note": " "
     },
     {
@@ -3828,7 +3828,7 @@
       "away": "藤枝ＭＹＦＣ",
       "stadium": "ＮＡＣＫ５スタジアム大宮",
       "url": "https://www.jleague.jp/match/j2/2027/040315/",
-      "checkedAt": "2026-12-25T17:46:57.532Z",
+      "checkedAt": "2026-12-26T16:24:40.065Z",
       "note": " "
     },
     {
@@ -3841,7 +3841,7 @@
       "away": "横浜ＦＣ",
       "stadium": "エコパスタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/040317/",
-      "checkedAt": "2026-12-25T17:46:58.372Z",
+      "checkedAt": "2026-12-26T16:24:41.080Z",
       "note": " "
     },
     {
@@ -3854,7 +3854,7 @@
       "away": "サガン鳥栖",
       "stadium": "クラサスドーム大分",
       "url": "https://www.jleague.jp/match/j2/2027/040320/",
-      "checkedAt": "2026-12-25T17:46:59.236Z",
+      "checkedAt": "2026-12-26T16:24:42.272Z",
       "note": " "
     },
     {
@@ -3867,7 +3867,7 @@
       "away": "テゲバジャーロ宮崎",
       "stadium": "ソユースタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/040406/",
-      "checkedAt": "2026-12-25T17:47:00.079Z",
+      "checkedAt": "2026-12-26T16:24:43.242Z",
       "note": ""
     },
     {
@@ -3880,7 +3880,7 @@
       "away": "ヴァンラーレ八戸",
       "stadium": "富山県総合運動公園陸上競技場",
       "url": "https://www.jleague.jp/match/j2/2027/040407/",
-      "checkedAt": "2026-12-25T17:47:00.920Z",
+      "checkedAt": "2026-12-26T16:24:44.117Z",
       "note": ""
     },
     {
@@ -3893,7 +3893,7 @@
       "away": "モンテディオ山形",
       "stadium": "鳴門・大塚スポーツパーク ポカリスエットスタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/040408/",
-      "checkedAt": "2026-12-25T17:47:02.569Z",
+      "checkedAt": "2026-12-26T16:24:44.947Z",
       "note": ""
     },
     {
@@ -3906,7 +3906,7 @@
       "away": "アルビレックス新潟",
       "stadium": "アシックス里山スタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/040409/",
-      "checkedAt": "2026-12-25T17:47:03.493Z",
+      "checkedAt": "2026-12-26T16:24:46.143Z",
       "note": ""
     },
     {
@@ -3919,7 +3919,7 @@
       "away": "湘南ベルマーレ",
       "stadium": "ハワイアンズスタジアムいわき",
       "url": "https://www.jleague.jp/match/j2/2027/040410/",
-      "checkedAt": "2026-12-25T17:47:04.473Z",
+      "checkedAt": "2026-12-26T16:24:47.048Z",
       "note": ""
     },
     {
@@ -3932,7 +3932,7 @@
       "away": "徳島ヴォルティス",
       "stadium": "ニッパツ三ツ沢球技場",
       "url": "https://www.jleague.jp/match/j2/2027/041012/",
-      "checkedAt": "2026-12-25T17:47:05.302Z",
+      "checkedAt": "2026-12-26T16:24:47.927Z",
       "note": " "
     },
     {
@@ -3945,7 +3945,7 @@
       "away": "藤枝ＭＹＦＣ",
       "stadium": "レモンガススタジアム平塚",
       "url": "https://www.jleague.jp/match/j2/2027/041013/",
-      "checkedAt": "2026-12-25T17:47:06.163Z",
+      "checkedAt": "2026-12-26T16:24:48.777Z",
       "note": " "
     },
     {
@@ -3958,7 +3958,7 @@
       "away": "いわきＦＣ",
       "stadium": "ＪＩＴ　リサイクルインク　スタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/041014/",
-      "checkedAt": "2026-12-25T17:47:07.021Z",
+      "checkedAt": "2026-12-26T16:24:49.629Z",
       "note": " "
     },
     {
@@ -3971,7 +3971,7 @@
       "away": "ブラウブリッツ秋田",
       "stadium": "デンカビッグスワンスタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/041015/",
-      "checkedAt": "2026-12-25T17:47:07.877Z",
+      "checkedAt": "2026-12-26T16:24:50.997Z",
       "note": " "
     },
     {
@@ -3984,7 +3984,7 @@
       "away": "ＦＣ今治",
       "stadium": "ヤマハスタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/041016/",
-      "checkedAt": "2026-12-25T17:47:09.256Z",
+      "checkedAt": "2026-12-26T16:24:51.994Z",
       "note": " "
     },
     {
@@ -3997,7 +3997,7 @@
       "away": "北海道コンサドーレ札幌",
       "stadium": "駅前不動産スタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/041017/",
-      "checkedAt": "2026-12-25T17:47:10.114Z",
+      "checkedAt": "2026-12-26T16:24:52.848Z",
       "note": " "
     },
     {
@@ -4010,7 +4010,7 @@
       "away": "ベガルタ仙台",
       "stadium": "KUROKIRI STADIUM",
       "url": "https://www.jleague.jp/match/j2/2027/041019/",
-      "checkedAt": "2026-12-25T17:47:10.924Z",
+      "checkedAt": "2026-12-26T16:24:54.030Z",
       "note": " "
     },
     {
@@ -4023,7 +4023,7 @@
       "away": "ＲＢ大宮アルディージャ",
       "stadium": "プライフーズスタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/041104/",
-      "checkedAt": "2026-12-25T17:47:11.850Z",
+      "checkedAt": "2026-12-26T16:24:54.892Z",
       "note": ""
     },
     {
@@ -4036,7 +4036,7 @@
       "away": "モンテディオ山形",
       "stadium": "ＣＩＴＹ　ＦＯＯＴＢＡＬＬ　ＳＴＡＴＩＯＮ",
       "url": "https://www.jleague.jp/match/j2/2027/041105/",
-      "checkedAt": "2026-12-25T17:47:12.823Z",
+      "checkedAt": "2026-12-26T16:24:55.739Z",
       "note": ""
     },
     {
@@ -4049,7 +4049,7 @@
       "away": "カターレ富山",
       "stadium": "クラサスドーム大分",
       "url": "https://www.jleague.jp/match/j2/2027/041106/",
-      "checkedAt": "2026-12-25T17:47:14.105Z",
+      "checkedAt": "2026-12-26T16:24:56.611Z",
       "note": ""
     },
     {
@@ -4062,7 +4062,7 @@
       "away": "栃木シティ",
       "stadium": "ハワイアンズスタジアムいわき",
       "url": "https://www.jleague.jp/match/j2/2027/041713/",
-      "checkedAt": "2026-12-25T17:47:15.291Z",
+      "checkedAt": "2026-12-26T16:24:57.455Z",
       "note": " "
     },
     {
@@ -4075,7 +4075,7 @@
       "away": "テゲバジャーロ宮崎",
       "stadium": "ＮＡＣＫ５スタジアム大宮",
       "url": "https://www.jleague.jp/match/j2/2027/041714/",
-      "checkedAt": "2026-12-25T17:47:16.158Z",
+      "checkedAt": "2026-12-26T16:24:58.298Z",
       "note": " "
     },
     {
@@ -4088,7 +4088,7 @@
       "away": "ベガルタ仙台",
       "stadium": "ＪＩＴ　リサイクルインク　スタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/041715/",
-      "checkedAt": "2026-12-25T17:47:17.036Z",
+      "checkedAt": "2026-12-26T16:24:59.217Z",
       "note": " "
     },
     {
@@ -4101,7 +4101,7 @@
       "away": "アルビレックス新潟",
       "stadium": "藤枝総合運動公園サッカー場",
       "url": "https://www.jleague.jp/match/j2/2027/041717/",
-      "checkedAt": "2026-12-25T17:47:17.999Z",
+      "checkedAt": "2026-12-26T16:25:00.063Z",
       "note": " "
     },
     {
@@ -4114,7 +4114,7 @@
       "away": "横浜ＦＣ",
       "stadium": "アシックス里山スタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/041719/",
-      "checkedAt": "2026-12-25T17:47:18.847Z",
+      "checkedAt": "2026-12-26T16:25:00.927Z",
       "note": " "
     },
     {
@@ -4127,7 +4127,7 @@
       "away": "サガン鳥栖",
       "stadium": "プライフーズスタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/041803/",
-      "checkedAt": "2026-12-25T17:47:19.857Z",
+      "checkedAt": "2026-12-26T16:25:02.670Z",
       "note": ""
     },
     {
@@ -4140,7 +4140,7 @@
       "away": "湘南ベルマーレ",
       "stadium": "ソユースタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/041804/",
-      "checkedAt": "2026-12-25T17:47:20.848Z",
+      "checkedAt": "2026-12-26T16:25:03.622Z",
       "note": ""
     },
     {
@@ -4153,7 +4153,7 @@
       "away": "大分トリニータ",
       "stadium": "ＮＤソフトスタジアム山形",
       "url": "https://www.jleague.jp/match/j2/2027/041805/",
-      "checkedAt": "2026-12-25T17:47:22.221Z",
+      "checkedAt": "2026-12-26T16:25:04.472Z",
       "note": ""
     },
     {
@@ -4166,7 +4166,7 @@
       "away": "ジュビロ磐田",
       "stadium": "富山県総合運動公園陸上競技場",
       "url": "https://www.jleague.jp/match/j2/2027/041806/",
-      "checkedAt": "2026-12-25T17:47:23.401Z",
+      "checkedAt": "2026-12-26T16:25:06.219Z",
       "note": ""
     },
     {
@@ -4179,7 +4179,7 @@
       "away": "北海道コンサドーレ札幌",
       "stadium": "鳴門・大塚スポーツパーク ポカリスエットスタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/041807/",
-      "checkedAt": "2026-12-25T17:47:24.216Z",
+      "checkedAt": "2026-12-26T16:25:07.203Z",
       "note": ""
     },
     {
@@ -4192,7 +4192,7 @@
       "away": "いわきＦＣ",
       "stadium": "ヤマハスタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/042417/",
-      "checkedAt": "2026-12-25T17:47:25.097Z",
+      "checkedAt": "2026-12-26T16:25:08.046Z",
       "note": " "
     },
     {
@@ -4205,7 +4205,7 @@
       "away": "カターレ富山",
       "stadium": "ユアテックスタジアム仙台",
       "url": "https://www.jleague.jp/match/j2/2027/042412/",
-      "checkedAt": "2026-12-25T17:47:25.939Z",
+      "checkedAt": "2026-12-26T16:25:09.023Z",
       "note": " "
     },
     {
@@ -4218,7 +4218,7 @@
       "away": "藤枝ＭＹＦＣ",
       "stadium": "ＮＤソフトスタジアム山形",
       "url": "https://www.jleague.jp/match/j2/2027/042413/",
-      "checkedAt": "2026-12-25T17:47:26.794Z",
+      "checkedAt": "2026-12-26T16:25:10.109Z",
       "note": " "
     },
     {
@@ -4231,7 +4231,7 @@
       "away": "湘南ベルマーレ",
       "stadium": "ＣＩＴＹ　ＦＯＯＴＢＡＬＬ　ＳＴＡＴＩＯＮ",
       "url": "https://www.jleague.jp/match/j2/2027/042414/",
-      "checkedAt": "2026-12-25T17:47:27.627Z",
+      "checkedAt": "2026-12-26T16:25:11.022Z",
       "note": " "
     },
     {
@@ -4244,7 +4244,7 @@
       "away": "ヴァンフォーレ甲府",
       "stadium": "ニッパツ三ツ沢球技場",
       "url": "https://www.jleague.jp/match/j2/2027/042415/",
-      "checkedAt": "2026-12-25T17:47:28.480Z",
+      "checkedAt": "2026-12-26T16:25:11.913Z",
       "note": " "
     },
     {
@@ -4257,7 +4257,7 @@
       "away": "ＲＢ大宮アルディージャ",
       "stadium": "デンカビッグスワンスタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/042416/",
-      "checkedAt": "2026-12-25T17:47:30.075Z",
+      "checkedAt": "2026-12-26T16:25:12.800Z",
       "note": " "
     },
     {
@@ -4270,7 +4270,7 @@
       "away": "徳島ヴォルティス",
       "stadium": "駅前不動産スタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/042418/",
-      "checkedAt": "2026-12-25T17:47:30.919Z",
+      "checkedAt": "2026-12-26T16:25:14.379Z",
       "note": " "
     },
     {
@@ -4283,7 +4283,7 @@
       "away": "ブラウブリッツ秋田",
       "stadium": "クラサスドーム大分",
       "url": "https://www.jleague.jp/match/j2/2027/042419/",
-      "checkedAt": "2026-12-25T17:47:31.920Z",
+      "checkedAt": "2026-12-26T16:25:15.746Z",
       "note": " "
     },
     {
@@ -4296,7 +4296,7 @@
       "away": "ヴァンラーレ八戸",
       "stadium": "いちご宮崎新富サッカー場",
       "url": "https://www.jleague.jp/match/j2/2027/042420/",
-      "checkedAt": "2026-12-25T17:47:32.798Z",
+      "checkedAt": "2026-12-26T16:25:17.191Z",
       "note": " "
     },
     {
@@ -4309,7 +4309,7 @@
       "away": "ＦＣ今治",
       "stadium": "大和ハウス プレミストドーム",
       "url": "https://www.jleague.jp/match/j2/2027/042504/",
-      "checkedAt": "2026-12-25T17:47:33.636Z",
+      "checkedAt": "2026-12-26T16:25:18.161Z",
       "note": ""
     },
     {
@@ -4322,7 +4322,7 @@
       "away": "モンテディオ山形",
       "stadium": "富山県総合運動公園陸上競技場",
       "url": "https://www.jleague.jp/match/j2/2027/042918/",
-      "checkedAt": "2026-12-25T17:47:34.951Z",
+      "checkedAt": "2026-12-26T16:25:18.990Z",
       "note": ""
     },
     {
@@ -4335,7 +4335,7 @@
       "away": "テゲバジャーロ宮崎",
       "stadium": "大和ハウス プレミストドーム",
       "url": "https://www.jleague.jp/match/j2/2027/042911/",
-      "checkedAt": "2026-12-25T17:47:35.811Z",
+      "checkedAt": "2026-12-26T16:25:20.429Z",
       "note": ""
     },
     {
@@ -4348,7 +4348,7 @@
       "away": "ヴァンラーレ八戸",
       "stadium": "ソユースタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/042912/",
-      "checkedAt": "2026-12-25T17:47:36.622Z",
+      "checkedAt": "2026-12-26T16:25:21.268Z",
       "note": ""
     },
     {
@@ -4361,7 +4361,7 @@
       "away": "栃木シティ",
       "stadium": "ＮＡＣＫ５スタジアム大宮",
       "url": "https://www.jleague.jp/match/j2/2027/042914/",
-      "checkedAt": "2026-12-25T17:47:37.450Z",
+      "checkedAt": "2026-12-26T16:25:22.067Z",
       "note": ""
     },
     {
@@ -4374,7 +4374,7 @@
       "away": "大分トリニータ",
       "stadium": "レモンガススタジアム平塚",
       "url": "https://www.jleague.jp/match/j2/2027/042915/",
-      "checkedAt": "2026-12-25T17:47:38.633Z",
+      "checkedAt": "2026-12-26T16:25:23.125Z",
       "note": ""
     },
     {
@@ -4387,7 +4387,7 @@
       "away": "ＦＣ今治",
       "stadium": "ＪＩＴ　リサイクルインク　スタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/042916/",
-      "checkedAt": "2026-12-25T17:47:39.492Z",
+      "checkedAt": "2026-12-26T16:25:23.970Z",
       "note": ""
     },
     {
@@ -4400,7 +4400,7 @@
       "away": "横浜ＦＣ",
       "stadium": "デンカビッグスワンスタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/042917/",
-      "checkedAt": "2026-12-25T17:47:40.327Z",
+      "checkedAt": "2026-12-26T16:25:24.831Z",
       "note": ""
     },
     {
@@ -4413,7 +4413,7 @@
       "away": "ベガルタ仙台",
       "stadium": "ヤマハスタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/042919/",
-      "checkedAt": "2026-12-25T17:47:41.191Z",
+      "checkedAt": "2026-12-26T16:25:25.806Z",
       "note": ""
     },
     {
@@ -4426,7 +4426,7 @@
       "away": "サガン鳥栖",
       "stadium": "ハワイアンズスタジアムいわき",
       "url": "https://www.jleague.jp/match/j2/2027/042913/",
-      "checkedAt": "2026-12-25T17:47:42.015Z",
+      "checkedAt": "2026-12-26T16:25:27.105Z",
       "note": ""
     },
     {
@@ -4439,7 +4439,7 @@
       "away": "藤枝ＭＹＦＣ",
       "stadium": "鳴門・大塚スポーツパーク ポカリスエットスタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/042920/",
-      "checkedAt": "2026-12-25T17:47:42.938Z",
+      "checkedAt": "2026-12-26T16:25:27.933Z",
       "note": ""
     },
     {
@@ -4452,7 +4452,7 @@
       "away": "北海道コンサドーレ札幌",
       "stadium": "藤枝総合運動公園サッカー場",
       "url": "https://www.jleague.jp/match/j2/2027/050316/",
-      "checkedAt": "2026-12-25T17:47:43.837Z",
+      "checkedAt": "2026-12-26T16:25:29.744Z",
       "note": " "
     },
     {
@@ -4465,7 +4465,7 @@
       "away": "徳島ヴォルティス",
       "stadium": "アシックス里山スタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/050317/",
-      "checkedAt": "2026-12-25T17:47:44.963Z",
+      "checkedAt": "2026-12-26T16:25:30.592Z",
       "note": " "
     },
     {
@@ -4478,7 +4478,7 @@
       "away": "ジュビロ磐田",
       "stadium": "プライフーズスタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/050406/",
-      "checkedAt": "2026-12-25T17:47:45.829Z",
+      "checkedAt": "2026-12-26T16:25:31.423Z",
       "note": ""
     },
     {
@@ -4491,7 +4491,7 @@
       "away": "アルビレックス新潟",
       "stadium": "ユアテックスタジアム仙台",
       "url": "https://www.jleague.jp/match/j2/2027/050407/",
-      "checkedAt": "2026-12-25T17:47:47.279Z",
+      "checkedAt": "2026-12-26T16:25:32.295Z",
       "note": ""
     },
     {
@@ -4504,7 +4504,7 @@
       "away": "湘南ベルマーレ",
       "stadium": "ＮＤソフトスタジアム山形",
       "url": "https://www.jleague.jp/match/j2/2027/050408/",
-      "checkedAt": "2026-12-25T17:47:48.119Z",
+      "checkedAt": "2026-12-26T16:25:33.151Z",
       "note": ""
     },
     {
@@ -4517,7 +4517,7 @@
       "away": "ヴァンフォーレ甲府",
       "stadium": "ＣＩＴＹ　ＦＯＯＴＢＡＬＬ　ＳＴＡＴＩＯＮ",
       "url": "https://www.jleague.jp/match/j2/2027/050409/",
-      "checkedAt": "2026-12-25T17:47:48.967Z",
+      "checkedAt": "2026-12-26T16:25:34.016Z",
       "note": ""
     },
     {
@@ -4530,7 +4530,7 @@
       "away": "いわきＦＣ",
       "stadium": "ニッパツ三ツ沢球技場",
       "url": "https://www.jleague.jp/match/j2/2027/050410/",
-      "checkedAt": "2026-12-25T17:47:49.798Z",
+      "checkedAt": "2026-12-26T16:25:35.358Z",
       "note": ""
     },
     {
@@ -4543,7 +4543,7 @@
       "away": "ブラウブリッツ秋田",
       "stadium": "駅前不動産スタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/050411/",
-      "checkedAt": "2026-12-25T17:47:50.674Z",
+      "checkedAt": "2026-12-26T16:25:36.212Z",
       "note": ""
     },
     {
@@ -4556,7 +4556,7 @@
       "away": "ＲＢ大宮アルディージャ",
       "stadium": "クラサスドーム大分",
       "url": "https://www.jleague.jp/match/j2/2027/050412/",
-      "checkedAt": "2026-12-25T17:47:51.647Z",
+      "checkedAt": "2026-12-26T16:25:37.096Z",
       "note": ""
     },
     {
@@ -4569,7 +4569,7 @@
       "away": "カターレ富山",
       "stadium": "いちご宮崎新富サッカー場",
       "url": "https://www.jleague.jp/match/j2/2027/050413/",
-      "checkedAt": "2026-12-25T17:47:52.829Z",
+      "checkedAt": "2026-12-26T16:25:38.036Z",
       "note": ""
     },
     {
@@ -4582,7 +4582,7 @@
       "away": "ジュビロ磐田",
       "stadium": "大和ハウス プレミストドーム",
       "url": "https://www.jleague.jp/match/j2/2027/050911/",
-      "checkedAt": "2026-12-25T17:47:53.647Z",
+      "checkedAt": "2026-12-26T16:25:38.906Z",
       "note": ""
     },
     {
@@ -4595,7 +4595,7 @@
       "away": "ベガルタ仙台",
       "stadium": "鳴門・大塚スポーツパーク ポカリスエットスタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/050919/",
-      "checkedAt": "2026-12-25T17:47:55.523Z",
+      "checkedAt": "2026-12-26T16:25:40.097Z",
       "note": ""
     },
     {
@@ -4608,7 +4608,7 @@
       "away": "ブラウブリッツ秋田",
       "stadium": "ＮＤソフトスタジアム山形",
       "url": "https://www.jleague.jp/match/j2/2027/050912/",
-      "checkedAt": "2026-12-25T17:47:56.385Z",
+      "checkedAt": "2026-12-26T16:25:41.009Z",
       "note": ""
     },
     {
@@ -4621,7 +4621,7 @@
       "away": "サガン鳥栖",
       "stadium": "ＮＡＣＫ５スタジアム大宮",
       "url": "https://www.jleague.jp/match/j2/2027/050914/",
-      "checkedAt": "2026-12-25T17:47:57.632Z",
+      "checkedAt": "2026-12-26T16:25:41.956Z",
       "note": ""
     },
     {
@@ -4634,7 +4634,7 @@
       "away": "栃木シティ",
       "stadium": "ニッパツ三ツ沢球技場",
       "url": "https://www.jleague.jp/match/j2/2027/050915/",
-      "checkedAt": "2026-12-25T17:47:58.460Z",
+      "checkedAt": "2026-12-26T16:25:42.880Z",
       "note": ""
     },
     {
@@ -4647,7 +4647,7 @@
       "away": "テゲバジャーロ宮崎",
       "stadium": "レモンガススタジアム平塚",
       "url": "https://www.jleague.jp/match/j2/2027/050916/",
-      "checkedAt": "2026-12-25T17:47:59.326Z",
+      "checkedAt": "2026-12-26T16:25:43.711Z",
       "note": ""
     },
     {
@@ -4660,7 +4660,7 @@
       "away": "大分トリニータ",
       "stadium": "デンカビッグスワンスタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/050917/",
-      "checkedAt": "2026-12-25T17:48:00.311Z",
+      "checkedAt": "2026-12-26T16:25:44.580Z",
       "note": ""
     },
     {
@@ -4673,7 +4673,7 @@
       "away": "ヴァンフォーレ甲府",
       "stadium": "富山県総合運動公園陸上競技場",
       "url": "https://www.jleague.jp/match/j2/2027/050918/",
-      "checkedAt": "2026-12-25T17:48:01.647Z",
+      "checkedAt": "2026-12-26T16:25:45.643Z",
       "note": ""
     },
     {
@@ -4686,7 +4686,7 @@
       "away": "藤枝ＭＹＦＣ",
       "stadium": "アシックス里山スタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/050920/",
-      "checkedAt": "2026-12-25T17:48:02.674Z",
+      "checkedAt": "2026-12-26T16:25:46.480Z",
       "note": ""
     },
     {
@@ -4699,7 +4699,7 @@
       "away": "ヴァンラーレ八戸",
       "stadium": "ハワイアンズスタジアムいわき",
       "url": "https://www.jleague.jp/match/j2/2027/050913/",
-      "checkedAt": "2026-12-25T17:48:03.858Z",
+      "checkedAt": "2026-12-26T16:25:47.351Z",
       "note": ""
     },
     {
@@ -4712,7 +4712,7 @@
       "away": "ベガルタ仙台",
       "stadium": "大和ハウス プレミストドーム",
       "url": "https://www.jleague.jp/match/j2/2027/051511/",
-      "checkedAt": "2026-12-25T17:48:04.710Z",
+      "checkedAt": "2026-12-26T16:25:48.218Z",
       "note": " "
     },
     {
@@ -4725,7 +4725,7 @@
       "away": "湘南ベルマーレ",
       "stadium": "駅前不動産スタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/051518/",
-      "checkedAt": "2026-12-25T17:48:05.761Z",
+      "checkedAt": "2026-12-26T16:25:49.189Z",
       "note": " "
     },
     {
@@ -4738,7 +4738,7 @@
       "away": "藤枝ＭＹＦＣ",
       "stadium": "ＪＩＴ　リサイクルインク　スタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/051515/",
-      "checkedAt": "2026-12-25T17:48:06.599Z",
+      "checkedAt": "2026-12-26T16:25:50.545Z",
       "note": " "
     },
     {
@@ -4751,7 +4751,7 @@
       "away": "徳島ヴォルティス",
       "stadium": "プライフーズスタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/051604/",
-      "checkedAt": "2026-12-25T17:48:07.415Z",
+      "checkedAt": "2026-12-26T16:25:51.388Z",
       "note": ""
     },
     {
@@ -4764,7 +4764,7 @@
       "away": "ＲＢ大宮アルディージャ",
       "stadium": "ハワイアンズスタジアムいわき",
       "url": "https://www.jleague.jp/match/j2/2027/051605/",
-      "checkedAt": "2026-12-25T17:48:08.294Z",
+      "checkedAt": "2026-12-26T16:25:52.234Z",
       "note": ""
     },
     {
@@ -4777,7 +4777,7 @@
       "away": "栃木シティ",
       "stadium": "ソユースタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/051606/",
-      "checkedAt": "2026-12-25T17:48:09.135Z",
+      "checkedAt": "2026-12-26T16:25:53.066Z",
       "note": ""
     },
     {
@@ -4790,7 +4790,7 @@
       "away": "アルビレックス新潟",
       "stadium": "富山県総合運動公園陸上競技場",
       "url": "https://www.jleague.jp/match/j2/2027/051607/",
-      "checkedAt": "2026-12-25T17:48:10.126Z",
+      "checkedAt": "2026-12-26T16:25:53.921Z",
       "note": ""
     },
     {
@@ -4803,7 +4803,7 @@
       "away": "モンテディオ山形",
       "stadium": "ヤマハスタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/051608/",
-      "checkedAt": "2026-12-25T17:48:11.000Z",
+      "checkedAt": "2026-12-26T16:25:54.891Z",
       "note": ""
     },
     {
@@ -4816,7 +4816,7 @@
       "away": "横浜ＦＣ",
       "stadium": "クラサスドーム大分",
       "url": "https://www.jleague.jp/match/j2/2027/051609/",
-      "checkedAt": "2026-12-25T17:48:11.850Z",
+      "checkedAt": "2026-12-26T16:25:56.080Z",
       "note": ""
     },
     {
@@ -4829,7 +4829,7 @@
       "away": "ＦＣ今治",
       "stadium": "いちご宮崎新富サッカー場",
       "url": "https://www.jleague.jp/match/j2/2027/051610/",
-      "checkedAt": "2026-12-25T17:48:12.731Z",
+      "checkedAt": "2026-12-26T16:25:56.902Z",
       "note": ""
     },
     {
@@ -4842,7 +4842,7 @@
       "away": "サガン鳥栖",
       "stadium": "ユアテックスタジアム仙台",
       "url": "https://www.jleague.jp/match/j2/2027/052301/",
-      "checkedAt": "2026-12-25T17:48:14.073Z",
+      "checkedAt": "2026-12-26T16:25:57.784Z",
       "note": ""
     },
     {
@@ -4855,7 +4855,7 @@
       "away": "北海道コンサドーレ札幌",
       "stadium": "ソユースタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/052302/",
-      "checkedAt": "2026-12-25T17:48:14.913Z",
+      "checkedAt": "2026-12-26T16:25:58.976Z",
       "note": ""
     },
     {
@@ -4868,7 +4868,7 @@
       "away": "ＲＢ大宮アルディージャ",
       "stadium": "ＮＤソフトスタジアム山形",
       "url": "https://www.jleague.jp/match/j2/2027/052303/",
-      "checkedAt": "2026-12-25T17:48:15.742Z",
+      "checkedAt": "2026-12-26T16:26:00.021Z",
       "note": ""
     },
     {
@@ -4881,7 +4881,7 @@
       "away": "大分トリニータ",
       "stadium": "ＣＩＴＹ　ＦＯＯＴＢＡＬＬ　ＳＴＡＴＩＯＮ",
       "url": "https://www.jleague.jp/match/j2/2027/052304/",
-      "checkedAt": "2026-12-25T17:48:16.624Z",
+      "checkedAt": "2026-12-26T16:26:00.883Z",
       "note": ""
     },
     {
@@ -4894,7 +4894,7 @@
       "away": "カターレ富山",
       "stadium": "ニッパツ三ツ沢球技場",
       "url": "https://www.jleague.jp/match/j2/2027/052305/",
-      "checkedAt": "2026-12-25T17:48:17.804Z",
+      "checkedAt": "2026-12-26T16:26:01.859Z",
       "note": ""
     },
     {
@@ -4907,7 +4907,7 @@
       "away": "ジュビロ磐田",
       "stadium": "レモンガススタジアム平塚",
       "url": "https://www.jleague.jp/match/j2/2027/052306/",
-      "checkedAt": "2026-12-25T17:48:18.645Z",
+      "checkedAt": "2026-12-26T16:26:02.838Z",
       "note": ""
     },
     {
@@ -4920,7 +4920,7 @@
       "away": "ヴァンラーレ八戸",
       "stadium": "デンカビッグスワンスタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/052307/",
-      "checkedAt": "2026-12-25T17:48:19.489Z",
+      "checkedAt": "2026-12-26T16:26:03.728Z",
       "note": ""
     },
     {
@@ -4933,7 +4933,7 @@
       "away": "テゲバジャーロ宮崎",
       "stadium": "藤枝総合運動公園サッカー場",
       "url": "https://www.jleague.jp/match/j2/2027/052308/",
-      "checkedAt": "2026-12-25T17:48:20.326Z",
+      "checkedAt": "2026-12-26T16:26:04.825Z",
       "note": ""
     },
     {
@@ -4946,7 +4946,7 @@
       "away": "ヴァンフォーレ甲府",
       "stadium": "鳴門・大塚スポーツパーク ポカリスエットスタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/052309/",
-      "checkedAt": "2026-12-25T17:48:21.768Z",
+      "checkedAt": "2026-12-26T16:26:05.673Z",
       "note": ""
     },
     {
@@ -4959,7 +4959,7 @@
       "away": "いわきＦＣ",
       "stadium": "アシックス里山スタジアム",
       "url": "https://www.jleague.jp/match/j2/2027/052310/",
-      "checkedAt": "2026-12-25T17:48:22.741Z",
+      "checkedAt": "2026-12-26T16:26:06.942Z",
       "note": ""
     }
   ]
