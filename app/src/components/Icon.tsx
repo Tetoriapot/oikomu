@@ -1,5 +1,6 @@
-type IconName = 'search' | 'calendar' | 'star' | 'arrow' | 'train' | 'chevron' | 'info' | 'link' | 'clock' | 'sun' | 'moon' | 'help';
+type IconName = 'search' | 'calendar' | 'star' | 'arrow' | 'train' | 'chevron' | 'info' | 'link' | 'clock' | 'sun' | 'moon' | 'help' | 'shirt';
 const paths: Record<IconName, string> = {
+  shirt: 'M8 3a4 4 0 0 0 8 0l6 3-2 5-3-1v11H7V10l-3 1-2-5 6-3Z',
   clock: 'M22 12a10 10 0 1 0-20 0 10 10 0 0 0 20 0M12 6v6l4 2',
   sun: 'M16 12a4 4 0 1 0-8 0 4 4 0 0 0 8 0M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1',
   moon: 'M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z',

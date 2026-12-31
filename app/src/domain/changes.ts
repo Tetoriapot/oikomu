@@ -1,5 +1,22 @@
 import type { Change, DemoDataset, Match } from './types';
 
+export function isDecision(change: Change) {
+  return change.fromValue === null && change.toValue !== null;
+}
+
+export function changeLabel(change: Change, match: Match) {
+  const decided = isDecision(change);
+  if (change.field === 'kickoffLocalTime') return decided ? '時刻決定' : '時刻変更';
+  if (change.field === 'stadiumId') return decided ? '会場決定' : '会場変更';
+  if (decided && match.status === 'date_tbd' && change.toValue === match.matchDate) return '開催候補日';
+  return decided ? '開催日決定' : '日程変更';
+}
+
+// Cards summarize the latest entry for each field. The detail page keeps the full history.
+export function latestChanges(match: Match) {
+  return [...new Map(match.history.map(change => [change.field, change])).values()];
+}
+
 export interface ChangeNotice {
   match: Match;
   date: string;

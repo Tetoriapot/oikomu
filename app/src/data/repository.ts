@@ -2,9 +2,12 @@ import demo from '../../../data/demo.json';
 import j1 from '../../../data/j1.json';
 import j2 from '../../../data/j2.json';
 import type { DatasetMode } from '../domain/types';
+import type { LeaguePlaces } from '../domain/search';
 import { combineDatasets } from './combine';
 import { validateDataset } from './validate';
 export { safeAccessUrl, validateDataset } from './validate';
+
+export const leaguePlaces: LeaguePlaces = { j1, j2 };
 
 export const getDataset = (mode: DatasetMode = 'jleague') => mode === 'jleague'
   ? combineDatasets(validateDataset(j1), validateDataset(j2))

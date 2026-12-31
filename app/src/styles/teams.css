@@ -1,0 +1,77 @@
+.team-entry {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 20px;
+  border: 1px solid var(--primary);
+  border-radius: var(--radius-card);
+  background: var(--surface);
+  font-size: 19px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.team-entry > svg:first-child { width: 44px; height: 44px; padding: 9px; border-radius: 12px; background: var(--primarySoft); }
+.team-entry small { display: block; font-weight: 500; color: var(--muted); }
+.team-entry > svg:last-child { margin-left: auto; }
+.team-entry:hover, .team-grid a:hover { background: var(--primarySoft); text-decoration: none; }
+.team-entry:active, .team-grid a:active { transform: translateY(1px); }
+.search-leagues, .team-tools { display: flex; align-items: center; gap: 16px; margin-bottom: 16px; }
+.search-leagues { justify-content: space-between; }
+.search-leagues .league-switch, .team-tools .league-switch { margin-bottom: 0; }
+.team-schedule-link { min-height: 44px; display: inline-flex; align-items: center; }
+.back-link + .team-schedule-link { margin-left: 16px; }
+.selection-actions:has(.team-schedule-link) { flex-wrap: wrap; }
+.team-tools .input-with-icon { flex: 1; min-width: 0; }
+.team-tools input::placeholder { color: var(--muted); opacity: 1; }
+.team-group { margin-top: 24px; }
+.team-group h2, .team-schedule h2 { margin-bottom: 12px; }
+.team-group small { margin-left: 12px; font-weight: 500; color: var(--muted); }
+.team-grid, .team-fixtures { margin: 0; padding: 0; list-style: none; }
+.team-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(240px, 100%), 1fr)); gap: 10px; }
+.team-grid a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 13px 16px;
+  height: 100%;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-button);
+  font-weight: 650;
+  text-decoration: none;
+  color: var(--text);
+}
+.team-grid svg { color: var(--primary); }
+.team-grid a:hover { border-color: var(--primary); }
+.team-fixtures { border: 1px solid var(--border); border-radius: var(--radius-card); background: var(--surface); }
+.team-fixtures li { display: grid; grid-template-columns: 200px 1fr auto; align-items: center; gap: 16px; padding: 18px 22px; }
+.team-fixtures li + li { border-top: 1px solid var(--border); }
+.team-date { display: grid; gap: 4px; }
+.team-date span, .team-candidates { font-size: 14px; color: var(--muted); }
+.team-pairing strong { display: block; font-size: 18px; margin: 4px 0; }
+.team-home, .team-away { padding: 1px 8px; font-weight: 700; border-radius: 5px; }
+.team-home { color: var(--primary); background: var(--primarySoft); }
+.team-away { color: var(--departure); background: var(--departureSoft); }
+.team-actions, .team-candidates { display: flex; flex-wrap: wrap; align-items: center; gap: 0 16px; font-size: 14px; }
+.team-actions a, .team-candidates a { display: inline-flex; align-items: center; min-height: 44px; }
+.team-schedule summary { cursor: pointer; font-weight: 700; min-height: 44px; }
+.team-grid a, .team-tools input, .team-schedule :is(a, summary) { scroll-margin-bottom: calc(76px + env(safe-area-inset-bottom)); }
+@media (min-width: 761px) and (max-width: 960px) {
+  .header-inner:has(nav a[href^="#/teams"]) { gap: 4px 10px; }
+  .header-inner nav:has(a[href^="#/teams"]) { gap: 0; }
+  .header-inner nav:has(a[href^="#/teams"]) a { padding-inline: 8px; }
+  .team-entry { flex: 0 0 315px; padding: 14px; gap: 10px; }
+  .team-fixtures li { grid-template-columns: 170px 1fr 150px; }
+  .team-actions { justify-content: center; }
+}
+@media (max-width: 760px) {
+  .page-intro.search-intro, .team-schedule .page-intro { flex-direction: column; align-items: stretch; gap: 14px; }
+  .team-entry { gap: 10px; font-size: 17px; padding: 10px 12px; }
+  .team-tools { flex-wrap: wrap; gap: 12px; justify-content: space-between; }
+  .team-tools .input-with-icon { flex: 1 0 100%; order: 1; }
+  .team-fixtures li { grid-template-columns: 1fr; padding: 16px; gap: 10px; }
+  .team-date { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 12px; }
+  .team-actions { justify-content: space-between; }
+  .team-schedule h1 { overflow-wrap: anywhere; }
+}

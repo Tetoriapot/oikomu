@@ -48,7 +48,7 @@ export interface DemoDataset {
   regions: Region[]; stations: Station[]; stadiums: Stadium[]; accessLinks: AccessLink[];
   teams: Team[]; matches: Match[]; coverage: Coverage[]; sources: Source[]; rules: DemoRules;
 }
-export type Place = { type: 'all' } | { type: 'station' | 'stadium' | 'region'; id: string };
+export type Place = { type: 'all' } | { type: 'station' | 'stadium' | 'region' | 'club'; id: string };
 export interface SearchState { date: DateKey; month: string; place: Place; view: 'list' | 'calendar'; }
 export interface TimeWindow { start: string; end: string; kind: 'arrival' | 'departure'; matchIds: string[]; ruleVersion: string; }
 export interface FavoriteStore { schemaVersion: 1; stationIds: string[]; }

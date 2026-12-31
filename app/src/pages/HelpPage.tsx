@@ -2,9 +2,14 @@ import { useApp } from '../app/context';
 import { routeUrl } from '../app/router';
 
 export function HelpPage() {
-  const { route } = useApp();
+  const { route, data } = useApp();
   return <div className="about-page help-page"><p className="eyebrow">操作方法と表示の意味</p><h1 tabIndex={-1}>Help</h1>
     <section className="panel spaced"><h2>日付と駅から調べる</h2><ol><li>日付を選び、駅・地域・スタジアムを候補から選択して「検索する」を押します。</li><li>「一覧」で駅ごとの試合と時間帯を、「月間」で月の予定を確認します。</li><li>駅名や試合名から詳細を開けます。星ボタンで駅を登録すると、お気に入りから呼び出せます。</li></ol><a href={routeUrl('/search', route)}>検索に戻る</a></section>
+    {data.meta.mode !== 'demo' && <section className="panel spaced">
+      <h2>チーム名で探す</h2>
+      <p>試合日が分からないときは、「<a href={routeUrl('/teams', route)}>チーム名で探す</a>」を開き、名前や読みの一部を入力してチームを選びます。日程の「当日の駅情報」から、開催会場のアクセス駅を確認できます。</p>
+      <p>J1・J2では、クラブ名を入力し、「クラブ」の候補を選ぶと、ホームとアウェイの両方を検索できます。駅は試合ごとの開催会場に合わせて表示します。特定のスタジアムでの試合を調べる場合は「会場」を選びます。</p>
+    </section>}
     <section className="panel spaced"><h2>よくある質問</h2>
       <details className="evidence-detail"><summary>デモ版ですが、試合日程は実データですか？</summary><p>通常表示はJリーグの公式日程を確認して収録した実データです。アプリはデモ版・実験公開中で、Jリーグや鉄道会社の公式サービスではありません。「サンプルデモ」に切り替えた場合だけ架空の日程を表示します。</p></details>
       <details className="evidence-detail"><summary>時間帯は実際の混雑を示していますか？</summary><p>開始時刻と公式徒歩時間から求めた参考計算です。J1・J2では開始60分後からの早期退場も考慮していますが、人数・待ち時間・混雑予測の精度は未検証です。表示時間帯の外にも移動は発生します。</p><a href={routeUrl('/sources', route)}>計算の検証結果と参照URL</a></details>

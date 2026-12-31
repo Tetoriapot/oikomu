@@ -57,6 +57,7 @@ label { display: block; font-size: 14px; font-weight: 700; margin-bottom: 7px; }
 .search-context { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; padding: 15px 2px 24px; }
 .search-context > div { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; }
 .search-context > a { min-height: 44px; display: flex; align-items: center; }
+.selection-actions { display: flex; align-items: center; gap: 8px; max-width: 100%; }
 .selection-chip { display: inline-flex; align-items: center; gap: 5px; background: var(--primarySoft); color: var(--primary); border: 1px solid var(--border); border-radius: 8px; min-height: 32px; padding: 3px 10px; font-size: 14px; font-weight: 600; }
 .selection-chip a { min-width: 36px; min-height: 44px; display: grid; place-items: center; text-decoration: none; font-size: 20px; }
 .search-layout { display: grid; grid-template-columns: 280px minmax(0, 1fr); gap: 28px; align-items: start; }
